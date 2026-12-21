@@ -1,0 +1,14 @@
+[
+  {
+    "file": "target.pcapng",
+    "bytes": 7369240,
+    "packets": 4750,
+    "sha256": "ec3151fef3fd9bc073b5faf145e8182a50e71134db76e27676dcd20d13f07613"
+  },
+  {
+    "file": "target-en0.pcap",
+    "bytes": 2021567,
+    "packets": 3752,
+    "sha256": "b1d09f33a1f86507b127c12968c3ab2ae326f72e0ad0bf4859a27cff5eb19366"
+  }
+]

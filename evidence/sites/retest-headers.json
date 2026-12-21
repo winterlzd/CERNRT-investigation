@@ -1,0 +1,52 @@
+[
+  [
+    1634,
+    "en.wikipedia.org",
+    "HTTP/1.1 200 OK",
+    [
+      "server: ATS/9.2.17",
+      "content-type: text/html; charset=UTF-8",
+      "x-cache: cp1100 hit, cp1100 hit/1",
+      "x-client-ip: 202.112.212.32",
+      "Content-Length: 105118"
+    ]
+  ],
+  [
+    2702,
+    "www.youtube.com",
+    "HTTP/1.1 302 Found",
+    [
+      "Location: https://scholar.edu.cn/ytb/",
+      "Content-Length: 306",
+      "Content-Type: text/html"
+    ]
+  ],
+  [
+    9024,
+    "news.google.com",
+    "HTTP/1.1 403 Forbidden",
+    [
+      "Content-Length: 5222",
+      "Content-Type: text/html; charset=utf-8"
+    ]
+  ],
+  [
+    9044,
+    "news.google.com",
+    "HTTP/1.1 403 Forbidden",
+    [
+      "Content-Length: 5222",
+      "Content-Type: text/html; charset=utf-8"
+    ]
+  ],
+  [
+    9787,
+    "www.google.com",
+    "HTTP/1.1 429 Too Many Requests",
+    [
+      "Content-Type: text/html",
+      "Server: scaffolding on HTTPServer2",
+      "Content-Length: 3691"
+    ]
+  ]
+]

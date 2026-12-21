@@ -1,0 +1,13 @@
+leaf SAN 849 849 unique
+/Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Open Browser Framework base64 230009064
+/Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Open Browser Framework base64-prefix 230009064
+security verify-cert -L -p ssl -s scholar.google.com -c evidence/scholar-cert1.pem -c evidence/scholar-cert2.pem exit 1 ---
+No extended validation result found
+Certificate Transparency (CT) status: [31mnot verified[0m
+Unable to find at least 2 signed certificate timestamps (SCTs) from approved logs
+ Cert Verify Result: CSSMERR_TP_NOT_TRUSTED
+
+openssl verify -verify_hostname scholar.google.com -CAfile evidence/scholar-cert2.pem evidence/scholar-cert1.pem exit 0 evidence/scholar-cert1.pem: OK
+ 
+openssl verify -check_ss_sig -CAfile evidence/scholar-cert2.pem evidence/scholar-cert2.pem exit 0 evidence/scholar-cert2.pem: OK
+ 

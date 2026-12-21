@@ -1,0 +1,74 @@
+{
+  "file": "target.pcapng",
+  "sha256": "ec3151fef3fd9bc073b5faf145e8182a50e71134db76e27676dcd20d13f07613",
+  "interfaces": [
+    [
+      1,
+      "en0",
+      6
+    ],
+    [
+      0,
+      "lo0",
+      6
+    ]
+  ],
+  "processes": [
+    [
+      29897,
+      "Open Browser Hel"
+    ],
+    [
+      29897,
+      "Open Browser Hel"
+    ],
+    [
+      0,
+      "kernel_task"
+    ],
+    [
+      25615,
+      "Open Browser"
+    ],
+    [
+      25615,
+      "Open Browser"
+    ],
+    [
+      477,
+      "mDNSResponder"
+    ],
+    [
+      29878,
+      "Open Browser"
+    ],
+    [
+      29878,
+      "Open Browser"
+    ],
+    [
+      29897,
+      "Open Browser He"
+    ]
+  ],
+  "counts": {
+    "packets": 4750,
+    "tcp": 4671,
+    "udp": 79
+  },
+  "packets_by_pid": {
+    "29897": 4702,
+    "25615": 12,
+    "477": 27,
+    "29878": 9
+  },
+  "truncated": 0,
+  "undecoded": [],
+  "flows": 143,
+  "binary_packets": 0,
+  "tls_handshakes": 68,
+  "tls_with_scholar_chain": 2,
+  "http_requests": 109,
+  "first": "2026-12-20T17:41:57.899528-08:00",
+  "last": "2026-12-20T17:44:02.055045-08:00"
+}

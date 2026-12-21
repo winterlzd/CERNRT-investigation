@@ -1,0 +1,180 @@
+{
+  "source": "native",
+  "raw_sha256": "ea9d5c7036d1c2f75d40b89856822fa56873d278d929931dc11aed39025a135f",
+  "start_ms": 1797815618833,
+  "events": 68804,
+  "jobs": 590,
+  "domains": [
+    [
+      "doh.scholar.work",
+      383
+    ],
+    [
+      "se.360.cn",
+      42
+    ],
+    [
+      "cdn.ncbi.nlm.nih.gov",
+      27
+    ],
+    [
+      "dd.browser.360.cn",
+      19
+    ],
+    [
+      "static.arxiv.org",
+      19
+    ],
+    [
+      "arxiv.org",
+      16
+    ],
+    [
+      "scholar.google.com",
+      14
+    ],
+    [
+      "www.googletagmanager.com",
+      8
+    ],
+    [
+      "www.google.com",
+      7
+    ],
+    [
+      "www.google-analytics.com",
+      5
+    ],
+    [
+      "example.com",
+      4
+    ],
+    [
+      "content-autofill.googleapis.com",
+      4
+    ],
+    [
+      "siteintercept.qualtrics.com",
+      4
+    ],
+    [
+      "www.google.com.hk",
+      3
+    ],
+    [
+      "myip.ipip.net",
+      2
+    ],
+    [
+      "cdn.jsdelivr.net",
+      2
+    ],
+    [
+      "scholar.google.com.hk",
+      2
+    ],
+    [
+      "pubmed.ncbi.nlm.nih.gov",
+      2
+    ],
+    [
+      "dap.digitalgov.gov",
+      2
+    ],
+    [
+      "www.nature.com",
+      2
+    ],
+    [
+      "api.crossref.org",
+      2
+    ],
+    [
+      "ipv4.icanhazip.com",
+      2
+    ],
+    [
+      "ipv6.icanhazip.com",
+      2
+    ],
+    [
+      "ifconfig.me",
+      2
+    ],
+    [
+      "seupdate.360safe.com",
+      1
+    ],
+    [
+      "twd.f.360.cn",
+      1
+    ],
+    [
+      "translate.googleapis.com",
+      1
+    ],
+    [
+      "tconf2.f.360.cn",
+      1
+    ],
+    [
+      "api.ipify.org",
+      1
+    ],
+    [
+      "www.cloudflare.com",
+      1
+    ],
+    [
+      "code.jquery.com",
+      1
+    ],
+    [
+      "macact.browser.360.cn",
+      1
+    ],
+    [
+      "browser.360.cn",
+      1
+    ],
+    [
+      "www.gstatic.com",
+      1
+    ],
+    [
+      "zndikywqsjiuwn0q5-nlmenterprise.siteintercept.qualtrics.com",
+      1
+    ],
+    [
+      "update.googleapis.com",
+      1
+    ],
+    [
+      "scholar.work",
+      1
+    ],
+    [
+      "ipinfo.io",
+      1
+    ],
+    [
+      "api4.ipify.org",
+      1
+    ]
+  ],
+  "tls_sockets": {
+    "1665": "205.164.50.201:443",
+    "1379": "205.164.50.201:443",
+    "324": "205.164.50.202:443",
+    "2277": "205.164.50.200:443",
+    "1319": "205.164.50.201:443",
+    "3849": "205.164.50.201:443",
+    "1453": "205.164.50.201:443",
+    "1422": "205.164.50.201:443",
+    "1780": "205.164.50.200:443",
+    "3864": "205.164.50.209:443",
+    "1338": "205.164.50.209:443",
+    "2748": "205.164.50.209:443"
+  },
+  "capture": "Everything"
+}

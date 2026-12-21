@@ -1,0 +1,421 @@
+2026-12-20 17:09:35.032307-08:00
+
+$ sw_vers 
+exit 0 lines 3 filter None
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+
+
+$ uname -m 
+exit 0 lines 1 filter None
+arm64
+
+
+$ csrutil status 
+exit 0 lines 1 filter None
+System Integrity Protection status: enabled.
+
+
+$ spctl --status 
+exit 0 lines 1 filter None
+assessments enabled
+
+
+$ pkgutil --pkg-info net.open.browser 
+exit 0 lines 5 filter None
+package-id: net.open.browser
+version: 1.1
+volume: /
+location: Applications
+install-time: 1797814306
+
+
+$ pkgutil --pkgs 
+exit 0 lines 55 filter net\.open\.browser|open[ _-]?browser|WS299J65H4|qihoo|360safe|scholar\.edu\.cn|赛尔|cernet|360chrome|mitmproxy|wireshark|tcpdump|proxyman|charles|flclash
+net.open.browser
+
+$ systemextensionsctl list 
+exit 0 lines 4 filter None
+1 extension(s)
+--- com.apple.system_extension.cmio (Go to 'System Settings > General > Login Items & Extensions > Camera Extensions' to modify these system extension(s))
+enabled	active	teamID	bundleID (version)	name	[state]
+	*	DG75VEYT9V	com.xiaomi.hyperConnect.MiCamera (3.0.200/566)	MiCamera	[activated waiting for user]
+
+
+$ kmutil showloaded --list-only 
+exit 0 lines 257 filter net\.open\.browser|open[ _-]?browser|WS299J65H4|qihoo|360safe|scholar\.edu\.cn|赛尔|cernet|360chrome|mitmproxy|wireshark|tcpdump|proxyman|charles|flclash|denied|error
+   89    1 0xfffffe00074abe40 0x2c34     0x2c34     com.apple.driver.AppleFireStormErrorHandler (1) CCF43612-8FEA-348A-8D90-2B34C5E24C2A <30 28 9 8 7 6 5 3>
+
+$ profiles status -type enrollment 
+exit 0 lines 2 filter None
+Enrolled via DEP: No
+MDM enrollment: No
+
+
+$ profiles list -type configuration 
+exit 0 lines 2 filter None
+zhendong[1] attribute: profileIdentifier: com.apple.ManagedSettings.macOS.7BE22211-B222-4C33-9D44-110000000055
+There are 1 user configuration profiles installed for 'zhendong'
+
+
+$ scutil --proxy 
+exit 0 lines 41 filter None
+<dictionary> {
+  ExceptionsList : <array> {
+    0 : *zhihu.com
+    1 : *zhimg.com
+    2 : *jd.com
+    3 : 100ime-iat-api.xfyun.cn
+    4 : *360buyimg.com
+    5 : localhost
+    6 : *.local
+    7 : 127.*
+    8 : 10.*
+    9 : 172.16.*
+    10 : 172.17.*
+    11 : 172.18.*
+    12 : 172.19.*
+    13 : 172.20.*
+    14 : 172.21.*
+    15 : 172.22.*
+    16 : 172.23.*
+    17 : 172.24.*
+    18 : 172.25.*
+    19 : 172.26.*
+    20 : 172.27.*
+    21 : 172.28.*
+    22 : 172.29.*
+    23 : 172.30.*
+    24 : 172.31.*
+    25 : 192.168.*
+  }
+  FTPPassive : 1
+  HTTPEnable : 1
+  HTTPPort : 7890
+  HTTPProxy : 127.0.0.1
+  HTTPSEnable : 1
+  HTTPSPort : 7890
+  HTTPSProxy : 127.0.0.1
+  ProxyAutoConfigEnable : 0
+  SOCKSEnable : 1
+  SOCKSPort : 7890
+  SOCKSProxy : 127.0.0.1
+}
+
+
+$ scutil --nc list 
+exit 0 lines 3 filter None
+Available network connection services in the current set (*=enabled):
+* (Disconnected)   78F71E94-FDB4-4207-BBBA-5CF200F2B643 VPN (com.hako.network) "Clash by Hako"                  [VPN:com.hako.network]
+* (Disconnected)   B4AD089D-0239-4831-80F3-3DF82912D702 VPN (com.liguangming.Shadowrocket) "Shadowrocket"                   [VPN:com.liguangming.Shadowrocket]
+
+
+$ scutil --dns 
+exit 0 lines 72 filter nameserver|if_index|resolver #
+resolver #1
+  nameserver[0] : 223.5.5.5
+  nameserver[1] : 114.114.114.114
+resolver #2
+  nameserver[0] : 127.0.0.1
+resolver #3
+resolver #4
+resolver #5
+resolver #6
+resolver #7
+resolver #8
+resolver #1
+  nameserver[0] : 223.5.5.5
+  nameserver[1] : 114.114.114.114
+  if_index : 12 (en0)
+
+$ route -n get default 
+exit 0 lines 8 filter None
+   route to: default
+destination: default
+       mask: default
+    gateway: 10.26.95.254
+  interface: en0
+      flags: <UP,GATEWAY,DONE,STATIC,PRCLONING,GLOBAL>
+ recvpipe  sendpipe  ssthresh  rtt,msec    rttvar  hopcount      mtu     expire
+       0         0         0         0         0         0      1440         0 
+
+
+$ networksetup -listallnetworkservices 
+exit 0 lines 7 filter None
+An asterisk (*) denotes that a network service is disabled.
+USB 10/100/1000 LAN
+DEMO Mobile Boardband
+Thunderbolt Bridge
+Wi-Fi
+Shadowrocket
+Clash by Hako
+
+
+$ launchctl list 
+exit 0 lines 543 filter net\.open\.browser|open[ _-]?browser|WS299J65H4|qihoo|360safe|scholar\.edu\.cn|赛尔|cernet|360chrome|mitmproxy|wireshark|tcpdump|proxyman|charles|flclash
+25615	0	application.net.open.browser.26638520.26638525
+
+$ launchctl print system 
+exit 0 lines 1459 filter net\.open\.browser|open[ _-]?browser|WS299J65H4|qihoo|360safe|scholar\.edu\.cn|赛尔|cernet|360chrome|mitmproxy|wireshark|tcpdump|proxyman|charles|flclash
+
+
+$ sfltool dumpbtm 
+exit 0 lines 879 filter net\.open\.browser|open[ _-]?browser|WS299J65H4|qihoo|360safe|scholar\.edu\.cn|赛尔|cernet|360chrome|mitmproxy|wireshark|tcpdump|proxyman|charles|flclash|denied|error
+                 Name: FlClash
+                  URL: /Applications/FlClash.app
+
+$ crontab -l 
+exit 1 lines 1 filter net\.open\.browser|open[ _-]?browser|WS299J65H4|qihoo|360safe|scholar\.edu\.cn|赛尔|cernet|360chrome|mitmproxy|wireshark|tcpdump|proxyman|charles|flclash|no crontab|denied
+crontab: no crontab for zhendong
+
+$ security list-keychains 
+exit 0 lines 2 filter None
+    "/Users/zhendong/Library/Keychains/login.keychain-db"
+    "/Library/Keychains/System.keychain"
+
+
+$ security dump-trust-settings -s 
+exit 0 lines 301 filter Number of trusted certs|^Cert \d+:
+Number of trusted certs = 150
+Cert 0: DigiCert TLS ECC P384 Root G5
+Cert 1: XRamp Global Certification Authority
+Cert 2: OISTE WISeKey Global Root GB CA
+Cert 3: Amazon Root CA 2
+Cert 4: Actalis Authentication Root CA
+Cert 5: ISRG Root X1
+Cert 6: Apple Platform Code Signing ECC Root CA - G1
+Cert 7: ACCVRAIZ1
+Cert 8: Certainly Root R1
+Cert 9: Certum Trusted Root CA
+Cert 10: TUBITAK Kamu SM SSL Kok Sertifikasi - Surum 1
+Cert 11: GTS Root R3
+Cert 12: Certum Trusted Network CA
+Cert 13: Certainly Root E1
+Cert 14: SwissSign Gold CA - G2
+Cert 15: T-TeleSec GlobalRoot Class 2
+Cert 16: Entrust.net Certification Authority (2048)
+Cert 17: D-TRUST Root Class 3 CA 2 2009
+Cert 18: DigiCert Assured ID Root G2
+Cert 19: GeoTrust Primary Certification Authority - G2
+Cert 20: GlobalSign
+Cert 21: USERTrust RSA Certification Authority
+Cert 22: Atos TrustedRoot Root CA ECC TLS 2021
+Cert 23: Sectigo Public Email Protection Root R46
+Cert 24: TeliaSonera Root CA v1
+Cert 25: Starfield Class 2 Certification Authority
+Cert 26: AffirmTrust Premium ECC
+Cert 27: DigiCert High Assurance EV Root CA
+Cert 28: GlobalSign Secure Mail Root E45
+Cert 29: TWCA Global Root CA
+Cert 30: OISTE WISeKey Global Root GC CA
+Cert 31: Buypass Class 3 Root CA
+Cert 32: Apple Platform Developer ECC Root CA - G1
+Cert 33: SECOM SMIME RSA Root CA 2024
+Cert 34: Atos TrustedRoot 2011
+Cert 35: CA Disig Root R2
+Cert 36: IdenTrust Public Sector Root CA 1
+Cert 37: Telia Root CA v2
+Cert 38: SSL.com Client RSA Root CA 2022
+Cert 39: SSL.com Root Certification Authority ECC
+Cert 40: Security Communication ECC RootCA1
+Cert 41: AC RAIZ FNMT-RCM
+Cert 42: SSL.com EV Root Certification Authority RSA R2
+Cert 43: SECOM TLS RSA Root CA 2024
+Cert 44: SSL.com EV Root Certification Authority ECC
+Cert 45: USERTrust ECC Certification Authority
+Cert 46: HARICA TLS RSA Root CA 2021
+Cert 47: Sectigo Public Time Stamping Root R46
+Cert 48: Atos TrustedRoot Root CA RSA G2 2020
+Cert 49: GlobalSign Root E46
+Cert 50: DigiCert TLS RSA4096 Root G5
+Cert 51: DigiCert SMIME ECC P384 Root G5
+Cert 52: QuoVadis Root CA 3 G3
+Cert 53: emSign ECC Root CA - G3
+Cert 54: Apple Platform ECC Root CA - G1
+Cert 55: HARICA Client RSA Root CA 2021
+Cert 56: Certum Trusted Network CA 2
+Cert 57: NetLock Arany (Class Gold) Főtanúsítvány
+Cert 58: NAVER Global Root Certification Authority
+Cert 59: Trustwave Global Certification Authority
+Cert 60: Sectigo Public Email Protection Root E46
+Cert 61: T-TeleSec GlobalRoot Class 3
+Cert 62: Apple Root CA - G3
+Cert 63: Microsoft RSA Root Certificate Authority 2017
+Cert 64: SSL.com Client ECC Root CA 2022
+Cert 65: GlobalSign Root CA
+Cert 66: QuoVadis Root CA 2 G3
+Cert 67: DigiCert Global Root G3
+Cert 68: Entrust Root Certification Authority
+Cert 69: Microsoft ECC Root Certificate Authority 2017
+Cert 70: ISRG Root X2
+Cert 71: OISTE WISeKey Global Root GA CA
+Cert 72: COMODO ECC Certification Authority
+Cert 73: DigiCert SMIME RSA4096 Root G5
+Cert 74: Apple Platform TLS RSA Root CA - G1
+Cert 75: GlobalSign Root R46
+Cert 76: Apple Platform Developer RSA Root CA - G1
+Cert 77: AAA Certificate Services
+Cert 78: DigiCert Global Root G2
+Cert 79: GlobalSign Secure Mail Root R45
+Cert 80: Trustwave Global ECC P256 Certification Authority
+Cert 81: Global Chambersign Root - 2008
+Cert 82: TWCA Root Certification Authority
+Cert 83: Chambers of Commerce Root - 2008
+Cert 84: Buypass Class 2 Root CA
+Cert 85: Entrust Root Certification Authority - EC1
+Cert 86: Hellenic Academic and Research Institutions ECC RootCA 2015
+Cert 87: Security Communication RootCA2
+Cert 88: Starfield Services Root Certificate Authority - G2
+Cert 89: SSL.com Root Certification Authority RSA
+Cert 90: DigiCert Assured ID Root G3
+Cert 91: GlobalSign
+Cert 92: GTS Root R2
+Cert 93: Autoridad de Certificacion Firmaprofesional CIF A62634068
+Cert 94: HiPKI Root CA - G1
+Cert 95: Trustwave Global ECC P384 Certification Authority
+Cert 96: Atos TrustedRoot Root CA RSA TLS 2021
+Cert 97: AffirmTrust Commercial
+Cert 98: Sectigo Public Server Authentication Root E46
+Cert 99: Apple Platform TLS ECC Root CA - G1
+Cert 100: Microsec e-Szigno Root CA 2009
+Cert 101: Apple Root CA
+Cert 102: SECOM TLS ECC Root CA 2024
+Cert 103: HARICA TLS ECC Root CA 2021
+Cert 104: Amazon Root CA 3
+Cert 105: QuoVadis Root CA 1 G3
+Cert 106: GDCA TrustAUTH R5 ROOT
+Cert 107: Amazon Root CA 1
+Cert 108: GlobalSign
+Cert 109: COMODO RSA Certification Authority
+Cert 110: SSL.com TLS RSA Root CA 2022
+Cert 111: Apple Platform Multipurpose RSA Root CA - G1
+Cert 112: Starfield Root Certificate Authority - G2
+Cert 113: COMODO Certification Authority
+Cert 114: Hellenic Academic and Research Institutions RootCA 2015
+Cert 115: ComSign Global Root CA
+Cert 116: AffirmTrust Networking
+Cert 117: Entrust Root Certification Authority - G2
+Cert 118: Apple Root CA - G2
+Cert 119: Apple Platform RSA Root CA - G1
+Cert 120: DigiCert Trusted Root G4
+Cert 121: Izenpe.com
+Cert 122: GTS Root R1
+Cert 123: Sectigo Public Server Authentication Root R46
+Cert 124: D-TRUST Root Class 3 CA 2 EV 2009
+Cert 125: emSign Root CA - G1
+Cert 126: GLOBALTRUST 2020
+Cert 127: Apple Platform Code Signing RSA Root CA - G1
+Cert 128: GTS Root R4
+Cert 129: DigiCert Global Root CA
+Cert 130: Go Daddy Root Certificate Authority - G2
+Cert 131: Go Daddy Class 2 Certification Authority
+Cert 132: Hongkong Post Root CA 3
+Cert 133: Certigna
+Cert 134: Certum EC-384 CA
+Cert 135: Sectigo Public Time Stamping Root E46
+Cert 136: IdenTrust Commercial Root CA 1
+Cert 137: Certum CA
+Cert 138: GlobalSign
+Cert 139: Amazon Root CA 4
+Cert 140: SSL.com TLS ECC Root CA 2022
+Cert 141: AffirmTrust Premium
+Cert 142: CFCA EV ROOT
+Cert 143: HARICA Client ECC Root CA 2021
+Cert 144: Apple Platform Multipurpose ECC Root CA - G1
+Cert 145: D-TRUST Root CA 3 2013
+Cert 146: Entrust Root Certification Authority - G4
+Cert 147: Atos TrustedRoot Root CA ECC G2 2020
+Cert 148: certSIGN ROOT CA G2
+Cert 149: Apple Platform Bootstrap ECC Root CA - G1
+
+$ ls -l /Library/Keychains 
+exit 0 lines 6 filter None
+total 6672
+-rw-r--r--  1 root  wheel   182520 Dec 16 06:50 System.keychain
+-rw-r--r--@ 1 root  wheel   110956 Nov 20 18:27 apsd.keychain
+-rw-------  1 root  wheel   933888 Oct 27 05:11 system-keychain-2.db
+-rw-------  1 root  wheel    32768 Dec 19 22:01 system-keychain-2.db-shm
+-rw-------  1 root  wheel  1932312 Dec  2 20:04 system-keychain-2.db-wal
+
+
+$ ls -l /dev/bpf0 
+exit 0 lines 1 filter None
+crw-------  1 root  wheel  0x17000000 Dec 20 16:49 /dev/bpf0
+
+
+$ lsof -nP /dev/bpf0 
+exit 1 lines 0 filter None
+
+
+$ lsof -nP -a -c Open -U 
+exit 0 lines 7 filter Open\\x20B
+Open\x20B 25615 zhendong    4u  unix 0x40b99b92baa6505b      0t0      /var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/.net.open.browser.DId1yX/SingletonSocket
+Open\x20B 25625 zhendong   22u  unix 0x695548426f64e428      0t0      ->0x9931f73ababfb9cc
+Open\x20B 26205 zhendong    3u  unix 0xb4379e7bd3d04a58      0t0      ->0x7d2a63ecad47bbf1
+Open\x20B 26205 zhendong    4u  unix 0x8c2604bd288d844d      0t0      ->0x4f52ae056b0a8873
+Open\x20B 26205 zhendong    6u  unix 0xfa909279911d7621      0t0      /var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/.net.open.browser.ftB0L3/SingletonSocket
+
+$ cat /etc/hosts 
+exit 0 lines 9 filter ^[^#].*(360|scholar|google|openbrowser|cernet|ipify|arxiv|cloudflare)
+
+
+$ ls -la /etc/resolver 
+exit 1 lines 1 filter None
+ls: /etc/resolver: No such file or directory
+
+
+$ ls -la /Library/StartupItems 
+exit 0 lines 3 filter None
+total 0
+drwxr-xr-x   2 root  wheel    64 Nov  5 21:22 .
+drwxr-xr-x  70 root  wheel  2240 Nov 10 20:38 ..
+
+
+$ ls -la /Library/Extensions 
+exit 0 lines 4 filter None
+total 0
+drwxr-xr-x   3 root  wheel    96 Nov 10 20:38 .
+drwxr-xr-x  70 root  wheel  2240 Nov 10 20:38 ..
+drwxr-xr-x   3 root  wheel    96 Jan 25  2026 CIJUSBLoad.kext
+
+
+$ ls -la /Library/SystemExtensions 
+exit 0 lines 6 filter None
+total 8
+drwxr-xr-x   5 root  wheel   160 Dec  3 06:03 .
+drwxr-xr-x  70 root  wheel  2240 Nov 10 20:38 ..
+drwxr-xr-x   2 root  wheel    64 Dec  3 06:03 .staging
+drwxr-xr-x   3 root  wheel    96 Nov 19 23:29 924111D6-96A2-4824-AB0E-BFD6C17A570A
+-rw-r--r--   1 root  wheel  2028 Nov 19 23:29 db.plist
+
+
+$ ls -la /Library/Managed Preferences 
+exit 0 lines 16 filter None
+total 96
+drwxr-xr-x  15 root  wheel   480 Dec 19 21:38 .
+drwxr-xr-x  70 root  wheel  2240 Nov 10 20:38 ..
+-rw-r--r--   1 root  wheel   109 Dec 19 21:38 .GlobalPreferences.plist
+-rw-r--r--   1 root  wheel   485 Dec 19 21:38 com.apple.MobileAsset.plist
+-rw-r--r--   1 root  wheel    77 Dec 19 21:38 com.apple.MobileSMS.plist
+-rw-r--r--   1 root  wheel    98 Dec 19 21:38 com.apple.Siri.plist
+-rw-r--r--   1 root  wheel   486 Dec 19 21:38 com.apple.applicationaccess.plist
+-rw-r--r--   1 root  wheel    67 Dec 19 21:38 com.apple.assistant.support.plist
+-rw-r--r--   1 root  wheel    85 Dec 19 21:38 com.apple.icloud.managed.plist
+-rw-r--r--   1 root  wheel    67 Dec 19 21:38 com.apple.ironwood.support.plist
+-rw-r--r--   1 root  wheel    65 Dec 19 21:38 com.apple.spatialphotosrelive.plist
+-rw-r--r--   1 root  wheel   118 Dec 19 21:38 group.com.apple.mail.plist
+-rw-r--r--   1 root  wheel    68 Dec 19 21:38 group.com.apple.usernoted.plist
+-rw-r--r--   1 root  wheel    67 Dec 19 21:38 io.github.omlahore.removemacai.plist
+drwxr-xr-x  16 root  wheel   512 Dec 19 21:38 zhendong
+
+
+$ sqlite3 -readonly /Users/zhendong/Library/Application Support/com.apple.TCC/TCC.db select service,client,auth_value,datetime(last_modified,'unixepoch','localtime') from access where client like '%net.open.browser%' or client like '%Open Browser%'; 
+exit 1 lines 1 filter None
+Error: unable to open database "/Users/zhendong/Library/Application Support/com.apple.TCC/TCC.db": unable to open database file
+
+
+$ sqlite3 -readonly /Library/Application Support/com.apple.TCC/TCC.db select service,client,auth_value,datetime(last_modified,'unixepoch','localtime') from access where client like '%net.open.browser%' or client like '%Open Browser%'; 
+exit 1 lines 1 filter None
+Error: unable to open database "/Library/Application Support/com.apple.TCC/TCC.db": authorization denied
+

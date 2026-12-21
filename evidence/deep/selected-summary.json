@@ -1,0 +1,159 @@
+{
+  "source": "selected",
+  "raw_sha256": "eebef851e3856ae0c67027f565aac25d5aa6b7700f01657378650e091199ffdc",
+  "start_ms": 1797816962674,
+  "events": 44681,
+  "jobs": 379,
+  "domains": [
+    [
+      "doh.scholar.work",
+      224
+    ],
+    [
+      "se.360.cn",
+      61
+    ],
+    [
+      "static.arxiv.org",
+      19
+    ],
+    [
+      "arxiv.org",
+      16
+    ],
+    [
+      "dd.browser.360.cn",
+      12
+    ],
+    [
+      "scholar.google.com",
+      7
+    ],
+    [
+      "example.com",
+      4
+    ],
+    [
+      "content-autofill.googleapis.com",
+      3
+    ],
+    [
+      "www.wikimedia.org",
+      3
+    ],
+    [
+      "en.wikipedia.org",
+      2
+    ],
+    [
+      "cdn.jsdelivr.net",
+      2
+    ],
+    [
+      "ipinfo.io",
+      2
+    ],
+    [
+      "www.cloudflare.com",
+      2
+    ],
+    [
+      "www.so.com",
+      2
+    ],
+    [
+      "ss1.360tres.com",
+      2
+    ],
+    [
+      "uapi.mp.360.cn",
+      1
+    ],
+    [
+      "seupdate.360safe.com",
+      1
+    ],
+    [
+      "twd.f.360.cn",
+      1
+    ],
+    [
+      "www.google.com",
+      1
+    ],
+    [
+      "scholar.google.com.hk",
+      1
+    ],
+    [
+      "code.jquery.com",
+      1
+    ],
+    [
+      "macact.browser.360.cn",
+      1
+    ],
+    [
+      "browser.360.cn",
+      1
+    ],
+    [
+      "translate.googleapis.com",
+      1
+    ],
+    [
+      "ob-audit-404.invalid",
+      1
+    ],
+    [
+      "chrome.360.cn",
+      1
+    ],
+    [
+      "query.rec.360.cn",
+      1
+    ],
+    [
+      "s.360.cn",
+      1
+    ],
+    [
+      "p3.qhimg.com",
+      1
+    ],
+    [
+      "so1.360tres.com",
+      1
+    ],
+    [
+      "update.googleapis.com",
+      1
+    ],
+    [
+      "edgedl.me.gvt1.com",
+      1
+    ],
+    [
+      "scholar.work",
+      1
+    ]
+  ],
+  "tls_sockets": {
+    "481": "205.164.50.207:443",
+    "290": "205.164.50.207:443",
+    "764": "205.164.50.204:443",
+    "134": "205.164.50.202:443",
+    "489": "205.164.50.207:443",
+    "2316": "205.164.50.200:443",
+    "430": "205.164.50.207:443",
+    "303": "205.164.50.207:443",
+    "336": "205.164.50.207:443",
+    "369": "205.164.50.204:443",
+    "402": "205.164.50.204:443",
+    "1076": "205.164.50.204:443",
+    "762": "205.164.50.204:443",
+    "444": "205.164.50.207:443",
+    "479": "205.164.50.207:443"
+  },
+  "capture": "Everything"
+}

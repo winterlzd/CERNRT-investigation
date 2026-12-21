@@ -1,0 +1,41 @@
+<dictionary> {
+  ExceptionsList : <array> {
+    0 : *zhihu.com
+    1 : *zhimg.com
+    2 : *jd.com
+    3 : 100ime-iat-api.xfyun.cn
+    4 : *360buyimg.com
+    5 : localhost
+    6 : *.local
+    7 : 127.*
+    8 : 10.*
+    9 : 172.16.*
+    10 : 172.17.*
+    11 : 172.18.*
+    12 : 172.19.*
+    13 : 172.20.*
+    14 : 172.21.*
+    15 : 172.22.*
+    16 : 172.23.*
+    17 : 172.24.*
+    18 : 172.25.*
+    19 : 172.26.*
+    20 : 172.27.*
+    21 : 172.28.*
+    22 : 172.29.*
+    23 : 172.30.*
+    24 : 172.31.*
+    25 : 192.168.*
+  }
+  FTPPassive : 1
+  HTTPEnable : 1
+  HTTPPort : 7890
+  HTTPProxy : 127.0.0.1
+  HTTPSEnable : 1
+  HTTPSPort : 7890
+  HTTPSProxy : 127.0.0.1
+  ProxyAutoConfigEnable : 0
+  SOCKSEnable : 1
+  SOCKSPort : 7890
+  SOCKSProxy : 127.0.0.1
+}

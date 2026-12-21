@@ -1,0 +1,78 @@
+﻿项目,公开网址,轮次,页面或错误,状态、主机和签发者,本轮同名解析结果,文档对端,证书覆盖初始域名,直连curl状态,curl退出码,curl标题
+portal,https://scholar.edu.cn/,sites,200 学术资源服务,200 scholar.edu.cn DNSPod DV TLS RSA CA 2025,,42.247.111.130,False,200,0,学术资源服务
+portal,https://scholar.edu.cn/,portal,200 学术资源服务,200 scholar.edu.cn DNSPod DV TLS RSA CA 2025,42.247.111.130,42.247.111.130,False,200,0,学术资源服务
+portal,https://scholar.edu.cn/,follow,200 学术资源服务,200 scholar.edu.cn DNSPod DV TLS RSA CA 2025 → 200 scholar.edu.cn DNSPod DV TLS RSA CA 2025,42.247.111.130,42.247.111.130 | 42.247.111.130,False,200,0,学术资源服务
+scholar,https://scholar.google.com/,sites,Page.navigate timeout,,,,True,0,28,
+scholar,https://scholar.google.com/,retest,200 Google Scholar,200 scholar.google.com Scholar,205.164.50.206 | 205.164.50.207 | 205.164.50.209,205.164.50.209,True,0,28,
+arxiv,https://arxiv.org/abs/1706.03762,sites,200 [1706.03762] Attention Is All You Need,200 arxiv.org Certainly Intermediate R1,,151.101.67.42,False,200,0,[1706.03762] Attention Is All You Need
+arxiv,https://arxiv.org/abs/1706.03762,retest,200 [1706.03762] Attention Is All You Need,200 arxiv.org Certainly Intermediate R1,151.101.131.42 | 151.101.195.42 | 151.101.3.42 | 151.101.67.42,151.101.3.42,False,200,0,[1706.03762] Attention Is All You Need
+github,https://github.com/,sites,200 GitHub · Change is constant. GitHub keeps you,200 github.com Sectigo Public Server Authentication CA DV E36,,20.247.166.64,True,200,28,GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub
+github,https://github.com/,retest,200 GitHub · Change is constant. GitHub keeps you,200 github.com Scholar,205.164.50.203 | 205.164.50.204 | 205.164.50.208,205.164.50.203,True,200,28,GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub
+google,https://www.google.com/,sites,ERR_CONNECTION_RESET,,,,True,0,35,
+google,https://www.google.com/,retest,200 Google,302 www.google.com Scholar → 302 www.google.com.hk Scholar → 200 www.google.com.hk Scholar,205.164.50.200 | 205.164.50.206 | 205.164.50.209,205.164.50.209 | 205.164.50.204 | 205.164.50.204,True,0,35,
+wiki-en,https://en.wikipedia.org/wiki/Graph_theory,sites,Page.navigate timeout,,,,True,0,28,
+wiki-en,https://en.wikipedia.org/wiki/Graph_theory,retest,200 Graph theory - Wikipedia,200 en.wikipedia.org Scholar,205.164.50.200 | 205.164.50.205 | 205.164.50.206,205.164.50.200,True,0,28,
+pubmed,https://pubmed.ncbi.nlm.nih.gov/,sites,200 PubMed,200 pubmed.ncbi.nlm.nih.gov GoDaddy TLS Intermediate CA DV - R1v1,,[2600:1901:0:c831::],False,200,0,PubMed
+biorxiv,https://www.biorxiv.org/,sites,200 bioRxiv.org - the preprint server for Biology,200 www.biorxiv.org WE1,,[2a06:98c1:3106::6812:2253],True,429,0,Attention Required | Cloudflare
+biorxiv,https://www.biorxiv.org/,retest,200 未确认渲染,200 www.biorxiv.org Scholar,205.164.50.203 | 205.164.50.206 | 205.164.50.207,205.164.50.207,True,429,0,Attention Required | Cloudflare
+biorxiv,https://www.biorxiv.org/,follow,200 bioRxiv.org - the preprint server for Biology,200 www.biorxiv.org Scholar,205.164.50.202 | 205.164.50.205 | 205.164.50.208,205.164.50.205,True,429,0,Attention Required | Cloudflare
+nature,https://www.nature.com/,sites,200 Nature,303 www.nature.com YR1 → 302 idp.nature.com YR1 → 302 idp.nature.com YR1 → 301 www.nature.com YR1 → 200 www.nature.com YR1,,151.101.88.95 | 151.101.88.95 | 151.101.88.95 | 151.101.88.95 | 151.101.88.95,False,200,0,Nature
+youtube,https://www.youtube.com/,sites,ERR_CONNECTION_RESET,,,,True,0,35,
+youtube,https://www.youtube.com/,retest,200 YouTube,302 www.youtube.com Scholar → 308 scholar.edu.cn DNSPod DV TLS RSA CA 2025 → 200 scholar.edu.cn DNSPod DV TLS RSA CA 2025,205.164.50.201 | 205.164.50.205 | 205.164.50.206,205.164.50.201 | 42.247.111.130 | 42.247.111.130,True,0,35,
+gmail,https://mail.google.com/,sites,Page.navigate timeout,,,,True,0,28,
+gmail,https://mail.google.com/,retest,"200 Gmail: Secure, AI-Powered Email for Everyone ",301 mail.google.com Scholar → 301 mail.google.com Scholar → 302 mail.google.com Scholar → 302 accounts.google.com Scholar → 200 workspace.google.com Scholar,205.164.50.202 | 205.164.50.204 | 205.164.50.208,205.164.50.204 | 205.164.50.204 | 205.164.50.204 | 205.164.50.201 | 205.164.50.205,True,0,28,
+translate,https://translate.google.com/,sites,Page.navigate timeout,,,,True,200,0,Google Translate
+translate,https://translate.google.com/,retest,200 Google Translate,200 translate.google.com Scholar,205.164.50.206 | 205.164.50.208 | 205.164.50.209,205.164.50.209,True,200,0,Google Translate
+wiki-zh,https://zh.wikipedia.org/wiki/Graph_theory,sites,Page.navigate timeout,,,,True,0,28,
+wikidata,https://www.wikidata.org/,sites,200 Wikidata,301 www.wikidata.org YE1 → 200 www.wikidata.org YE1,,[2001:df2:e500:ed1a::1] | [2001:df2:e500:ed1a::1],True,200,0,Wikidata
+wikidata,https://www.wikidata.org/,retest,200 Wikidata,301 www.wikidata.org Scholar → 200 www.wikidata.org Scholar,205.164.50.203 | 205.164.50.206 | 205.164.50.208,205.164.50.206 | 205.164.50.206,True,200,0,Wikidata
+huggingface,https://huggingface.co/,sites,Page.navigate timeout,,,,True,0,28,
+huggingface,https://huggingface.co/,retest,200 Hugging Face – The AI community building the ,200 huggingface.co Scholar,205.164.50.206 | 205.164.50.208 | 205.164.50.209,205.164.50.209,True,0,28,
+openai,https://openai.com/,sites,200 OpenAI | Research & Deployment,200 openai.com WE1,,172.64.154.211,False,200,0,OpenAI | Research &amp; Deployment
+openai,https://openai.com/,retest,200 OpenAI | Research & Deployment,200 openai.com WE1,104.18.33.45 | 172.64.154.211,172.64.154.211,False,200,0,OpenAI | Research &amp; Deployment
+chatgpt,https://chatgpt.com/,sites,Page.navigate timeout,,,,True,0,28,
+chatgpt,https://chatgpt.com/,retest,ERR_SSL_PROTOCOL_ERROR,,205.164.50.201 | 205.164.50.203 | 205.164.50.208,,True,0,28,
+claude,https://claude.ai/,sites,地区限制,302 claude.ai YE2 → 200 claude.com WE1,,[2607:6bc0::10] | [2607:6bc0::10],True,200,0,App unavailable in region | Claude by Anthropic
+claude,https://claude.ai/,retest,ERR_QUIC_PROTOCOL_ERROR,,205.164.50.201 | 205.164.50.206 | 205.164.50.208,,True,200,0,App unavailable in region | Claude by Anthropic
+gemini,https://gemini.google.com/,sites,Page.navigate timeout,,,,True,0,28,
+gemini,https://gemini.google.com/,retest,200 未确认渲染,200 gemini.google.com Scholar,205.164.50.202 | 205.164.50.204 | 205.164.50.205,205.164.50.202,True,0,28,
+gemini,https://gemini.google.com/,follow,200 Google Gemini,200 gemini.google.com Scholar,205.164.50.201 | 205.164.50.202 | 205.164.50.207,205.164.50.201,True,0,28,
+perplexity,https://www.perplexity.ai/,sites,Page.navigate timeout,,,,True,0,28,
+perplexity,https://www.perplexity.ai/,retest,ERR_SSL_PROTOCOL_ERROR,,205.164.50.202 | 205.164.50.206 | 205.164.50.208,,True,0,28,
+notebooklm,https://notebooklm.google/,sites,200 Gemini Notebook | AI Research Tool & Thinking,301 notebooklm.google WR2 → 200 notebook.google WR2,,[2001:4860:4802:32::1b] | [2001:4860:4802:32::1b],True,200,0,Gemini Notebook | AI Research Tool & Thinking Partner
+notebooklm,https://notebooklm.google/,retest,200 Gemini Notebook | AI Research Tool & Thinking,301 notebooklm.google Scholar → 200 notebook.google WR2,205.164.50.200 | 205.164.50.204 | 205.164.50.207,205.164.50.207 | [2001:4860:4802:32::1b],True,200,0,Gemini Notebook | AI Research Tool & Thinking Partner
+docker,https://hub.docker.com/,sites,Page.navigate timeout,,,,True,0,28,
+docker,https://hub.docker.com/,retest,200 Docker Hub Container Image Library | App Cont,200 hub.docker.com Scholar,205.164.50.200 | 205.164.50.205 | 205.164.50.209,205.164.50.205,True,0,28,
+stackoverflow,https://stackoverflow.com/,sites,403 Just a moment...,307 stackoverflow.com ? → 403 stackoverflow.com YE1,, | 198.252.206.1,False,403,0,Just a moment...
+pypi,https://pypi.org/,sites,200 PyPI · The Python Package Index,200 pypi.org GlobalSign Atlas R46 DV TLS CA 2026 Q4,,[2a04:4e42:200::223],False,200,0,PyPI · The Python Package Index
+crossref,https://api.crossref.org/works/10.1038/nature12373,sites,200 JSON,200 api.crossref.org Amazon RSA 2048 S24,,98.85.137.216,False,200,0,
+ieee,https://ieeexplore.ieee.org/,sites,200 IEEE Xplore,301 ieeexplore.ieee.org Amazon RSA 2048 M01 → 200 ieeexplore.ieee.org Amazon RSA 2048 M01,,[2600:9000:203f:9c00:1e:d873:7a00:93a1] | [2600:9000:203f:9c00:1e:d873:7a00:93a1],False,418,0,IEEE Xplore - Unable to Load Page
+sciencedirect,https://www.sciencedirect.com/,sites,403 Just a moment...,307 www.sciencedirect.com ? → 403 www.sciencedirect.com WE1,, | 203.22.241.10,False,403,0,ScienceDirect
+springer,https://link.springer.com/,sites,200 Home | Springer Nature Link,303 link.springer.com YR2 → 302 idp.springer.com YR2 → 200 link.springer.com YR2,,151.101.88.95 | 151.101.88.95 | 151.101.88.95,False,200,0,Home | Springer Nature Link
+researchgate,https://www.researchgate.net/,sites,403 Just a moment...,307 www.researchgate.net ? → 403 www.researchgate.net WE1,, | [2606:4700:4403::6812:2909],False,403,0,ResearchGate - Temporarily Unavailable
+semanticscholar,https://www.semanticscholar.org/,sites,200 Semantic Scholar | AI-Powered Research Tool,200 www.semanticscholar.org Amazon RSA 2048 S19,,[2600:9000:203f:1600:6:4565:580:93a1],False,200,0,Semantic Scholar | AI-Powered Research Tool
+drive,https://drive.google.com/,sites,Page.navigate timeout,,,,True,0,28,
+drive,https://drive.google.com/,retest,200 Google Drive: Share Files Online with Secure ,302 drive.google.com Scholar → 302 accounts.google.com Scholar → 302 www.google.com Scholar → 200 workspace.google.com Scholar,205.164.50.204 | 205.164.50.207 | 205.164.50.208,205.164.50.204 | 205.164.50.201 | 205.164.50.209 | 205.164.50.205,True,0,28,
+maps,https://maps.google.com/,sites,Page.navigate timeout,,,,True,0,28,
+maps,https://maps.google.com/,retest,200 未确认渲染,302 maps.google.com Scholar → 302 maps.google.com Scholar → 200 www.google.com Scholar,205.164.50.202 | 205.164.50.207 | 205.164.50.209,205.164.50.209 | 205.164.50.209 | 205.164.50.209,True,0,28,
+maps,https://maps.google.com/,follow,200 Google Maps,302 maps.google.com Scholar → 302 maps.google.com Scholar → 200 www.google.com Scholar,205.164.50.206 | 205.164.50.208 | 205.164.50.209,205.164.50.208 | 205.164.50.208 | 205.164.50.202,True,0,28,
+news,https://news.google.com/,sites,Page.navigate timeout,,,,True,0,28,
+news,https://news.google.com/,retest,403 页面走丢了,403 news.google.com Scholar,205.164.50.205 | 205.164.50.208 | 205.164.50.209,205.164.50.208,True,0,28,
+bbc,https://www.bbc.com/,sites,Page.navigate timeout,,,,False,0,28,
+bbc,https://www.bbc.com/,retest,Page.navigate timeout,,128.242.240.20 | 2a03:2880:f10f:83:face:b00c:0:25de,,False,0,28,
+reuters,https://www.reuters.com/,sites,Page.navigate timeout,,,,False,0,28,
+reuters,https://www.reuters.com/,retest,Page.navigate timeout,,148.163.48.215 | 2a03:2880:f10c:83:face:b00c:0:25de,,False,0,28,
+x,https://x.com/,sites,Page.navigate timeout,,,,False,0,28,
+x,https://x.com/,retest,Page.navigate timeout,,157.240.16.50 | 2a03:2880:f10c:83:face:b00c:0:25de,,False,0,28,
+facebook,https://www.facebook.com/,sites,ERR_CONNECTION_RESET,,,,False,0,35,
+facebook,https://www.facebook.com/,retest,ERR_CONNECTION_REFUSED,,205.164.50.218,,False,0,35,
+reddit,https://www.reddit.com/,sites,ERR_CONNECTION_RESET,,,,False,0,35,
+reddit,https://www.reddit.com/,retest,ERR_CONNECTION_RESET,,185.45.5.35 | 2001::1,,False,0,35,
+bing,https://www.bing.com/,sites,200 Search - Microsoft Bing,302 www.bing.com Microsoft TLS G2 RSA CA OCSP 16 → 200 cn.bing.com Microsoft TLS G2 RSA CA OCSP 16,,202.89.233.100 | 202.89.233.100,False,200,0,搜索 - Microsoft 必应
+baidu,https://www.baidu.com/,sites,200 百度一下，你就知道,200 www.baidu.com GlobalSign RSA OV SSL CA 2018,,[2408:871a:2100:1b23:0:ff:b07a:7ebc],False,200,0,
+scholar-query,https://scholar.google.com/scholar?q=graph+theory,sites,Page.navigate timeout,,,,True,,,
+scholar-query,https://scholar.google.com/scholar?q=graph+theory,retest,429 Google unusual traffic,302 scholar.google.com Scholar → 302 www.google.com Scholar → 302 www.google.com.hk Scholar → 200 www.google.com.hk Scholar → 302 www.google.com.hk Scholar → 429 www.google.com Scholar,205.164.50.206 | 205.164.50.207 | 205.164.50.209,205.164.50.209 | 205.164.50.209 | 205.164.50.204 | 205.164.50.204 | 205.164.50.204 | 205.164.50.209,True,,,
+wiki-article,https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6,wiki,Page.navigate timeout,,,,True,,,
+wiki-article,https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6,wiki2,403 页面走丢了,403 zh.wikipedia.org Scholar,205.164.50.201 | 205.164.50.204 | 205.164.50.208,205.164.50.208,True,,,
+wiki-control,https://zh.wikipedia.org/wiki/%E5%9B%BE%E8%AE%BA,wiki,Page.navigate timeout,,,,True,,,
+wiki-control,https://zh.wikipedia.org/wiki/%E5%9B%BE%E8%AE%BA,wiki2,403 Wikimedia robot policy,403 zh.wikipedia.org Scholar,205.164.50.201 | 205.164.50.204 | 205.164.50.208,205.164.50.208,True,,,

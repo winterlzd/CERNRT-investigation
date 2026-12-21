@@ -1,0 +1,38 @@
+normal raw referer paths Counter() DoH Counter()
+default 99 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u17']
+default 151 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u17']
+default 1012 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u29']
+default raw referer paths Counter({'/': 10}) DoH Counter()
+selected 836 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u43']
+selected 855 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u43']
+selected 885 HTTP_TRANSACTION_QUIC_SEND_REQUEST_HEADERS example.com ['ob-audit-u43']
+selected 898 HTTP_TRANSACTION_QUIC_SEND_REQUEST_HEADERS example.com ['ob-audit-u43']
+selected 1177 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.so.com ['ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected 1185 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS ss1.360tres.com ['ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected 1192 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS ss1.360tres.com ['ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected 1212 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.so.com ['ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected 1225 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS s.360.cn ['ob-audit-404', 'ob-audit-u57', '#onlylocal', 'ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected 1218 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS query.rec.360.cn ['ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected 1258 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS so1.360tres.com ['ob-audit-404', 'ob-audit-u57', '#onlylocal']
+selected raw referer paths Counter({'/': 5}) DoH Counter()
+native 1383 HTTP_TRANSACTION_SEND_REQUEST_HEADERS scholar.google.com ['graph+theory']
+native 1383 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com ['graph+theory']
+native 1383 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com.hk ['graph+theory']
+native 1383 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com.hk ['graph+theory']
+native 1440 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com.hk ['graph+theory', 'graph+theory']
+native 1440 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com ['graph+theory', 'graph+theory']
+native 1635 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com ['graph+theory']
+native 1639 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.gstatic.com ['graph+theory']
+native 1745 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.google.com ['graph+theory']
+native raw referer paths Counter({'/': 12}) DoH Counter({'content-type: application/dns-message': 383})
+repeat raw referer paths Counter({'/': 2}) DoH Counter({'content-type: application/dns-message': 94})
+triggers 111 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u31']
+triggers 125 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u31']
+triggers 217 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.so.com ['ob-audit-404']
+triggers 222 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS ss1.360tres.com ['ob-audit-404']
+triggers 230 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS ss1.360tres.com ['ob-audit-404']
+triggers 248 HTTP_TRANSACTION_SEND_REQUEST_HEADERS www.so.com ['ob-audit-404']
+triggers 252 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS query.rec.360.cn ['ob-audit-404']
+triggers 283 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS so1.360tres.com ['ob-audit-404']
+triggers 786 HTTP_TRANSACTION_HTTP2_SEND_REQUEST_HEADERS example.com ['ob-audit-u32']
+triggers raw referer paths Counter({'/': 5}) DoH Counter()

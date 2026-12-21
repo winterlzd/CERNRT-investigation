@@ -1,0 +1,26 @@
+['netstat', '-an', '-p', 'tcp'] exit 0 lines=0
+
+['lsof', '-nP', '-iUDP'] exit 0 lines=21
+identitys   724 zhendong    7u  IPv4  0x6be8e466332c00d      0t0  UDP *:*
+identitys   724 zhendong   15u  IPv4 0xb4a370cea3094c11      0t0  UDP *:*
+identitys   724 zhendong   20u  IPv4 0xfc1d8327a30d1ec6      0t0  UDP *:*
+identitys   724 zhendong   38u  IPv4 0xf90e4e589ff695b6      0t0  UDP *:*
+identitys   724 zhendong   41u  IPv4 0xdbf310d926547c9e      0t0  UDP *:*
+identitys   724 zhendong   50u  IPv4 0x3133fa6847fb48bb      0t0  UDP *:*
+sharingd    736 zhendong    4u  IPv4 0xcab1e9a6682aba7b      0t0  UDP *:*
+sharingd    736 zhendong    8u  IPv6 0x43a0f5a165099581      0t0  UDP *:51502
+replicato 27233 zhendong    9u  IPv6 0x7cc42b713488908b      0t0  UDP *:55820
+�\x8f米 51652 zhendong    8u  IPv6 0xf1815ffa6ab447f0      0t0  UDP *:57146
+�\x8f米 51652 zhendong   51u  IPv6 0x2cf2989409972fdc      0t0  UDP *:65310
+�\x8f米 51652 zhendong   57u  IPv6 0x49ab05c781464ec5      0t0  UDP *:62256
+�\x8f米 51652 zhendong   65u  IPv6 0x5b19e9e000d9f38e      0t0  UDP *:5353
+�\x8f米 51652 zhendong   66u  IPv6 0x26d4625010773f1b      0t0  UDP [2001:250:20a:350f:f2:21f5:ee00:23a1]:61586
+�\x8f米 51652 zhendong   67u  IPv6 0x47c86d240b4cec48      0t0  UDP [fe80:c::c3a:e253:2dfc:d39e]:60793
+�\x8f米 51652 zhendong   68u  IPv6 0xd43bfeb8e1b184e3      0t0  UDP *:5353
+�\x8f米 51652 zhendong   69u  IPv4 0x35c1fe07af69e579      0t0  UDP *:5353
+�\x8f米 51652 zhendong   70u  IPv4 0x2297b8207ecc5722      0t0  UDP 10.26.90.254:60937
+�\x8f米 51652 zhendong   71u  IPv6 0x2c718d0538e4d701      0t0  UDP *:5353
+�\x8f米 51652 zhendong   72u  IPv6 0xe50a34125bb0e3a9      0t0  UDP [2001:250:20a:350f:dc2c:ddcd:18a6:e127]:54006
+['lsof', '-nP', '-a', '-c', 'Open Brow', '-U'] exit 0 lines=3
+Open\x20B 25615 zhendong    4u  unix 0x40b99b92baa6505b      0t0      /var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/.net.open.browser.DId1yX/SingletonSocket
+Open\x20B 25625 zhendong   22u  unix 0x695548426f64e428      0t0      ->0x9931f73ababfb9cc

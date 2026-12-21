@@ -1,0 +1,66 @@
+{
+  "sites": {
+    "portal_request_starts": {
+      "/api/system/school-info-entity/identifyIP": 3,
+      "/api/system/terminal/save": 1,
+      "/api/system/system-notice-entity/systemHelp": 1,
+      "/api/system/system-notice-entity/user/dialog": 1,
+      "/api/system/visit-info-clickhouse/trackingRecord": 1,
+      "/api/system/site-connect-entity/site/fetch/999": 1,
+      "/api/system/category/getList": 1,
+      "/api/system/system-notice-entity/homePage/top": 1,
+      "/api/system/site-management-entity/page/list": 1,
+      "/api/system": 8
+    },
+    "navigation_request_starts": {
+      "dd.browser.360.cn": 28
+    }
+  },
+  "retest": {
+    "portal_request_starts": {},
+    "navigation_request_starts": {
+      "dd.browser.360.cn": 5
+    }
+  },
+  "wiki": {
+    "portal_request_starts": {},
+    "navigation_request_starts": {}
+  },
+  "wiki2": {
+    "portal_request_starts": {},
+    "navigation_request_starts": {}
+  },
+  "portal": {
+    "portal_request_starts": {
+      "/api/system/school-info-entity/identifyIP": 3,
+      "/api/system/system-notice-entity/systemHelp": 1,
+      "/api/system/terminal/save": 1,
+      "/api/system/system-notice-entity/user/dialog": 1,
+      "/api/system/visit-info-clickhouse/trackingRecord": 1,
+      "/api/system/site-connect-entity/site/fetch/999": 1,
+      "/api/system/category/getList": 1,
+      "/api/system/system-notice-entity/homePage/top": 1,
+      "/api/system/site-management-entity/page/list": 1,
+      "/api/system": 8
+    },
+    "navigation_request_starts": {
+      "dd.browser.360.cn": 3
+    }
+  },
+  "follow": {
+    "portal_request_starts": {
+      "/api/system/school-info-entity/identifyIP": 6,
+      "/api/system/terminal/save": 2,
+      "/api/system/system-notice-entity/user/dialog": 2,
+      "/api/system/system-notice-entity/systemHelp": 2,
+      "/api/system/visit-info-clickhouse/trackingRecord": 2,
+      "/api/system/site-connect-entity/site/fetch/999": 2,
+      "/api/system/category/getList": 2,
+      "/api/system/system-notice-entity/homePage/top": 2,
+      "/api/system/site-management-entity/page/list": 2
+    },
+    "navigation_request_starts": {
+      "dd.browser.360.cn": 6
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{"id":10,"ms":6958,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/830.5103.gif","params":{"t":"5866867137","m":"32 chars sha256:0d9bd928056c"},"send_ms":8740,"response":"HTTP/1.1 200","response_ms":8764}
+{"id":11,"ms":6960,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/963.1402.gif","params":{"t":"1870348856","m":"32 chars sha256:0d9bd928056c"},"send_ms":8740,"response":"HTTP/1.1 200","response_ms":8766}
+{"id":12,"ms":6964,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/785.9905.gif","params":{"t":"5593408454","m":"32 chars sha256:0d9bd928056c"},"send_ms":8740,"response":"HTTP/1.1 200","response_ms":8766}
+{"id":13,"ms":8538,"phase":"startup","method":"GET","url":"http://uapi.mp.360.cn/mp/push","params":{"m":"32 chars sha256:0d9bd928056c","m2":"44 chars sha256:bab1297325b5"},"send_ms":8658,"response":"HTTP/1.1 200 OK","response_ms":8682}
+{"id":14,"ms":8546,"phase":"startup","method":"GET","url":"https://seupdate.360safe.com/se6/mac.cab","params":{"pid":"guanwang","ver":"1.1.1057.0","ov":"27.2.1","cmn":"Apple M2","hmn":"[7]","ty":"0","oem":"Open Browser","pro":"mac_open1","t":"0047518899","m":"32 chars sha256:0d9bd928056c"},"send_ms":8833,"response":"HTTP/1.1 404 Not Found","response_ms":8862}
+{"id":15,"ms":8547,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/1620.5225.gif","params":{"t":"3862676868","m":"32 chars sha256:0d9bd928056c"},"send_ms":8740,"response":"HTTP/1.1 200","response_ms":8767}
+{"id":25,"ms":8559,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":27,"ms":8560,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":29,"ms":8560,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":36,"ms":8560,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":38,"ms":8561,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":40,"ms":8561,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":72,"ms":8562,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":74,"ms":8563,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":76,"ms":8563,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":104,"ms":8590,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-101}
+{"id":106,"ms":8591,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":108,"ms":8591,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":140,"ms":8659,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-101}
+{"id":142,"ms":8660,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":144,"ms":8663,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":172,"ms":8665,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":174,"ms":8666,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":176,"ms":8668,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":180,"ms":8669,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":182,"ms":8669,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":184,"ms":8671,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":222,"ms":8672,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":224,"ms":8673,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":226,"ms":8673,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":253,"ms":9124,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":255,"ms":9124,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":257,"ms":9125,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{}}
+{"id":280,"ms":9253,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":289,"ms":10122,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-101}
+{"id":299,"ms":11401,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":309,"ms":13066,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/1475.5398.gif","params":{},"send_ms":13067,"response":"HTTP/1.1 200","response_ms":13092}
+{"id":316,"ms":13214,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":324,"ms":13613,"phase":"startup","method":"GET","url":"https://www.gstatic.com/chrome/intelligence/assist/ranker/models/translate/2017/03/~","params":{},"send_ms":14166,"response":"HTTP/1.1 200","response_ms":14336}
+{"id":336,"ms":14976,"phase":"startup","method":"POST","url":"http://twd.f.360.cn/qconf.php","params":{},"send_ms":15052,"body_len":206,"response":"HTTP/1.1 200 OK","response_ms":15067}
+{"id":342,"ms":15068,"phase":"startup","method":"GET","url":"http://dd.browser.360.cn/static/a/653.2486.gif","params":{"t":"7586689474","m":"32 chars sha256:0d9bd928056c"},"send_ms":15100,"response":"HTTP/1.1 200 OK","response_ms":15129}
+{"id":348,"ms":15145,"phase":"startup","method":"GET","url":"http://dd.browser.360.cn/static/a/653.1477.gif","params":{"t":"5114321482","m":"32 chars sha256:0d9bd928056c"},"send_ms":15145,"response":"HTTP/1.1 200 OK","response_ms":15172}
+{"id":351,"ms":16311,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":368,"ms":18441,"phase":"scholar","method":"GET","url":"https://scholar.google.com/","params":{}}
+{"id":384,"ms":21069,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":394,"ms":27258,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":411,"ms":30451,"phase":"wiki","method":"GET","url":"https://en.wikipedia.org/wiki/Graph_theory","params":{}}
+{"id":430,"ms":37022,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":447,"ms":42478,"phase":"arxiv","method":"GET","url":"https://arxiv.org/abs/1706.03762","params":{},"send_ms":42866,"response":"HTTP/1.1 200","response_ms":43037}
+{"id":463,"ms":43056,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/arXiv.css","params":{"v":"[8]"},"send_ms":43059,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43235}
+{"id":469,"ms":43056,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/browse_search.css","params":{},"send_ms":43062,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43240}
+{"id":475,"ms":43057,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/~","params":{},"send_ms":43090,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43301}
+{"id":482,"ms":43058,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts.css","params":{},"send_ms":43090,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43301}
+{"id":487,"ms":43060,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/accordion.js","params":{},"send_ms":43070,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43298}
+{"id":493,"ms":43061,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/optin-modal.js","params":{"v":"[8]"},"send_ms":43071,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43298}
+{"id":499,"ms":43062,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/tooltip.css","params":{},"send_ms":43071,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43298}
+{"id":505,"ms":43062,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/js/bibex-dev/bibex.css","params":{"20200709":"[0]"},"send_ms":43090,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43300}
+{"id":510,"ms":43063,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/mathjaxToggle.min.js","params":{},"send_ms":43071,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43299}
+{"id":516,"ms":43063,"phase":"arxiv","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"1583255124","m":"32 chars sha256:50e94847edbe"},"send_ms":43071,"referer":"https://arxiv.org/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43099}
+{"id":521,"ms":43064,"phase":"arxiv","method":"GET","url":"https://code.jquery.com/jquery-latest.min.js","params":{},"send_ms":43292,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43501}
+{"id":528,"ms":43064,"phase":"arxiv","method":"GET","url":"https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js","params":{},"send_ms":43188,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43239}
+{"id":535,"ms":43065,"phase":"arxiv","method":"GET","url":"https://cdn.jsdelivr.net/npm/dompurify@2.3.5/dist/purify.min.js","params":{},"send_ms":43188,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43236}
+{"id":540,"ms":43067,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/toggle-labs.js","params":{"20241022":"[0]"},"send_ms":43071,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43299}
+{"id":546,"ms":43068,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/cite.js","params":{},"send_ms":43072,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43299}
+{"id":552,"ms":43070,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg","params":{},"send_ms":43090,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43301}
+{"id":557,"ms":43070,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/base/1.0.1/css/abs.css","params":{},"send_ms":43072,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43300}
+{"id":574,"ms":43424,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png","params":{},"send_ms":43424,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43597}
+{"id":582,"ms":43481,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png","params":{},"send_ms":43482,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43652}
+{"id":588,"ms":43630,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/chrome/banner.js","params":{},"send_ms":43631,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43804}
+{"id":594,"ms":43630,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/chrome/header.js","params":{},"send_ms":43631,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43806}
+{"id":600,"ms":43630,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/arXiv-print.css","params":{"v":"[8]"},"send_ms":43631,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43805}
+{"id":606,"ms":43642,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/MathJax.js","params":{},"send_ms":43643,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":43814}
+{"id":612,"ms":43650,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Regular.woff2","params":{},"net_error":-400}
+{"id":614,"ms":43650,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/~","params":{},"net_error":-400}
+{"id":616,"ms":43652,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Medium.woff2","params":{},"net_error":-400}
+{"id":618,"ms":43718,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Regular.woff2","params":{},"send_ms":44070,"referer":"https://static.arxiv.org/static/design-system/latest/fonts.css","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44417}
+{"id":626,"ms":43718,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/~","params":{},"send_ms":44070,"referer":"https://static.arxiv.org/static/design-system/latest/fonts.css","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44244}
+{"id":634,"ms":43719,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Medium.woff2","params":{},"send_ms":44070,"referer":"https://static.arxiv.org/static/design-system/latest/fonts.css","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44416}
+{"id":642,"ms":43810,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/json/announcements.json","params":{},"send_ms":44070,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44416}
+{"id":650,"ms":43815,"phase":"arxiv","method":"GET","url":"https://arxiv.org/institutional_banner","params":{},"send_ms":43816,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44291}
+{"id":656,"ms":43834,"phase":"arxiv","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"}}
+{"id":663,"ms":43847,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/jax/input/TeX/config.js","params":{"V":"[5]"},"send_ms":43848,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44022}
+{"id":669,"ms":43847,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/jax/output/HTML-CSS/config.js","params":{"V":"[5]"},"send_ms":43848,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44023}
+{"id":675,"ms":44024,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/extensions/tex2jax.js","params":{"V":"[5]"},"send_ms":44025,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44196}
+{"id":691,"ms":44654,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/site.webmanifest","params":{},"send_ms":44654,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44826}
+{"id":698,"ms":44655,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png","params":{},"send_ms":44656,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":44827}
+{"id":704,"ms":44966,"phase":"arxiv","method":"GET","url":"https://macact.browser.360.cn/api/getActInfo","params":{},"net_error":-105}
+{"id":710,"ms":44966,"phase":"arxiv","method":"GET","url":"https://browser.360.cn/ee/ntp/event.html","params":{"7553721168":"[0]"},"send_ms":45017,"response":"HTTP/1.1 200","response_ms":45023}
+{"id":722,"ms":45419,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/extensions/MathMenu.js","params":{"V":"[5]"},"send_ms":45420,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":45696}
+{"id":730,"ms":46418,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/extensions/MathZoom.js","params":{"V":"[5]"},"send_ms":46419,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":46593}
+{"id":743,"ms":47057,"phase":"ipinfo","method":"GET","url":"https://ipinfo.io/json","params":{},"send_ms":47429,"response":"HTTP/1.1 200","response_ms":47804}
+{"id":759,"ms":47816,"phase":"ipinfo","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"5864341900","m":"32 chars sha256:50e94847edbe"},"send_ms":47817,"referer":"https://ipinfo.io/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":47844}
+{"id":764,"ms":47836,"phase":"ipinfo","method":"GET","url":"https://ipinfo.io/favicon.ico","params":{},"send_ms":47845,"referer":"https://ipinfo.io/json","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":48221}
+{"id":783,"ms":51683,"phase":"cf","method":"GET","url":"https://www.cloudflare.com/cdn-cgi/trace","params":{},"send_ms":51804,"response":"HTTP/1.1 200","response_ms":51848}
+{"id":799,"ms":51856,"phase":"cf","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"6329086177","m":"32 chars sha256:50e94847edbe"},"send_ms":51856,"referer":"https://www.cloudflare.com/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":51879}
+{"id":804,"ms":51875,"phase":"cf","method":"GET","url":"https://www.cloudflare.com/favicon.ico","params":{},"send_ms":51875,"referer":"https://www.cloudflare.com/cdn-cgi/trace","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":51946}
+{"id":810,"ms":53781,"phase":"cf","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-100}
+{"id":820,"ms":54743,"phase":"cf","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"}}
+{"id":836,"ms":55754,"phase":"marker","method":"GET","url":"https://example.com/","params":{"study":"ob-audit-u43"},"send_ms":56234,"response":"HTTP/1.1 200","response_ms":57319}
+{"id":855,"ms":57324,"phase":"marker","method":"GET","url":"https://example.com/s.js","params":{},"send_ms":57326,"referer":"https://example.com/","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":57488}
+{"id":865,"ms":57328,"phase":"marker","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"3017822368","m":"32 chars sha256:50e94847edbe"},"send_ms":57328,"referer":"https://example.com/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":57353}
+{"id":871,"ms":57703,"phase":"marker","method":"GET","url":"https://translate.googleapis.com/translate_a/l","params":{"client":"[6]","hl":"[2]","key":"[39]"},"send_ms":58340,"response":"HTTP/1.1 200","response_ms":58535}
+{"id":885,"ms":60811,"phase":"reload","method":"GET","url":"https://example.com/","params":{"study":"ob-audit-u43"},"send_ms":60816,"response":"HTTP/1.1 200","response_ms":60864}
+{"id":898,"ms":60867,"phase":"reload","method":"GET","url":"https://example.com/s.js","params":{},"send_ms":60868,"referer":"https://example.com/","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":60913}
+{"id":905,"ms":60869,"phase":"reload","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"4925348145","m":"32 chars sha256:50e94847edbe"},"send_ms":60870,"referer":"https://example.com/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":60896}
+{"id":910,"ms":62887,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/cvers.dat","params":{},"send_ms":62967,"response":"HTTP/1.1 200 OK","response_ms":63266}
+{"id":918,"ms":63271,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/co_141.dat","params":{},"send_ms":63272,"response":"HTTP/1.1 200 OK","response_ms":63323}
+{"id":921,"ms":63271,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/ext_108.dat","params":{},"send_ms":63315,"response":"HTTP/1.1 200 OK","response_ms":63361}
+{"id":926,"ms":63273,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/gw_82.dat","params":{},"send_ms":63320,"response":"HTTP/1.1 200 OK","response_ms":63370}
+{"id":931,"ms":63274,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/ua_42.dat","params":{},"send_ms":63321,"response":"HTTP/1.1 200 OK","response_ms":63374}
+{"id":936,"ms":63275,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/asup_29.dat","params":{},"send_ms":63321,"response":"HTTP/1.1 200 OK","response_ms":63369}
+{"id":941,"ms":63275,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/ect_25.dat","params":{},"send_ms":63370,"response":"HTTP/1.1 200 OK","response_ms":63421}
+{"id":946,"ms":63276,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/p2p_23.dat","params":{},"send_ms":63374,"response":"HTTP/1.1 200 OK","response_ms":63420}
+{"id":949,"ms":63276,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/khtn_23.dat","params":{},"send_ms":63421,"response":"HTTP/1.1 200 OK","response_ms":63471}
+{"id":952,"ms":63276,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/sesafe_19.dat","params":{},"send_ms":63472,"response":"HTTP/1.1 200 OK","response_ms":63554}
+{"id":955,"ms":63277,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/gamebox_17.dat","params":{},"send_ms":63555,"response":"HTTP/1.1 200 OK","response_ms":63606}
+{"id":958,"ms":63277,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/kttex_15.dat","params":{},"send_ms":63592,"response":"HTTP/1.1 200 OK","response_ms":63611}
+{"id":961,"ms":63277,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/fwl_15.dat","params":{},"send_ms":63607,"response":"HTTP/1.1 200 OK","response_ms":63656}
+{"id":964,"ms":63278,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/meta_9.dat","params":{},"send_ms":63611,"response":"HTTP/1.1 200 OK","response_ms":63624}
+{"id":967,"ms":63278,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/eal_8.dat","params":{},"send_ms":63624,"response":"HTTP/1.1 200 OK","response_ms":63637}
+{"id":970,"ms":63278,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/extm_7.dat","params":{},"send_ms":63637,"response":"HTTP/1.1 200 OK","response_ms":63650}
+{"id":973,"ms":63278,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/crl_6.dat","params":{},"send_ms":63646,"response":"HTTP/1.1 200 OK","response_ms":63695}
+{"id":976,"ms":63279,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/plugs_5.dat","params":{},"send_ms":63650,"response":"HTTP/1.1 200 OK","response_ms":63699}
+{"id":979,"ms":63279,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/thunder_5.dat","params":{},"send_ms":63650,"response":"HTTP/1.1 200 OK","response_ms":63663}
+{"id":982,"ms":63279,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/itse_4.dat","params":{},"send_ms":63658,"response":"HTTP/1.1 200 OK","response_ms":63722}
+{"id":985,"ms":63279,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/exttry_4.dat","params":{},"send_ms":63663,"response":"HTTP/1.1 200 OK","response_ms":63676}
+{"id":988,"ms":63280,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/tbcw_4.dat","params":{},"send_ms":63677,"response":"HTTP/1.1 200 OK","response_ms":63693}
+{"id":991,"ms":63280,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/bbl_4.dat","params":{},"send_ms":63696,"response":"HTTP/1.1 200 OK","response_ms":63722}
+{"id":994,"ms":63280,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/crmd_3.dat","params":{},"send_ms":63700,"response":"HTTP/1.1 200 OK","response_ms":63747}
+{"id":997,"ms":63280,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/promo_3.dat","params":{},"send_ms":63723,"response":"HTTP/1.1 200 OK","response_ms":63736}
+{"id":1000,"ms":63281,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/extload_3.dat","params":{},"send_ms":63723,"response":"HTTP/1.1 200 OK","response_ms":64026}
+{"id":1003,"ms":63281,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/kdt_3.dat","params":{},"send_ms":63736,"response":"HTTP/1.1 200 OK","response_ms":63753}
+{"id":1006,"ms":63281,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/text_3.dat","params":{},"send_ms":63753,"response":"HTTP/1.1 200 OK","response_ms":63767}
+{"id":1009,"ms":63282,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/ime_2.dat","params":{},"send_ms":63768,"response":"HTTP/1.1 200 OK","response_ms":63782}
+{"id":1012,"ms":63282,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/itsebl_2.dat","params":{},"send_ms":63782,"response":"HTTP/1.1 200 OK","response_ms":63795}
+{"id":1015,"ms":63282,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/jpl_2.dat","params":{},"send_ms":63796,"response":"HTTP/1.1 200 OK","response_ms":63808}
+{"id":1018,"ms":63283,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/recall_2.dat","params":{},"send_ms":63808,"response":"HTTP/1.1 200 OK","response_ms":63821}
+{"id":1021,"ms":63283,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/fdaibfi_2.dat","params":{},"send_ms":63821,"response":"HTTP/1.1 200 OK","response_ms":63834}
+{"id":1024,"ms":63283,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/ktt_2.dat","params":{},"send_ms":63835,"response":"HTTP/1.1 200 OK","response_ms":63849}
+{"id":1027,"ms":63284,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/mnr_1.dat","params":{},"send_ms":63849,"response":"HTTP/1.1 200 OK","response_ms":63861}
+{"id":1030,"ms":63284,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/ppe_1.dat","params":{},"send_ms":63862,"response":"HTTP/1.1 200 OK","response_ms":63874}
+{"id":1033,"ms":63284,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/pph_1.dat","params":{},"send_ms":63953,"response":"HTTP/1.1 200 OK","response_ms":63968}
+{"id":1036,"ms":63284,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/wan360_as_1.dat","params":{},"send_ms":63996,"response":"HTTP/1.1 200 OK","response_ms":64010}
+{"id":1039,"ms":63284,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/fst_1.dat","params":{},"send_ms":64010,"response":"HTTP/1.1 200 OK","response_ms":64022}
+{"id":1042,"ms":63285,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/gameschema_0.dat","params":{},"send_ms":64023,"response":"HTTP/1.1 200 OK","response_ms":64035}
+{"id":1045,"ms":63285,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/notrans_0.dat","params":{},"send_ms":64027,"response":"HTTP/1.1 200 OK","response_ms":64078}
+{"id":1048,"ms":63285,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/doh_0.dat","params":{},"send_ms":64038,"response":"HTTP/1.1 200 OK","response_ms":64050}
+{"id":1051,"ms":63285,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vk_0.dat","params":{},"send_ms":64041,"response":"HTTP/1.1 200 OK","response_ms":64088}
+{"id":1054,"ms":63287,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/wlddynwl_0.dat","params":{},"send_ms":64051,"response":"HTTP/1.1 200 OK","response_ms":64091}
+{"id":1057,"ms":63287,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/youxipay_0.dat","params":{},"send_ms":64078,"response":"HTTP/1.1 200 OK","response_ms":64125}
+{"id":1060,"ms":63287,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/sbn_0.dat","params":{},"send_ms":64088,"response":"HTTP/1.1 200 OK","response_ms":64136}
+{"id":1063,"ms":63287,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/fc_0.dat","params":{},"send_ms":64092,"response":"HTTP/1.1 200 OK","response_ms":64104}
+{"id":1066,"ms":63287,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/kta_0.dat","params":{},"send_ms":64106,"response":"HTTP/1.1 200 OK","response_ms":64117}
+{"id":1069,"ms":63288,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/kti_0.dat","params":{},"send_ms":64118,"response":"HTTP/1.1 200 OK","response_ms":64131}
+{"id":1072,"ms":63288,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/flv_0.dat","params":{},"send_ms":64125,"response":"HTTP/1.1 200 OK","response_ms":64172}
+{"id":1075,"ms":63288,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/asup_ee_0.dat","params":{},"send_ms":64132,"response":"HTTP/1.1 200 OK","response_ms":64144}
+{"id":1078,"ms":63288,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/cdn_0.dat","params":{},"send_ms":64137,"response":"HTTP/1.1 404 Not Found","response_ms":64461}
+{"id":1081,"ms":63288,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/gameapis_0.dat","params":{},"send_ms":64145,"response":"HTTP/1.1 200 OK","response_ms":64157}
+{"id":1084,"ms":63289,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/miniz_0.dat","params":{},"send_ms":64158,"response":"HTTP/1.1 200 OK","response_ms":64170}
+{"id":1088,"ms":63615,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vcu_125.dat","params":{},"send_ms":64170,"response":"HTTP/1.1 200 OK","response_ms":64183}
+{"id":1091,"ms":63798,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/gmwl_75.dat","params":{},"send_ms":64172,"response":"HTTP/1.1 200 OK","response_ms":64219}
+{"id":1094,"ms":63798,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vblu_69.dat","params":{},"send_ms":64183,"response":"HTTP/1.1 200 OK","response_ms":64195}
+{"id":1097,"ms":63798,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vcss_66.dat","params":{},"send_ms":64197,"response":"HTTP/1.1 200 OK","response_ms":64209}
+{"id":1100,"ms":63799,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vdjs_7.dat","params":{},"send_ms":64210,"response":"HTTP/1.1 200 OK","response_ms":64223}
+{"id":1103,"ms":63799,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vcwu_1.dat","params":{},"send_ms":64220,"response":"HTTP/1.1 200 OK","response_ms":64268}
+{"id":1106,"ms":63799,"phase":"reload","method":"GET","url":"http://se.360.cn/cc/vwlu_0.dat","params":{},"send_ms":64248,"response":"HTTP/1.1 200 OK","response_ms":64289}
+{"id":1118,"ms":64637,"phase":"bad","method":"GET","url":"https://ob-audit-404.invalid/paper/demo","params":{"scope":"ob-audit-u57"},"net_error":-105}
+{"id":1130,"ms":66181,"phase":"bad","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"}}
+{"id":1141,"ms":66953,"phase":"bad","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{"cup2key":"[46]","cup2hreq":"[64]"},"send_ms":67533,"response":"HTTP/1.1 200","response_ms":67740}
+{"id":1158,"ms":67793,"phase":"bad","method":"GET","url":"http://chrome.360.cn/errorpage/error.js","params":{},"send_ms":67885,"response":"HTTP/1.1 200 OK","response_ms":67892}
+{"id":1164,"ms":67810,"phase":"bad","method":"GET","url":"http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/~/~","params":{},"send_ms":67812,"response":"HTTP/1.1 200 OK","response_ms":73346}
+{"id":1177,"ms":68221,"phase":"bad","method":"GET","url":"https://www.so.com/brw","params":{"src":"360chrome_105","u":"https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"},"send_ms":68370,"response":"HTTP/1.1 200 OK","response_ms":68404}
+{"id":1185,"ms":68497,"phase":"bad","method":"GET","url":"https://ss1.360tres.com/lib/jquery/162.js","params":{"v":"[1]"},"send_ms":68613,"referer":"https://www.so.com/brw","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":68706}
+{"id":1192,"ms":68497,"phase":"bad","method":"GET","url":"https://ss1.360tres.com/monitor/;monitor/fd7e782a.js","params":{},"send_ms":68613,"referer":"https://www.so.com/brw","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":68752}
+{"id":1212,"ms":68823,"phase":"bad","method":"GET","url":"https://www.so.com/zt/api/hotword.js","params":{"t":"1797815951150","_":"[13]"},"send_ms":68824,"referer":"https://www.so.com/brw","ref_has_query":true,"response":"HTTP/1.1 200 OK","response_ms":68855}
+{"id":1218,"ms":68824,"phase":"bad","method":"GET","url":"https://query.rec.360.cn/gasucs/query_rec","params":{"callback":"[11]","src":"so_brw","ret_type":"[5]","_":"[13]"},"send_ms":68925,"referer":"https://www.so.com/brw","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":68969}
+{"id":1225,"ms":68825,"phase":"bad","method":"GET","url":"https://s.360.cn/so/srp.gif","params":{"p":"[0]","u":"[23]","id":"47 chars sha256:ac456177e5a6","guid":"47 chars sha256:ac456177e5a6","pro":"www","pid":"browser","q":"https%3A%2F%2Fob-audit-404.invalid%2Fpaper%2Fdemo%3Fscope%3Dob-audit-u57%23onlylocal","t":"1797815951149"},"send_ms":68892,"referer":"https://www.so.com/brw","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":68919}
+{"id":1232,"ms":68831,"phase":"bad","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"}}
+{"id":1252,"ms":68976,"phase":"bad","method":"GET","url":"http://p3.qhimg.com/t019251976d475aa83f.png","params":{},"send_ms":69058,"response":"HTTP/1.1 200 OK","response_ms":69167}
+{"id":1258,"ms":68979,"phase":"bad","method":"GET","url":"https://so1.360tres.com/t016e66672bbb448908.png","params":{},"send_ms":69011,"referer":"https://www.so.com/brw","ref_has_query":true,"response":"HTTP/1.1 200","response_ms":69057}
+{"id":1274,"ms":74303,"phase":"blank","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"net_error":-101}
+{"id":1283,"ms":74439,"phase":"idle","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{},"send_ms":75114,"net_error":-100,"response":"HTTP/1.1 200","response_ms":75314}
+{"id":1295,"ms":74969,"phase":"idle","method":"GET","url":"https://scholar.work/update/config_mac_arm.ini","params":{"0814065148":"[0]"},"send_ms":75096,"response":"HTTP/1.1 404","response_ms":75143}
+{"id":1307,"ms":75317,"phase":"idle","method":"GET","url":"http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/~/~","params":{},"send_ms":75317,"response":"HTTP/1.1 200 OK","response_ms":75493}
+{"id":1312,"ms":75640,"phase":"idle","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{},"send_ms":75640,"response":"HTTP/1.1 200","response_ms":75845}
+{"id":1315,"ms":76176,"phase":"idle","method":"GET","url":"http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/V3P1l2hLvLw_7/~","params":{},"send_ms":76176,"response":"HTTP/1.1 200 OK","response_ms":76350}
+{"id":1318,"ms":76511,"phase":"idle","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{},"send_ms":76512,"response":"HTTP/1.1 200","response_ms":76714}
+{"id":1323,"ms":77383,"phase":"idle","method":"GET","url":"http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/~/~","params":{},"send_ms":77383,"response":"HTTP/1.1 200 OK","response_ms":77561}
+{"id":1328,"ms":77713,"phase":"idle","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{},"send_ms":77713,"response":"HTTP/1.1 200","response_ms":77913}
+{"id":1331,"ms":77916,"phase":"idle","method":"GET","url":"http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/~/~","params":{},"send_ms":77916,"response":"HTTP/1.1 200 OK","response_ms":78095}
+{"id":1334,"ms":78246,"phase":"idle","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{},"send_ms":78247,"response":"HTTP/1.1 200","response_ms":78450}
+{"id":1340,"ms":78787,"phase":"idle","method":"GET","url":"http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/~/~","params":{},"send_ms":78788,"response":"HTTP/1.1 200 OK","response_ms":84309}
+{"id":1349,"ms":80013,"phase":"idle","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"}}
+{"id":1359,"ms":80263,"phase":"idle","method":"GET","url":"http://dd.browser.360.cn/static/a/653.2273.gif","params":{"t":"0323570238","m":"32 chars sha256:0d9bd928056c"},"send_ms":80306,"response":"HTTP/1.1 200 OK","response_ms":80333}
+{"id":1371,"ms":84984,"phase":"idle","method":"POST","url":"https://update.googleapis.com/service/update2/json","params":{},"send_ms":85520,"response":"HTTP/1.1 200","response_ms":85710}
+{"id":1382,"ms":86118,"phase":"idle","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"}}

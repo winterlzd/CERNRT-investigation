@@ -1,0 +1,27 @@
+{
+  "raw_sha256": "fc9764d3b14a151d60d9ae51064ffc8d50719848f42129f3d6f49f5111e63c3b",
+  "events": 167789,
+  "first_action_ms": 1797818800628,
+  "origins": {
+    "scholar.edu.cn": 3,
+    "arxiv.org": 1,
+    "github.com": 1,
+    "pubmed.ncbi.nlm.nih.gov": 1,
+    "www.biorxiv.org": 1,
+    "www.nature.com": 1,
+    "www.wikidata.org": 1,
+    "openai.com": 1,
+    "claude.com": 2,
+    "notebook.google": 1,
+    "stackoverflow.com": 3,
+    "pypi.org": 1,
+    "api.crossref.org": 1,
+    "ieeexplore.ieee.org": 2,
+    "www.sciencedirect.com": 3,
+    "link.springer.com": 1,
+    "www.semanticscholar.org": 1,
+    "www.researchgate.net": 3
+  },
+  "matched_headers": [],
+  "mode": "Default"
+}

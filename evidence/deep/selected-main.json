@@ -1,0 +1,117 @@
+[
+  {
+    "time": 1797816998915,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_ALIVE",
+    "params": {
+      "source_dependency": {
+        "id": -2147483635,
+        "type": 6
+      }
+    }
+  },
+  {
+    "time": 1797816998915,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "TCP_CONNECT",
+    "params": {}
+  },
+  {
+    "time": 1797816998915,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "TCP_CONNECT_ATTEMPT",
+    "params": {
+      "address": "123.6.49.138:80"
+    }
+  },
+  {
+    "time": 1797816998929,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "TCP_CONNECT_ATTEMPT",
+    "params": {}
+  },
+  {
+    "time": 1797816998929,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "TCP_CONNECT",
+    "params": {
+      "local_address": "10.26.90.254:50710",
+      "remote_address": "123.6.49.138:80"
+    }
+  },
+  {
+    "time": 1797816998930,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_SENT",
+    "params": {
+      "byte_count": 16
+    },
+    "hash": "f829c9ead58e74bc81b1123e9108cb933e94e286ae076c0b15e9b9040b2759ed"
+  },
+  {
+    "time": 1797816998930,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_SENT",
+    "params": {
+      "byte_count": 110
+    },
+    "hash": "d1b9548f7c78b0ed5732cb519c6236d8707cc5e10a7412bbb880622d4019fbd9"
+  },
+  {
+    "time": 1797816998944,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_RECEIVED",
+    "params": {
+      "byte_count": 72
+    },
+    "hash": "19d60e812d1ef0a3fa4611d7dfca0ccd123f338171bc931b285bdf2e35a0bb13"
+  },
+  {
+    "time": 1797816998949,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_SENT",
+    "params": {
+      "byte_count": 270
+    },
+    "hash": "6b064ed050101d908fc12b3d15e5d0055a4e9f0d299aaf460d8df8d0ac288a11"
+  },
+  {
+    "time": 1797816998963,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_RECEIVED",
+    "params": {
+      "byte_count": 256
+    },
+    "hash": "f613a4454ee47a3ee0dee0de94f12598f3bc3bb3db6a9ea10654559de6d27b5c"
+  },
+  {
+    "time": 1797816998966,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_SENT",
+    "params": {
+      "byte_count": 190
+    },
+    "hash": "abfc97ec701f3089db96f133e55b61ebb7ed379e616d803d53306f7d0e36d3dc"
+  },
+  {
+    "time": 1797816998981,
+    "id": -2147483630,
+    "type": "SOCKET",
+    "event": "SOCKET_BYTES_RECEIVED",
+    "params": {
+      "byte_count": 16
+    },
+    "hash": "982f28c08678488b98ab2bb4c89fe56beae5a442599aaee39d0db23cd30fbefe"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "source": "wire",
+  "raw_sha256": "b839d81ecea5549938668ecb438ea3aee5b107da521c2353a9a2b1a1694ecdb7",
+  "start_ms": 1797817278420,
+  "events": 40911,
+  "jobs": 329,
+  "domains": [
+    [
+      "doh.scholar.work",
+      126
+    ],
+    [
+      "se.360.cn",
+      61
+    ],
+    [
+      "se2.360simg.com",
+      27
+    ],
+    [
+      "static.arxiv.org",
+      19
+    ],
+    [
+      "dd.browser.360.cn",
+      17
+    ],
+    [
+      "arxiv.org",
+      14
+    ],
+    [
+      "se1.360simg.com",
+      11
+    ],
+    [
+      "scholar.google.com",
+      7
+    ],
+    [
+      "cloud.browser.360.cn",
+      6
+    ],
+    [
+      "content-autofill.googleapis.com",
+      3
+    ],
+    [
+      "browser.360.cn",
+      3
+    ],
+    [
+      "update.googleapis.com",
+      3
+    ],
+    [
+      "edgedl.me.gvt1.com",
+      3
+    ],
+    [
+      "www.google.com",
+      2
+    ],
+    [
+      "cdn.jsdelivr.net",
+      2
+    ],
+    [
+      "example.com",
+      2
+    ],
+    [
+      "www.so.com",
+      2
+    ],
+    [
+      "ss1.360tres.com",
+      2
+    ],
+    [
+      "seupdate.360safe.com",
+      1
+    ],
+    [
+      "www.gstatic.com",
+      1
+    ],
+    [
+      "twd.f.360.cn",
+      1
+    ],
+    [
+      "scholar.google.com.hk",
+      1
+    ],
+    [
+      "code.jquery.com",
+      1
+    ],
+    [
+      "macact.browser.360.cn",
+      1
+    ],
+    [
+      "ipinfo.io",
+      1
+    ],
+    [
+      "www.cloudflare.com",
+      1
+    ],
+    [
+      "translate.googleapis.com",
+      1
+    ],
+    [
+      "ob-audit-404.invalid",
+      1
+    ],
+    [
+      "chrome.360.cn",
+      1
+    ],
+    [
+      "query.rec.360.cn",
+      1
+    ],
+    [
+      "s.360.cn",
+      1
+    ],
+    [
+      "p3.qhimg.com",
+      1
+    ],
+    [
+      "scholar.work",
+      1
+    ],
+    [
+      "qcdn.zhaomi.cn",
+      1
+    ],
+    [
+      "p4.qhimg.com",
+      1
+    ],
+    [
+      "site.browser.360.cn",
+      1
+    ],
+    [
+      "se3.360simg.com",
+      1
+    ]
+  ],
+  "tls_sockets": {
+    "257": "205.164.50.206:443",
+    "104": "205.164.50.206:443",
+    "269": "205.164.50.206:443",
+    "242": "205.164.50.206:443",
+    "1106": "205.164.50.206:443"
+  },
+  "capture": "Everything"
+}

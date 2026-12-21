@@ -1,0 +1,9 @@
+OK browser 35 frames, all en0 packet bytes and times match classic PCAP, keepalive sequences {'1.192.137.10': {1724577990, 1724577991}, '10.26.90.254': {561079044, 561079045}}
+OK target 4750 frames, all en0 packet bytes and times match classic PCAP, keepalive sequences {'1.192.137.10': {1724578006, 1724578007}, '10.26.90.254': {561079060, 561079061}}
+OK binary exchange, all 7 TCP payloads match NetLog
+OK TLS Certificate message, exact leaf and CA for scholar.google.com, port 52727
+OK TLS Certificate message, exact leaf and CA for scholar.google.com, port 52728
+OK system DNS exchange, both proxy CONNECTs and khtn_23.dat body
+OK 6 HTTP forms and corresponding replies, Scholar title, PNG download and cached JPEG digest
+OK selected 5 navigation beacons and 7 requests containing the full failed URL
+OK wire 5 navigation beacons and 4 requests containing the full failed URL

@@ -1,0 +1,30 @@
+2026-09-25 05:54:30.476170-07:00 /Users/zhendong/Library/LaunchAgents/com.google.keystone.xpcservice.plist (None, '', False)
+2026-09-25 05:54:30.475892-07:00 /Users/zhendong/Library/LaunchAgents/com.google.keystone.agent.plist (None, '', False)
+2026-12-05 02:41:27.916207-08:00 /Users/zhendong/Library/LaunchAgents/io.github.rmvdesi.obsidian-prism.plist ('io.github.rmvdesi.obsidian-prism', '/Users/zhendong/Library/Application Support/obsidian-prism/obsidian-prism-watcher', False)
+2026-12-18 19:26:08.125238-08:00 /Users/zhendong/Library/LaunchAgents/com.yetone.magpie.plist ('com.yetone.magpie', '/Applications/magpie.app/Contents/MacOS/magpie', False)
+2026-09-24 05:08:09.829321-07:00 /Users/zhendong/Library/LaunchAgents/com.google.GoogleUpdater.wake.plist ('com.google.GoogleUpdater.wake', '/Users/zhendong/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater', False)
+2026-12-20 17:08:59.622521-08:00 /Users/zhendong/Library/Preferences/net.open.browser.plist 
+2026-12-20 16:51:49.602737-08:00 /Users/zhendong/Library/Preferences/com.apple.proactive.PersonalizationPortrait.plist 
+2026-12-20 16:51:49.606281-08:00 /Users/zhendong/Library/Preferences/com.apple.corespotlightui.plist 
+2026-12-20 16:52:09.597292-08:00 /Users/zhendong/Library/Preferences/com.apple.GamePolicyAgent.plist 
+2026-12-20 16:51:39.596050-08:00 /Users/zhendong/Library/Preferences/com.apple.icloud.searchpartyuseragent.plist 
+2026-12-20 16:51:47.227422-08:00 /Users/zhendong/Library/Application Support/Open Browser 
+2026-12-20 16:51:47.825838-08:00 /Users/zhendong/Library/Caches/Open Browser 
+2026-11-15 17:01:46.494074-08:00 /Library/LaunchAgents/com.google.keystone.xpcservice.plist (None, '', False)
+2026-09-14 07:20:01-07:00 /Library/LaunchAgents/com.displaylink.loginscreen.plist ('com.displaylink.DisplayLinkUserAgent', '/usr/bin/open', False)
+2026-11-15 17:01:46.493774-08:00 /Library/LaunchAgents/com.google.keystone.agent.plist (None, '', False)
+2026-11-23 02:34:06-08:00 /Library/LaunchAgents/com.netease.uuremote.agent.plist ('com.netease.uuremote.agent', '/Applications/UURemote.app/Contents/MacOS/UURemoteService', False)
+2026-09-07 07:06:41.454129-07:00 /Library/LaunchDaemons/com.autodesk.adskaccessservicehost.plist ('com.autodesk.adskaccessservicehost', '/Library/Application Support/Autodesk/AdODIS/V1/Setup/AdskAccessServiceHost', False)
+2026-08-18 19:40:23.210892-07:00 /Library/LaunchDaemons/dev.orbstack.OrbStack.privhelper.plist ('dev.orbstack.OrbStack.privhelper', '/Library/PrivilegedHelperTools/dev.orbstack.OrbStack.privhelper', False)
+2026-09-07 07:07:00.319591-07:00 /Library/LaunchDaemons/com.autodesk.cer.plist ('com.autodesk.cer', '/Library/Application Support/Autodesk/AdskCER/service/cer_service', False)
+2025-11-26 00:06:46-08:00 /Library/LaunchDaemons/com.autodesk.AdskLicensingService.plist ('com.autodesk.AdskLicensingService', '/Library/Application Support/Autodesk/AdskLicensing/Current/AdskLicensingService/AdskLicensingService', False)
+2026-11-23 02:34:06-08:00 /Library/LaunchDaemons/com.netease.uuremote.daemon.plist ('com.netease.uuremote.daemon', '/Applications/UURemote.app/Contents/MacOS/UURemoteDaemon', False)
+2026-12-20 16:53:11.635202-08:00 /Library/Preferences/com.apple.networkextension.plist 
+[Errno 1] Operation not permitted: '/Library/Caches/com.apple.amsengagementd.classicdatavault'
+Checking /etc True
+Checking /usr/local/bin True
+Checking /opt/homebrew/bin True
+/opt/homebrew/bin/mitmproxy
+Checking /Library/Application Support True
+Checking /Users/zhendong/Library/Application Support/Open Browser/NativeMessagingHosts True
+Checking /Users/zhendong/Library/Application Support/Open Browser/Default/Extensions False

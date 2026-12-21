@@ -1,0 +1,12 @@
+2026-12-20 17:48:34.553197-08:00
+lsof -nP -a -p 25615 -i
+COMMAND     PID     USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+Open\x20B 25615 zhendong   27u  IPv4 0x4a7e6ed7f1b23128      0t0  TCP 10.26.90.254:64159->1.192.137.10:80 (ESTABLISHED)
+
+nettop -n -L 1 -p 25615 -J bytes_in,bytes_out,rx_dupe,rx_ooo,re-tx
+,bytes_in,bytes_out,rx_dupe,rx_ooo,re-tx,
+Open Browser.25615,444,682,16,0,16,
+tcp4 10.26.90.254:64159<->1.192.137.10:80,444,682,16,0,16,
+
+ps -axo pid,user,comm
+25615 zhendong         /Applications/Open Browser.app/Contents/MacOS/Open Browser

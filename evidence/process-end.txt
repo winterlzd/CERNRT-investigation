@@ -1,0 +1,11 @@
+24812     1 zhendong         /Applications/FlClash.app/Contents/MacOS/FlClash
+24815 24812 root             /Applications/FlClash.app/Contents/MacOS/FlClashCore
+25615     1 zhendong         /Applications/Open Browser.app/Contents/MacOS/Open Browser
+25617     1 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/chrome_crashpad_handler
+25619     1 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/chrome_crashpad_handler
+25624 25615 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/MacOS/Open Browser Helper (GPU)
+25625 25615 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/MacOS/Open Browser Helper
+25626 25615 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/MacOS/Open Browser Helper
+25645 25615 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/MacOS/Open Browser Helper (Renderer)
+25708 25615 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/MacOS/Open Browser Helper
+28585 25615 zhendong         /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/MacOS/Open Browser Helper (Renderer)

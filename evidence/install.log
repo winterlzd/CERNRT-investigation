@@ -1,0 +1,35 @@
+2026-12-20 16:51:36-08 LiudeMacBook-Air Installer[25300]: Open Browser  Installation Log
+2026-12-20 16:51:36-08 LiudeMacBook-Air Installer[25300]: Opened from: /Users/zhendong/Downloads/OpenBrowser-1.1.1057.64.pkg
+2026-12-20 16:51:36-08 LiudeMacBook-Air Installer[25300]: Product archive /Users/zhendong/Downloads/OpenBrowser-1.1.1057.64.pkg trustLevel=350
+2026-12-20 16:51:43-08 LiudeMacBook-Air Installer[25300]: 	Install: "Open Browser"
+2026-12-20 16:51:43-08 LiudeMacBook-Air Installer[25300]: 		OpenBrowser-1.1.1057.64.pkg#Open_Browser.pkg : net.open.browser : 1.1
+2026-12-20 16:51:43-08 LiudeMacBook-Air Installer[25300]: -[IFDInstallController(Private) _buildInstallPlanReturningError:]: file://localhost/Users/zhendong/Downloads/OpenBrowser-1.1.1057.64.pkg#Open_Browser.pkg
+	    "PKLeopardPackage <id=net.open.browser, version=1.1, url=file:///Users/zhendong/Downloads/OpenBrowser-1.1.1057.64.pkg#Open_Browser.pkg>"
+2026-12-20 16:51:44-08 LiudeMacBook-Air installd[25309]: PackageKit: Extracting file:///Users/zhendong/Downloads/OpenBrowser-1.1.1057.64.pkg#Open_Browser.pkg (destination=/Library/InstallerSandboxes/.PKInstallSandboxManager/C27D5192-08EB-4408-9015-0010A948DC17.activeSandbox/Root/Applications, uid=0)
+2026-12-20 16:51:46-08 LiudeMacBook-Air installd[25309]: PackageKit (package_script_service): Preparing to execute script "./postinstall" in /private/tmp/PKInstallSandbox.95ibVF/Scripts/net.open.browser.SrGMHx
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: PackageKit: Preparing to execute script "postinstall" in /tmp/PKInstallSandbox.95ibVF/Scripts/net.open.browser.SrGMHx
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: Set responsibility to pid: 25300, responsible_path: /System/Library/CoreServices/Installer.app/Contents/MacOS/Installer
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: Hosted team responsibility for script set to team:(WS299J65H4)
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: PackageKit: Executing script "postinstall" in /tmp/PKInstallSandbox.95ibVF/Scripts/net.open.browser.SrGMHx
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: 27.2.1
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: PKG_NAME: OpenBrowser-1.1.1057.64
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: PKG_pid：OpenBrowser-1.1.1057.64
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: not need exclude
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: macOS Version is OK ! current macOS Version 27.2.1  verison is higher then 11.0
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: modify permission begin
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: Error: unable to open database "/Users/zhendong/Library/Application Support/com.apple.TCC/TCC.db": unable to open database file
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: Error: unable to open database "/Users/zhendong/Library/Application Support/com.apple.TCC/TCC.db": unable to open database file
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: modify permission end
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: ./postinstall: version is not qualified!
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: PackageKit: Hosted team responsible for script has been cleared.
+2026-12-20 16:51:46-08 LiudeMacBook-Air package_script_service[25327]: Responsibility set back to self.
+2026-12-20 16:51:46-08 LiudeMacBook-Air installd[25309]: PackageKit: Writing receipt for net.open.browser to /
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: oahd translated /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/ffmpeg
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: Touched bundle /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: Touched bundle /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: Touched bundle /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: Touched bundle /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: Touched bundle /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: Touched bundle /Applications/Open Browser.app
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: Installed "Open Browser" ()
+2026-12-20 16:52:01-08 LiudeMacBook-Air installd[25309]: PackageKit: 18.0s elapsed install time

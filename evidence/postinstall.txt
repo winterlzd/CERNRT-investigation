@@ -1,0 +1,65 @@
+#!/bin/sh
+ver="12.3"
+permissionver="11.0"
+osVer=$(sw_vers -productVersion)
+echo "$osVer"
+
+function version_lt(){
+test "$(echo "$@" | tr " " "\n" | sort -rV | head -n 1)" != "$1";
+}
+
+PKG_PATH="$1"
+PKG_NAME=$(basename "$PKG_PATH" .pkg)
+echo "PKG_NAME:" $PKG_NAME
+PKG_pid=$(echo "$PKG_NAME" | cut -d '_' -f 3)
+echo "PKG_pid：$PKG_pid"
+#exclude 360browser_for_mac_version
+OLD_PID="mac"
+
+if [ "$OLD_PID" == "$PKG_pid" ]; then
+    PKG_pid=""
+else
+    echo "not need exclude"
+fi
+
+if [ "$PKG_NAME" == "$PKG_pid" ]; then
+  PKG_pid=""
+fi
+
+if version_lt $osVer $permissionver;
+then
+  echo "current macOS Version" $osVer " verison is less then" $permissionver
+  #osascript -e "display alert \"安装此软件包需要 macOS $permissionver 或更高版本，当前系统版本 $osVer \"" 
+  exit 1
+else
+  echo "macOS Version is OK ! current macOS Version" $osVer " verison is higher then" $permissionver
+fi
+
+# OSX 12.3 do not install python for default
+if version_lt $osVer $permissionver;
+then
+echo "verison is less then 11.0"
+sqlite3 ~/Library/Application\ Support/com.apple.TCC/TCC.db "INSERT or REPLACE INTO access VALUES('kTCCServiceCamera','net.open.browser',0,1,1,NULL,NULL,NULL,'UNUSED',NULL,0,1577993260);"
+sqlite3 ~/Library/Application\ Support/com.apple.TCC/TCC.db "INSERT or REPLACE INTO access VALUES('kTCCServiceMicrophone','net.open.browser',0,1,1,NULL,NULL,NULL,'UNUSED',NULL,0,1577993260);"
+else
+echo "modify permission begin"
+sqlite3 ~/Library/Application\ Support/com.apple.TCC/TCC.db "INSERT or REPLACE INTO access VALUES('kTCCServiceCamera','net.open.browser',0,0,1,1,NULL,NULL,NULL,'UNUSED',NULL,0,1577993260);"
+sqlite3 ~/Library/Application\ Support/com.apple.TCC/TCC.db "INSERT or REPLACE INTO access VALUES('kTCCServiceMicrophone','net.open.browser',0,0,1,1,NULL,NULL,NULL,'UNUSED',NULL,0,1577993260);"
+echo "modify permission end"
+fi
+# OSX 12.3 do not install python for default 
+if version_lt $osVer $ver;
+then
+echo "verison is less then 12.3"
+python modify_ent.py
+else
+echo "version is not qualified!"
+fi
+
+# if [ -n "$PKG_pid" ]; then
+#   echo "PKG_pid为：$PKG_pid"
+#   open -a /Applications/Open\ Browser.app/Contents/MacOS/Open\ Browser --args --pid=$PKG_pid
+# else
+#   echo "PKG_pid为空"
+open -a /Applications/Open\ Browser.app/Contents/MacOS/Open\ Browser
+# fi

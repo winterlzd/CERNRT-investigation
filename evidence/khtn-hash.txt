@@ -1,0 +1,2 @@
+04617d10e83b87022894df3a799a33b5608a61fa0c54cd1b6d37994aef087b6f  /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/khtn.dat
+04617d10e83b87022894df3a799a33b5608a61fa0c54cd1b6d37994aef087b6f  /var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/khtn.dat

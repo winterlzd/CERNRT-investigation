@@ -1,0 +1,160 @@
+{"id":10,"ms":6291,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/830.5103.gif","params":{"t":"5051879012","m":"32 chars sha256:0d9bd928056c"},"send_ms":6574,"response":"HTTP/1.1 200","response_ms":6602}
+{"id":11,"ms":6293,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/963.1402.gif","params":{"t":"4671153377","m":"32 chars sha256:0d9bd928056c"},"send_ms":6574,"response":"HTTP/1.1 200","response_ms":6603}
+{"id":12,"ms":6304,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/785.9905.gif","params":{"t":"4783484373","m":"32 chars sha256:0d9bd928056c"},"send_ms":6574,"response":"HTTP/1.1 200","response_ms":6603}
+{"id":13,"ms":6316,"phase":"startup","method":"GET","url":"https://seupdate.360safe.com/se6/mac.cab","params":{"pid":"guanwang","ver":"1.1.1057.0","ov":"27.2.1","cmn":"Apple M2","hmn":"[7]","ty":"0","oem":"Open Browser","pro":"mac_open1","t":"7329771186","m":"32 chars sha256:0d9bd928056c"},"send_ms":6649,"response":"HTTP/1.1 404 Not Found","response_ms":6676}
+{"id":14,"ms":6316,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/1620.5225.gif","params":{"t":"8629108668","m":"32 chars sha256:0d9bd928056c"},"send_ms":6574,"response":"HTTP/1.1 200","response_ms":6602}
+{"id":24,"ms":6334,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6469}
+{"id":26,"ms":6334,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6469,"response":"HTTP/1.1 200","response_ms":6483}
+{"id":28,"ms":6334,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6469,"response":"HTTP/1.1 200","response_ms":6480}
+{"id":55,"ms":6335,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6469,"response":"HTTP/1.1 200","response_ms":6484}
+{"id":57,"ms":6335,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6469}
+{"id":59,"ms":6335,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6469}
+{"id":86,"ms":6489,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6491,"response":"HTTP/1.1 200","response_ms":6501}
+{"id":88,"ms":6490,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6491}
+{"id":90,"ms":6490,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6491}
+{"id":107,"ms":6517,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6518,"response":"HTTP/1.1 200","response_ms":6531}
+{"id":109,"ms":6518,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6519}
+{"id":111,"ms":6518,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":6519}
+{"id":133,"ms":7486,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":7487,"response":"HTTP/1.1 200","response_ms":7499}
+{"id":135,"ms":7486,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":7487,"response":"HTTP/1.1 200","response_ms":7499}
+{"id":137,"ms":7487,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":7487,"response":"HTTP/1.1 200","response_ms":7500}
+{"id":157,"ms":12509,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/1475.5398.gif","params":{},"send_ms":12626,"response":"HTTP/1.1 200","response_ms":12653}
+{"id":166,"ms":12510,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":12540}
+{"id":168,"ms":12511,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":12540,"response":"HTTP/1.1 200","response_ms":12550}
+{"id":170,"ms":12512,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":12540}
+{"id":190,"ms":12551,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":12552,"response":"HTTP/1.1 200","response_ms":12562}
+{"id":192,"ms":12552,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":12552}
+{"id":194,"ms":12552,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":12552}
+{"id":210,"ms":14316,"phase":"startup","method":"POST","url":"http://twd.f.360.cn/qconf.php","params":{},"send_ms":14364,"body_len":206,"response":"HTTP/1.1 200 OK","response_ms":14380}
+{"id":218,"ms":14317,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14318}
+{"id":220,"ms":14317,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14318,"response":"HTTP/1.1 200","response_ms":14328}
+{"id":222,"ms":14317,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14318}
+{"id":236,"ms":14381,"phase":"startup","method":"GET","url":"http://dd.browser.360.cn/static/a/653.2486.gif","params":{"t":"9929827326","m":"32 chars sha256:0d9bd928056c"},"send_ms":14426,"response":"HTTP/1.1 200 OK","response_ms":14456}
+{"id":242,"ms":14382,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14383,"response":"HTTP/1.1 200","response_ms":14395}
+{"id":244,"ms":14383,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14384}
+{"id":246,"ms":14383,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14384}
+{"id":260,"ms":14451,"phase":"startup","method":"GET","url":"http://dd.browser.360.cn/static/a/653.1477.gif","params":{"t":"6453545009","m":"32 chars sha256:0d9bd928056c"},"send_ms":14456,"response":"HTTP/1.1 200 OK","response_ms":14483}
+{"id":266,"ms":14452,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14453,"response":"HTTP/1.1 200","response_ms":14464}
+{"id":268,"ms":14452,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14453}
+{"id":270,"ms":14453,"phase":"startup","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":14453}
+{"id":292,"ms":16252,"phase":"ipinfo","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":16253}
+{"id":294,"ms":16252,"phase":"ipinfo","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":16253,"response":"HTTP/1.1 200","response_ms":16267}
+{"id":296,"ms":16253,"phase":"ipinfo","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":16253}
+{"id":309,"ms":16260,"phase":"ipinfo","method":"GET","url":"https://ipinfo.io/json","params":{},"send_ms":16493,"response":"HTTP/1.1 200","response_ms":16868}
+{"id":324,"ms":16890,"phase":"ipinfo","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"5718156832","m":"32 chars sha256:50e94847edbe"},"send_ms":16892,"referer":"https://ipinfo.io/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":16925}
+{"id":331,"ms":16891,"phase":"ipinfo","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":16892,"response":"HTTP/1.1 200","response_ms":16904}
+{"id":333,"ms":16891,"phase":"ipinfo","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":16892}
+{"id":335,"ms":16892,"phase":"ipinfo","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":16893}
+{"id":356,"ms":20781,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20782}
+{"id":358,"ms":20781,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20782,"response":"HTTP/1.1 200","response_ms":20796}
+{"id":360,"ms":20781,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20782,"response":"HTTP/1.1 200","response_ms":20795}
+{"id":373,"ms":20787,"phase":"arxiv","method":"GET","url":"https://arxiv.org/abs/1706.03762","params":{},"send_ms":21185,"response":"HTTP/1.1 304","response_ms":21365}
+{"id":385,"ms":20807,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20808,"response":"HTTP/1.1 200","response_ms":20819}
+{"id":387,"ms":20808,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20808}
+{"id":389,"ms":20808,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20808}
+{"id":404,"ms":20820,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":20821,"response":"HTTP/1.1 200","response_ms":20830}
+{"id":411,"ms":21374,"phase":"arxiv","method":"GET","url":"https://dd.browser.360.cn/static/a/861.9455.gif","params":{"t":"7120654538","m":"32 chars sha256:50e94847edbe"},"send_ms":21377,"referer":"https://arxiv.org/","ref_has_query":false,"response":"HTTP/1.1 200","response_ms":21408}
+{"id":418,"ms":21375,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21377,"response":"HTTP/1.1 200","response_ms":21391}
+{"id":420,"ms":21376,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21377}
+{"id":422,"ms":21376,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21378}
+{"id":435,"ms":21377,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/arXiv.css","params":{"v":"[8]"}}
+{"id":437,"ms":21377,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/browse_search.css","params":{}}
+{"id":439,"ms":21378,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/~","params":{},"send_ms":21434,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":21615}
+{"id":441,"ms":21378,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts.css","params":{},"send_ms":21434,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":21615}
+{"id":443,"ms":21379,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/accordion.js","params":{}}
+{"id":445,"ms":21379,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/optin-modal.js","params":{"v":"[8]"}}
+{"id":447,"ms":21380,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/tooltip.css","params":{}}
+{"id":449,"ms":21381,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/js/bibex-dev/bibex.css","params":{"20200709":"[0]"}}
+{"id":451,"ms":21381,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/mathjaxToggle.min.js","params":{}}
+{"id":453,"ms":21382,"phase":"arxiv","method":"GET","url":"https://code.jquery.com/jquery-latest.min.js","params":{}}
+{"id":455,"ms":21382,"phase":"arxiv","method":"GET","url":"https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js","params":{}}
+{"id":457,"ms":21383,"phase":"arxiv","method":"GET","url":"https://cdn.jsdelivr.net/npm/dompurify@2.3.5/dist/purify.min.js","params":{}}
+{"id":459,"ms":21384,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/toggle-labs.js","params":{"20241022":"[0]"}}
+{"id":461,"ms":21385,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/js/cite.js","params":{}}
+{"id":463,"ms":21386,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg","params":{},"send_ms":21434,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":21615}
+{"id":465,"ms":21387,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/base/1.0.1/css/abs.css","params":{}}
+{"id":473,"ms":21390,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21393,"response":"HTTP/1.1 200","response_ms":21407}
+{"id":475,"ms":21391,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21393}
+{"id":477,"ms":21391,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21394}
+{"id":496,"ms":21415,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png","params":{}}
+{"id":501,"ms":21421,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21422,"response":"HTTP/1.1 200","response_ms":21433}
+{"id":503,"ms":21421,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21422}
+{"id":505,"ms":21422,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21422}
+{"id":518,"ms":21429,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png","params":{}}
+{"id":520,"ms":21619,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/chrome/banner.js","params":{},"send_ms":21622,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":21802}
+{"id":528,"ms":21622,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21624,"response":"HTTP/1.1 200","response_ms":21636}
+{"id":530,"ms":21622,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21624}
+{"id":532,"ms":21622,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21624}
+{"id":545,"ms":21624,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/chrome/header.js","params":{},"send_ms":21625,"referer":"https://arxiv.org/abs/1706.03762","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":21804}
+{"id":550,"ms":21657,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/css/arXiv-print.css","params":{"v":"[8]"}}
+{"id":552,"ms":21662,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/MathJax.js","params":{}}
+{"id":554,"ms":21672,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Regular.woff2","params":{},"net_error":-400}
+{"id":556,"ms":21673,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Medium.woff2","params":{},"net_error":-400}
+{"id":558,"ms":21673,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/~","params":{},"net_error":-400}
+{"id":560,"ms":21726,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Regular.woff2","params":{},"send_ms":22118,"referer":"https://static.arxiv.org/static/design-system/latest/fonts.css","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":22299}
+{"id":562,"ms":21727,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/IBMPlexSans-Medium.woff2","params":{},"send_ms":22118,"referer":"https://static.arxiv.org/static/design-system/latest/fonts.css","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":22299}
+{"id":564,"ms":21727,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/fonts/~","params":{},"send_ms":22118,"referer":"https://static.arxiv.org/static/design-system/latest/fonts.css","ref_has_query":false,"response":"HTTP/1.1 304","response_ms":22299}
+{"id":572,"ms":21727,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21728,"response":"HTTP/1.1 200","response_ms":21739}
+{"id":574,"ms":21727,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21728}
+{"id":576,"ms":21728,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21728}
+{"id":595,"ms":21737,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/jax/input/TeX/config.js","params":{"V":"[5]"}}
+{"id":597,"ms":21737,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/jax/output/HTML-CSS/config.js","params":{"V":"[5]"}}
+{"id":599,"ms":21738,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/extensions/tex2jax.js","params":{"V":"[5]"}}
+{"id":604,"ms":21740,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21741,"response":"HTTP/1.1 200","response_ms":21752}
+{"id":606,"ms":21741,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21741}
+{"id":608,"ms":21741,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21741}
+{"id":624,"ms":21810,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/static/design-system/latest/json/announcements.json","params":{}}
+{"id":626,"ms":21826,"phase":"arxiv","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~==","params":{"alt":"[5]"},"send_ms":21862,"response":"HTTP/1.1 200 OK","response_ms":22583}
+{"id":634,"ms":21826,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21827,"response":"HTTP/1.1 200","response_ms":21839}
+{"id":636,"ms":21827,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21827,"response":"HTTP/1.1 200","response_ms":21839}
+{"id":638,"ms":21827,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":21827,"response":"HTTP/1.1 200","response_ms":21838}
+{"id":657,"ms":22045,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":22046,"response":"HTTP/1.1 200","response_ms":22057}
+{"id":659,"ms":22046,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":22046}
+{"id":661,"ms":22046,"phase":"arxiv","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":22046}
+{"id":679,"ms":22314,"phase":"arxiv","method":"GET","url":"https://arxiv.org/static/browse/0.3.4/images/icons/site.webmanifest","params":{}}
+{"id":681,"ms":22956,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/extensions/MathMenu.js","params":{"V":"[5]"}}
+{"id":685,"ms":23954,"phase":"arxiv","method":"GET","url":"https://static.arxiv.org/MathJax-2.7.3/extensions/MathZoom.js","params":{"V":"[5]"}}
+{"id":695,"ms":25369,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":25370,"response":"HTTP/1.1 200","response_ms":25383}
+{"id":697,"ms":25369,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":25370,"response":"HTTP/1.1 200","response_ms":25384}
+{"id":699,"ms":25370,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":25370,"response":"HTTP/1.1 200","response_ms":25384}
+{"id":712,"ms":25373,"phase":"wiki","method":"GET","url":"https://en.wikipedia.org/wiki/Graph_theory","params":{},"send_ms":25411,"response":"HTTP/1.1 429 Too many requests. Please contac","response_ms":26277}
+{"id":727,"ms":26284,"phase":"wiki","method":"GET","url":"https://www.wikimedia.org/static/images/footer/wikimedia.svg","params":{},"send_ms":26327,"referer":"https://en.wikipedia.org/wiki/Graph_theory","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":27054}
+{"id":740,"ms":26285,"phase":"wiki","method":"GET","url":"https://www.wikimedia.org/static/images/wmf-2x.png","params":{},"send_ms":26327,"referer":"https://en.wikipedia.org/wiki/Graph_theory","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":27237}
+{"id":735,"ms":26285,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":26286,"response":"HTTP/1.1 200","response_ms":26298}
+{"id":737,"ms":26285,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":26286,"response":"HTTP/1.1 200","response_ms":26297}
+{"id":739,"ms":26286,"phase":"wiki","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":26286,"response":"HTTP/1.1 200","response_ms":26298}
+{"id":757,"ms":26292,"phase":"wiki","method":"GET","url":"https://www.wikimedia.org/static/images/errorpages/~","params":{},"send_ms":26327,"referer":"https://en.wikipedia.org/wiki/Graph_theory","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":26559}
+{"id":771,"ms":27243,"phase":"wiki","method":"GET","url":"https://en.wikipedia.org/favicon.ico","params":{},"send_ms":27244,"referer":"https://en.wikipedia.org/wiki/Graph_theory","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":27289}
+{"id":785,"ms":30255,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":30257,"response":"HTTP/1.1 200","response_ms":30268}
+{"id":787,"ms":30256,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":30257,"response":"HTTP/1.1 200","response_ms":30268}
+{"id":789,"ms":30256,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":30257,"response":"HTTP/1.1 200","response_ms":30267}
+{"id":802,"ms":30259,"phase":"scholar","method":"GET","url":"https://scholar.google.com/","params":{},"send_ms":30294,"response":"HTTP/1.1 200 OK","response_ms":31606}
+{"id":819,"ms":31637,"phase":"scholar","method":"GET","url":"https://www.google.com/js/reedlatch_external.js","params":{},"send_ms":31658,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":31663}
+{"id":827,"ms":31642,"phase":"scholar","method":"GET","url":"https://scholar.google.com/intl/en/scholar/images/2x/sprite_20161020.png","params":{},"send_ms":31948,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":31953}
+{"id":838,"ms":31654,"phase":"scholar","method":"GET","url":"https://scholar.google.com/intl/en/scholar/images/2x/scholar_logo_24dp.png","params":{},"send_ms":31957,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":31964}
+{"id":844,"ms":31734,"phase":"scholar","method":"GET","url":"https://scholar.google.com/intl/en/scholar/images/2x/scholar_logo_64dp.png","params":{},"send_ms":32039,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":32044}
+{"id":850,"ms":31773,"phase":"scholar","method":"GET","url":"https://content-autofill.googleapis.com/v1/pages/~=","params":{"alt":"[5]"},"send_ms":31802,"response":"HTTP/1.1 200 OK","response_ms":32360}
+{"id":858,"ms":31774,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":31774,"response":"HTTP/1.1 200","response_ms":31785}
+{"id":860,"ms":31774,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":31774,"response":"HTTP/1.1 200","response_ms":31786}
+{"id":862,"ms":31774,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":31774,"response":"HTTP/1.1 200","response_ms":31786}
+{"id":877,"ms":32050,"phase":"scholar","method":"GET","url":"https://scholar.google.com/favicon.ico","params":{},"send_ms":32354,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":32359}
+{"id":883,"ms":33251,"phase":"scholar","method":"GET","url":"https://scholar.google.com/sgasync","params":{"sg_ck":"[3]","sg_fe":"[5]","ei":"[23]"},"send_ms":33556,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 302 Found","response_ms":34161}
+{"id":883,"ms":34164,"phase":"scholar","method":"GET","url":"https://scholar.google.com.hk/url","params":{"sa":"[1]","hl":"[5]","pref":"[10]","pval":"[3]","q":"[86]","ust":"[16]","usg":"[28]"},"send_ms":34202,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 200 OK","response_ms":36208}
+{"id":896,"ms":34165,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":34166,"response":"HTTP/1.1 200","response_ms":34176}
+{"id":898,"ms":34165,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":34166,"response":"HTTP/1.1 200","response_ms":34177}
+{"id":900,"ms":34165,"phase":"scholar","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":34166,"response":"HTTP/1.1 200","response_ms":34177}
+{"id":916,"ms":35816,"phase":"blank","method":"POST","url":"https://scholar.google.com/scholar_hpt","params":{"ra_size":"[1]","elapsed":"[4]","ei":"[23]"},"send_ms":35817,"referer":"https://scholar.google.com/","ref_has_query":false,"response":"HTTP/1.1 204 No Content","response_ms":36501}
+{"id":922,"ms":44306,"phase":"idle","method":"GET","url":"https://macact.browser.360.cn/api/getActInfo","params":{},"net_error":-105}
+{"id":936,"ms":44307,"phase":"idle","method":"GET","url":"https://browser.360.cn/ee/ntp/event.html","params":{"5467162883":"[0]"},"send_ms":44395,"response":"HTTP/1.1 200","response_ms":44402}
+{"id":931,"ms":44308,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44309}
+{"id":933,"ms":44308,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44310,"response":"HTTP/1.1 200","response_ms":44323}
+{"id":935,"ms":44308,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44310}
+{"id":943,"ms":44308,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44310,"response":"HTTP/1.1 200","response_ms":44325}
+{"id":945,"ms":44309,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44310}
+{"id":947,"ms":44309,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44310,"response":"HTTP/1.1 200","response_ms":44323}
+{"id":975,"ms":44342,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44343}
+{"id":977,"ms":44343,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44343,"response":"HTTP/1.1 200","response_ms":44354}
+{"id":979,"ms":44343,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44343}
+{"id":995,"ms":44359,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44360,"response":"HTTP/1.1 200","response_ms":44371}
+{"id":997,"ms":44360,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44360}
+{"id":999,"ms":44360,"phase":"idle","method":"POST","url":"https://doh.scholar.work/dns-query","params":{},"send_ms":44360}

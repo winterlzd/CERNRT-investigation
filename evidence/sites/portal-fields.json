@@ -1,0 +1,650 @@
+[
+  {
+    "path": "/api/system/school-info-entity/identifyIP",
+    "method": "GET",
+    "query": [
+      "_t"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.city": "string",
+      "data.createTime": "string",
+      "data.createUser": "string",
+      "data.id": "number",
+      "data.ipLocation.city": "string",
+      "data.ipLocation.country": "string",
+      "data.ipLocation.ip": "string",
+      "data.ipLocation.isp": "string",
+      "data.ipLocation.province": "string",
+      "data.ipaddr": "string",
+      "data.netType": "number",
+      "data.platformLogo": "empty",
+      "data.platformName": "empty",
+      "data.province": "string",
+      "data.provinceCode": "string",
+      "data.schoolName": "string",
+      "data.schoolTab": "empty",
+      "data.schoolTabName": "empty",
+      "data.updateTime": "string",
+      "data.updateUser": "string",
+      "data.updateVersion": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/system-notice-entity/systemHelp",
+    "method": "GET",
+    "query": [
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/terminal/save",
+    "method": "POST",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept",
+      "Content-Type"
+    ],
+    "sent": {
+      "businessType": "string",
+      "terminal": "string",
+      "ipAddr": "string",
+      "schoolId": "number"
+    },
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.businessType": "string",
+      "data.ipAddr": "string",
+      "data.logTime": "string",
+      "data.schoolId": "number",
+      "data.terminal": "string",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/school-info-entity/identifyIP",
+    "method": "GET",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.city": "string",
+      "data.createTime": "string",
+      "data.createUser": "string",
+      "data.id": "number",
+      "data.ipLocation.city": "string",
+      "data.ipLocation.country": "string",
+      "data.ipLocation.ip": "string",
+      "data.ipLocation.isp": "string",
+      "data.ipLocation.province": "string",
+      "data.ipaddr": "string",
+      "data.netType": "number",
+      "data.platformLogo": "empty",
+      "data.platformName": "empty",
+      "data.province": "string",
+      "data.provinceCode": "string",
+      "data.schoolName": "string",
+      "data.schoolTab": "empty",
+      "data.schoolTabName": "empty",
+      "data.updateTime": "string",
+      "data.updateUser": "string",
+      "data.updateVersion": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/system-notice-entity/user/dialog",
+    "method": "POST",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept",
+      "Content-Type"
+    ],
+    "sent": {
+      "schoolId": "number",
+      "ipAddress": "string",
+      "province": "string",
+      "visitorId": "string"
+    },
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.createTime": "string",
+      "data.createUser": "string",
+      "data.dialogId": "number",
+      "data.id": "number",
+      "data.isDeleted": "number",
+      "data.isTop": "number",
+      "data.noticeClass": "number",
+      "data.noticeDetail": "string",
+      "data.noticeTitle": "string",
+      "data.noticeType": "number",
+      "data.noticeWeight": "number",
+      "data.publishWay": "number",
+      "data.readMode": "number",
+      "data.status": "number",
+      "data.updateTime": "string",
+      "data.updateUser": "string",
+      "data.viewCount": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/visit-info-clickhouse/trackingRecord",
+    "method": "POST",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept",
+      "Content-Type"
+    ],
+    "sent": {
+      "eventType": "string",
+      "visitorId": "string",
+      "timestamp": "string",
+      "userAgent": "string",
+      "province": "string",
+      "city": "string",
+      "netType": "number",
+      "ipAddress": "string",
+      "region": "string",
+      "name": "string",
+      "schoolId": "number",
+      "url": "string",
+      "title": "string"
+    },
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.city": "string",
+      "data.createdAt": "string",
+      "data.eventType": "string",
+      "data.id": "number",
+      "data.ipAddress": "string",
+      "data.name": "string",
+      "data.netType": "number",
+      "data.province": "string",
+      "data.region": "string",
+      "data.schoolId": "number",
+      "data.timestamp": "string",
+      "data.title": "string",
+      "data.url": "string",
+      "data.userAgent": "string",
+      "data.visitorId": "string",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/site-connect-entity/site/fetch/999",
+    "method": "GET",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data": "array(91)",
+      "data[].id": "number",
+      "data[].siteConnectId": "number",
+      "data[].siteLink": "string",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/category/getList",
+    "method": "POST",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept",
+      "Content-Type"
+    ],
+    "sent": {
+      "schoolId": "number"
+    },
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data": "array(8)",
+      "data[].createTime": "string",
+      "data[].createUser": "string",
+      "data[].dicName": "string",
+      "data[].dicWeight": "number",
+      "data[].id": "number",
+      "data[].schoolId": "number",
+      "data[].updateTime": "string",
+      "data[].updateUser": "string",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/system-notice-entity/homePage/top",
+    "method": "GET",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data": "array(1)",
+      "data[].id": "number",
+      "data[].noticeClass": "number",
+      "data[].noticeTitle": "string",
+      "data[].noticeType": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/site-management-entity/page/list",
+    "method": "POST",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept",
+      "Content-Type"
+    ],
+    "sent": {
+      "current": "number",
+      "size": "number",
+      "firstChar": "empty",
+      "siteType": "null",
+      "isRecommend": "number",
+      "siteName": "empty",
+      "approvalStatus": "number",
+      "status": "number",
+      "schoolIdList": "array(2)",
+      "schoolIdList[]": "number"
+    },
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.current": "number",
+      "data.pages": "number",
+      "data.records": "array(8)",
+      "data.records[].allowScope": "string",
+      "data.records[].approvalStatus": "number",
+      "data.records[].approvalTime": "string",
+      "data.records[].approvalUserId": "string",
+      "data.records[].approvalUserName": "string",
+      "data.records[].createTime": "string",
+      "data.records[].createUser": "string",
+      "data.records[].firstChar": "string",
+      "data.records[].id": "number",
+      "data.records[].isRecommend": "number",
+      "data.records[].logoPath": "string",
+      "data.records[].previewBase64": "empty",
+      "data.records[].schoolId": "number",
+      "data.records[].siteIntroduce": "string",
+      "data.records[].siteLink": "string",
+      "data.records[].siteName": "string",
+      "data.records[].siteType": "string",
+      "data.records[].siteWeight": "number",
+      "data.records[].status": "number",
+      "data.records[].updateTime": "string",
+      "data.records[].updateUser": "string",
+      "data.records[].updateVersion": "number",
+      "data.records[].viewCount": "number",
+      "data.size": "number",
+      "data.total": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/school-info-entity/identifyIP",
+    "method": "GET",
+    "query": [],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "code": "number",
+      "data.city": "string",
+      "data.createTime": "string",
+      "data.createUser": "string",
+      "data.id": "number",
+      "data.ipLocation.city": "string",
+      "data.ipLocation.country": "string",
+      "data.ipLocation.ip": "string",
+      "data.ipLocation.isp": "string",
+      "data.ipLocation.province": "string",
+      "data.ipaddr": "string",
+      "data.netType": "number",
+      "data.platformLogo": "empty",
+      "data.platformName": "empty",
+      "data.province": "string",
+      "data.provinceCode": "string",
+      "data.schoolName": "string",
+      "data.schoolTab": "empty",
+      "data.schoolTabName": "empty",
+      "data.updateTime": "string",
+      "data.updateUser": "string",
+      "data.updateVersion": "number",
+      "message": "string",
+      "success": "boolean",
+      "timestamp": "number"
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/2a1be144f20742b7b54b9f6341bd238f.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 25388
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/48d3dbf4c05a434b9475d67aab6761d7.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 19349
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/216f741e85c549838e84e2873aedce6a.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 21709
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/2a96200e279a474fa97253b49086eccd.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 10086
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/0afa98f7f0b2431a8ca3fd0f4c27d6fd.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 14940
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/f484e642f5fd47dbb99a08abec834fe9.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 40604
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/d0e08dc6c5e3469daedea5c8461192c8.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 19497
+    }
+  },
+  {
+    "path": "/api/system/system-file/preview/image/54d8660d2a0a41998ab87649805a8a67.png",
+    "method": "GET",
+    "query": [
+      "cancel",
+      "loading"
+    ],
+    "header_names": [
+      "sec-ch-ua-platform",
+      "Authorization",
+      "Referer",
+      "Idempotency-Key",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "X-Device-Type",
+      "User-Agent",
+      "Accept"
+    ],
+    "sent": {},
+    "status": 200,
+    "returned": {
+      "non-JSON": 16191
+    }
+  }
+]

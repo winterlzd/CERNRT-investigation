@@ -1,0 +1,92 @@
+{
+  "source": "repeat",
+  "raw_sha256": "3c1e8fb3376594bb273134cb099b7fdb95fe6baa5709c7517cefe7de58a7fceb",
+  "start_ms": 1797816033385,
+  "events": 19092,
+  "jobs": 160,
+  "domains": [
+    [
+      "doh.scholar.work",
+      94
+    ],
+    [
+      "static.arxiv.org",
+      19
+    ],
+    [
+      "arxiv.org",
+      14
+    ],
+    [
+      "dd.browser.360.cn",
+      9
+    ],
+    [
+      "scholar.google.com",
+      7
+    ],
+    [
+      "www.wikimedia.org",
+      3
+    ],
+    [
+      "cdn.jsdelivr.net",
+      2
+    ],
+    [
+      "content-autofill.googleapis.com",
+      2
+    ],
+    [
+      "en.wikipedia.org",
+      2
+    ],
+    [
+      "seupdate.360safe.com",
+      1
+    ],
+    [
+      "twd.f.360.cn",
+      1
+    ],
+    [
+      "ipinfo.io",
+      1
+    ],
+    [
+      "code.jquery.com",
+      1
+    ],
+    [
+      "www.google.com",
+      1
+    ],
+    [
+      "scholar.google.com.hk",
+      1
+    ],
+    [
+      "macact.browser.360.cn",
+      1
+    ],
+    [
+      "browser.360.cn",
+      1
+    ]
+  ],
+  "tls_sockets": {
+    "652": "205.164.50.200:443",
+    "813": "205.164.50.203:443",
+    "876": "205.164.50.200:443",
+    "815": "205.164.50.203:443",
+    "914": "205.164.50.206:443",
+    "723": "205.164.50.207:443",
+    "767": "205.164.50.207:443",
+    "725": "205.164.50.207:443",
+    "826": "205.164.50.209:443",
+    "155": "205.164.50.209:443",
+    "765": "205.164.50.207:443",
+    "763": "205.164.50.207:443"
+  },
+  "capture": "Everything"
+}

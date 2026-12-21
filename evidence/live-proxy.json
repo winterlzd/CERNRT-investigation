@@ -1,0 +1,10 @@
+{
+  "proxy": {
+    "mode": "direct"
+  },
+  "se.proxy.settings": {
+    "bypass": "",
+    "lists": "",
+    "style": -2
+  }
+}

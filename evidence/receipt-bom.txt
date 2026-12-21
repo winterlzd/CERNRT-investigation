@@ -1,0 +1,346 @@
+.	40775	0/80
+./Open Browser.app	40755	501/80
+./Open Browser.app/Contents	40755	501/80
+./Open Browser.app/Contents/Frameworks	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Helpers	120755	501/80	24	2659215668	Versions/Current/Helpers
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Libraries	120755	501/80	26	865865965	Versions/Current/Libraries
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Open Browser Framework	120755	501/80	39	3267627244	Versions/Current/Open Browser Framework
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Resources	120755	501/80	26	3302263027	Versions/Current/Resources
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/Info.plist	100644	501/80	1447	71010584
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/MacOS	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/MacOS/Open Browser Helper (Alerts)	100755	501/80	569536	2905071593
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/PkgInfo	100644	501/80	8	742937289
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/Resources	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/Resources/app.icns	100644	501/80	224148	786132006
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/Resources/base.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/Resources/base.lproj/InfoPlist.strings	100644	501/80	81	3513241328
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app/Contents/_CodeSignature/CodeResources	100644	501/80	2809	4023616766
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/Info.plist	100644	501/80	1206	1227522360
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/MacOS	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/MacOS/Open Browser Helper (GPU)	100755	501/80	569536	1362534736
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/PkgInfo	100644	501/80	8	742937289
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app/Contents/_CodeSignature/CodeResources	100644	501/80	2200	345647378
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents/Info.plist	100644	501/80	1222	392115034
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents/MacOS	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents/MacOS/Open Browser Helper (Plugin)	100755	501/80	569536	539025852
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents/PkgInfo	100644	501/80	8	742937289
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app/Contents/_CodeSignature/CodeResources	100644	501/80	2200	345647378
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/Info.plist	100644	501/80	1230	3111757689
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/MacOS	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/MacOS/Open Browser Helper (Renderer)	100755	501/80	569536	3241933724
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/PkgInfo	100644	501/80	8	742937289
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app/Contents/_CodeSignature/CodeResources	100644	501/80	2200	345647378
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/Info.plist	100644	501/80	1188	3618342377
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/MacOS	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/MacOS/Open Browser Helper	100755	501/80	569536	2208217137
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/PkgInfo	100644	501/80	8	742937289
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/Open Browser Helper.app/Contents/_CodeSignature/CodeResources	100644	501/80	2200	345647378
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/app_mode_loader	100755	501/80	1353600	3123049713
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/chrome_crashpad_handler	100755	501/80	2378576	955823829
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Helpers/web_app_shortcut_copier	100755	501/80	469344	567430516
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/MEIPreload	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/MEIPreload/manifest.json	100644	501/80	238	2838129137
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/MEIPreload/preloaded_data.pb	100644	501/80	8254	3600639313
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/PrivacySandboxAttestationsPreloaded	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/PrivacySandboxAttestationsPreloaded/manifest.json	100644	501/80	123	1002732846
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/PrivacySandboxAttestationsPreloaded/privacy-sandbox-attestations.dat	100644	501/80	7511	3630916055
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/WidevineCdm	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/WidevineCdm/_platform_specific	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/WidevineCdm/_platform_specific/mac_x64	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/WidevineCdm/_platform_specific/mac_x64/libwidevinecdm.dylib	100644	501/80	8273776	698104521
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/WidevineCdm/manifest.json	100644	501/80	923	131380696
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/libEGL.dylib	100755	501/80	540176	648246792
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/libGLESv2.dylib	100755	501/80	14738864	4157900187
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/libvk_swiftshader.dylib	100755	501/80	20371120	4102257148
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Libraries/vk_swiftshader_icd.json	100644	501/80	110	1319172918
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Open Browser Framework	100755	501/80	468441712	1568623844
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/Info.plist	100644	501/80	847	3360402129
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/af.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/af.lproj/locale.pak	100644	501/80	616953	4028680670
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/am.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/am.lproj/locale.pak	100644	501/80	959572	4131140401
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/app_mode-Info.plist	100644	501/80	1391	1275447614
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ar.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ar.lproj/locale.pak	100644	501/80	1050905	2936808193
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/bg.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/bg.lproj/locale.pak	100644	501/80	1086301	2799663197
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/bn.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/bn.lproj/locale.pak	100644	501/80	1378492	3601930624
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ca.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ca.lproj/locale.pak	100644	501/80	692523	2114071992
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/chrome_100_percent.pak	100644	501/80	1281128	1813813636
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/chrome_200_percent.pak	100644	501/80	1689578	1771715523
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/cloudurls.dat	100644	501/80	131436	1675265772
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/config	100644	501/80	622592	2862306545
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/cs.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/cs.lproj/locale.pak	100644	501/80	705388	1541211840
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/da.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/da.lproj/locale.pak	100644	501/80	646161	2926379111
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/de.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/de.lproj/locale.pak	100644	501/80	690877	1885142176
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/eacl.dat	100644	501/80	139384	3857917268
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/el.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/el.lproj/locale.pak	100644	501/80	1181446	1382468625
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/en.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/en.lproj/locale.pak	100644	501/80	572106	3333288347
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/en_GB.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/en_GB.lproj/locale.pak	100644	501/80	566556	719948167
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/errorpage.zip	100644	501/80	19549	3371523848
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/es.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/es.lproj/locale.pak	100644	501/80	676307	4069633121
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/es_419.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/es_419.lproj/locale.pak	100644	501/80	678915	3345238154
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/et.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/et.lproj/locale.pak	100644	501/80	623470	1699447727
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fa.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fa.lproj/locale.pak	100644	501/80	973243	3454349596
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fi.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fi.lproj/locale.pak	100644	501/80	631897	1411340151
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fil.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fil.lproj/locale.pak	100644	501/80	707795	562683460
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fr.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/fr.lproj/locale.pak	100644	501/80	728448	1411620068
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/gpu_shader_cache.bin	100644	501/80	968826	2503304545
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/gu.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/gu.lproj/locale.pak	100644	501/80	1365611	478469818
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/he.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/he.lproj/locale.pak	100644	501/80	867438	3889533891
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/hi.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/hi.lproj/locale.pak	100644	501/80	1445919	234706726
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/history.zip	100644	501/80	111006	3941931426
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/hr.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/hr.lproj/locale.pak	100644	501/80	681716	1955059232
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/hu.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/hu.lproj/locale.pak	100644	501/80	730452	1872019141
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/icudtl.dat	100644	501/80	10464144	699339184
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/id.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/id.lproj/locale.pak	100644	501/80	614729	459708727
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/iframe.srx	100644	501/80	1505925	1935708425
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/install.sh	100755	501/80	6377	1411783936
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/it.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/it.lproj/locale.pak	100644	501/80	673571	3667467158
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ja.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ja.lproj/locale.pak	100644	501/80	802357	3157594843
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/kn.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/kn.lproj/locale.pak	100644	501/80	1544031	685641458
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ko.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ko.lproj/locale.pak	100644	501/80	685887	780170305
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/last_tabs.zip	100644	501/80	4562	3246231919
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/lt.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/lt.lproj/locale.pak	100644	501/80	735719	2464577360
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/lv.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/lv.lproj/locale.pak	100644	501/80	734283	4232845332
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/mac_darknight.srx	100644	501/80	1378641	3979556068
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/mac_elegantwrite.srx	100644	501/80	533698	930623290
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ml.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ml.lproj/locale.pak	100644	501/80	1601805	931378220
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/mr.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/mr.lproj/locale.pak	100644	501/80	1333269	780262067
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ms.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ms.lproj/locale.pak	100644	501/80	641351	1320515518
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/nb.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/nb.lproj/locale.pak	100644	501/80	620346	861745324
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/nblk.dat	100644	501/80	205672	815130812
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/newtab.zip	100644	501/80	1098726	1848421803
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/nl.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/nl.lproj/locale.pak	100644	501/80	641540	946399066
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/options.zip	100644	501/80	819660	1162032717
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/pl.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/pl.lproj/locale.pak	100644	501/80	708913	3019687648
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/product_logo_32.png	100644	501/80	822	604702085
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/pt_BR.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/pt_BR.lproj/locale.pak	100644	501/80	667471	1981772498
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/pt_PT.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/pt_PT.lproj/locale.pak	100644	501/80	672615	569630252
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/resources.pak	100644	501/80	9454202	55438348
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ro.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ro.lproj/locale.pak	100644	501/80	693639	2033168055
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ru.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ru.lproj/locale.pak	100644	501/80	1101614	3692804494
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sk.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sk.lproj/locale.pak	100644	501/80	715918	483231452
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/skin.srx	100644	501/80	771239	1847276101
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sl.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sl.lproj/locale.pak	100644	501/80	688713	3592753821
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sr.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sr.lproj/locale.pak	100644	501/80	1025161	1902322561
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sv.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sv.lproj/locale.pak	100644	501/80	625587	430569012
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sw.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/sw.lproj/locale.pak	100644	501/80	658856	598230058
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ta.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ta.lproj/locale.pak	100644	501/80	1595247	1271846622
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/te.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/te.lproj/locale.pak	100644	501/80	1477440	378762611
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/th.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/th.lproj/locale.pak	100644	501/80	1248874	2050269248
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/tr.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/tr.lproj/locale.pak	100644	501/80	668836	1090375690
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/uk.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/uk.lproj/locale.pak	100644	501/80	1102118	1106578889
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ur.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/ur.lproj/locale.pak	100644	501/80	965661	1920554796
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/urllibauth.dat	100644	501/80	19706	3930432438
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/urllibw.dat	100644	501/80	25	1665423077
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/v8_context_snapshot.arm64.bin	100644	501/80	693457	3449703251
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/v8_context_snapshot.x86_64.bin	100644	501/80	693457	719036730
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/vi.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/vi.lproj/locale.pak	100644	501/80	780591	1923661850
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/words.dat	100644	501/80	13580	524348569
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/zh_CN.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/zh_CN.lproj/locale.pak	100644	501/80	582930	3604736281
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/zh_TW.lproj	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/Resources/zh_TW.lproj/locale.pak	100644	501/80	575859	3351834008
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/_CodeSignature/CodeResources	100644	501/80	34187	1108561600
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/ffmpeg	100755	501/80	79498912	3661650599
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/libsesafe.dylib	100644	501/80	6191232	1513817942
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/1.1.1057.0/liburlproc.dylib	100644	501/80	901152	3801344675
+./Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current	120755	501/80	10	1472237322	1.1.1057.0
+./Open Browser.app/Contents/Info.plist	100644	501/80	10571	1549222167
+./Open Browser.app/Contents/MacOS	40755	501/80
+./Open Browser.app/Contents/MacOS/Open Browser	100755	501/80	470032	2092054062
+./Open Browser.app/Contents/PkgInfo	100644	501/80	8	3012911742
+./Open Browser.app/Contents/Resources	40755	501/80
+./Open Browser.app/Contents/Resources/af.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/af.lproj/InfoPlist.strings	100644	501/80	1021	3591997594
+./Open Browser.app/Contents/Resources/am.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/am.lproj/InfoPlist.strings	100644	501/80	1499	1419709801
+./Open Browser.app/Contents/Resources/app.icns	100644	501/80	224148	786132006
+./Open Browser.app/Contents/Resources/ar.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ar.lproj/InfoPlist.strings	100644	501/80	1693	4248372822
+./Open Browser.app/Contents/Resources/bg.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/bg.lproj/InfoPlist.strings	100644	501/80	1564	2801959151
+./Open Browser.app/Contents/Resources/bn.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/bn.lproj/InfoPlist.strings	100644	501/80	2004	331531464
+./Open Browser.app/Contents/Resources/ca.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ca.lproj/InfoPlist.strings	100644	501/80	1066	1856331207
+./Open Browser.app/Contents/Resources/cs.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/cs.lproj/InfoPlist.strings	100644	501/80	1115	1656945379
+./Open Browser.app/Contents/Resources/da.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/da.lproj/InfoPlist.strings	100644	501/80	996	1596903847
+./Open Browser.app/Contents/Resources/de.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/de.lproj/InfoPlist.strings	100644	501/80	1061	4088705175
+./Open Browser.app/Contents/Resources/document.icns	100644	501/80	1577782	432204643
+./Open Browser.app/Contents/Resources/el.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/el.lproj/InfoPlist.strings	100644	501/80	1665	2421211585
+./Open Browser.app/Contents/Resources/en.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/en.lproj/InfoPlist.strings	100644	501/80	1059	364246036
+./Open Browser.app/Contents/Resources/en_GB.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/en_GB.lproj/InfoPlist.strings	100644	501/80	1059	414251068
+./Open Browser.app/Contents/Resources/es.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/es.lproj/InfoPlist.strings	100644	501/80	1130	1050610961
+./Open Browser.app/Contents/Resources/es_419.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/es_419.lproj/InfoPlist.strings	100644	501/80	1114	465022778
+./Open Browser.app/Contents/Resources/et.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/et.lproj/InfoPlist.strings	100644	501/80	1169	1102293374
+./Open Browser.app/Contents/Resources/fa.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/fa.lproj/InfoPlist.strings	100644	501/80	1616	1680874977
+./Open Browser.app/Contents/Resources/fi.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/fi.lproj/InfoPlist.strings	100644	501/80	1102	1515249927
+./Open Browser.app/Contents/Resources/fil.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/fil.lproj/InfoPlist.strings	100644	501/80	1192	2792975197
+./Open Browser.app/Contents/Resources/fr.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/fr.lproj/InfoPlist.strings	100644	501/80	1387	1088172593
+./Open Browser.app/Contents/Resources/gu.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/gu.lproj/InfoPlist.strings	100644	501/80	1832	1594698069
+./Open Browser.app/Contents/Resources/he.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/he.lproj/InfoPlist.strings	100644	501/80	1214	3499348581
+./Open Browser.app/Contents/Resources/hi.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/hi.lproj/InfoPlist.strings	100644	501/80	1869	3680687451
+./Open Browser.app/Contents/Resources/hr.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/hr.lproj/InfoPlist.strings	100644	501/80	1086	2686374934
+./Open Browser.app/Contents/Resources/hu.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/hu.lproj/InfoPlist.strings	100644	501/80	1233	2977815512
+./Open Browser.app/Contents/Resources/id.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/id.lproj/InfoPlist.strings	100644	501/80	1090	1483428796
+./Open Browser.app/Contents/Resources/it.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/it.lproj/InfoPlist.strings	100644	501/80	1157	3541183761
+./Open Browser.app/Contents/Resources/ja.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ja.lproj/InfoPlist.strings	100644	501/80	1486	2272540727
+./Open Browser.app/Contents/Resources/kn.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/kn.lproj/InfoPlist.strings	100644	501/80	2389	1978893575
+./Open Browser.app/Contents/Resources/ko.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ko.lproj/InfoPlist.strings	100644	501/80	1373	127263661
+./Open Browser.app/Contents/Resources/lt.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/lt.lproj/InfoPlist.strings	100644	501/80	1328	507624828
+./Open Browser.app/Contents/Resources/lv.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/lv.lproj/InfoPlist.strings	100644	501/80	1178	3600161769
+./Open Browser.app/Contents/Resources/ml.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ml.lproj/InfoPlist.strings	100644	501/80	2306	829714992
+./Open Browser.app/Contents/Resources/mr.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/mr.lproj/InfoPlist.strings	100644	501/80	1925	1853039668
+./Open Browser.app/Contents/Resources/ms.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ms.lproj/InfoPlist.strings	100644	501/80	1194	840177170
+./Open Browser.app/Contents/Resources/nb.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/nb.lproj/InfoPlist.strings	100644	501/80	1063	3629606260
+./Open Browser.app/Contents/Resources/net.open.browser.manifest	40755	501/80
+./Open Browser.app/Contents/Resources/net.open.browser.manifest/Contents	40755	501/80
+./Open Browser.app/Contents/Resources/net.open.browser.manifest/Contents/Resources	40755	501/80
+./Open Browser.app/Contents/Resources/net.open.browser.manifest/Contents/Resources/en.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/net.open.browser.manifest/Contents/Resources/en.lproj/Localizable.strings	100644	501/80	136	1104306733
+./Open Browser.app/Contents/Resources/net.open.browser.manifest/Contents/Resources/net.open.browser.manifest	100644	501/80	463	2808967540
+./Open Browser.app/Contents/Resources/nl.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/nl.lproj/InfoPlist.strings	100644	501/80	1042	2955511813
+./Open Browser.app/Contents/Resources/pl.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/pl.lproj/InfoPlist.strings	100644	501/80	1126	230900275
+./Open Browser.app/Contents/Resources/pt_BR.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/pt_BR.lproj/InfoPlist.strings	100644	501/80	1063	3611390307
+./Open Browser.app/Contents/Resources/pt_PT.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/pt_PT.lproj/InfoPlist.strings	100644	501/80	1126	2830835759
+./Open Browser.app/Contents/Resources/ro.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ro.lproj/InfoPlist.strings	100644	501/80	1144	3466522860
+./Open Browser.app/Contents/Resources/ru.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ru.lproj/InfoPlist.strings	100644	501/80	1614	3239369194
+./Open Browser.app/Contents/Resources/scripting.sdef	100644	501/80	16751	3499476778
+./Open Browser.app/Contents/Resources/sk.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/sk.lproj/InfoPlist.strings	100644	501/80	1086	226190049
+./Open Browser.app/Contents/Resources/sl.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/sl.lproj/InfoPlist.strings	100644	501/80	1170	744509735
+./Open Browser.app/Contents/Resources/sr.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/sr.lproj/InfoPlist.strings	100644	501/80	1425	3116629348
+./Open Browser.app/Contents/Resources/sv.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/sv.lproj/InfoPlist.strings	100644	501/80	1097	4049988260
+./Open Browser.app/Contents/Resources/sw.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/sw.lproj/InfoPlist.strings	100644	501/80	1092	222653944
+./Open Browser.app/Contents/Resources/ta.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ta.lproj/InfoPlist.strings	100644	501/80	2108	2907221328
+./Open Browser.app/Contents/Resources/te.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/te.lproj/InfoPlist.strings	100644	501/80	2453	3323984532
+./Open Browser.app/Contents/Resources/th.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/th.lproj/InfoPlist.strings	100644	501/80	2059	2747432407
+./Open Browser.app/Contents/Resources/tr.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/tr.lproj/InfoPlist.strings	100644	501/80	1245	272940731
+./Open Browser.app/Contents/Resources/uk.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/uk.lproj/InfoPlist.strings	100644	501/80	1504	781995843
+./Open Browser.app/Contents/Resources/ur.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/ur.lproj/InfoPlist.strings	100644	501/80	1445	792064199
+./Open Browser.app/Contents/Resources/vi.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/vi.lproj/InfoPlist.strings	100644	501/80	1384	860223950
+./Open Browser.app/Contents/Resources/zh_CN.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/zh_CN.lproj/InfoPlist.strings	100644	501/80	1241	1022333279
+./Open Browser.app/Contents/Resources/zh_TW.lproj	40755	501/80
+./Open Browser.app/Contents/Resources/zh_TW.lproj/InfoPlist.strings	100644	501/80	1042	169989190
+./Open Browser.app/Contents/_CodeSignature	40755	501/80
+./Open Browser.app/Contents/_CodeSignature/CodeResources	100644	501/80	24363	2247563752

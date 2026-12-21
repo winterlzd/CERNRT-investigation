@@ -1,0 +1,40 @@
+{"id": 20, "ms": -7468, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 22, "ms": -7467, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 24, "ms": -7467, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 44, "ms": -7460, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 46, "ms": -7460, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 48, "ms": -7460, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 55, "ms": -7460, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 57, "ms": -7459, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 59, "ms": -7459, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 71, "ms": -7459, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 73, "ms": -7459, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 75, "ms": -7459, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 142, "ms": -7394, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 144, "ms": -7393, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 146, "ms": -7392, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 170, "ms": -7392, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 172, "ms": -7391, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 174, "ms": -7391, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 208, "ms": -7357, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 210, "ms": -7356, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 212, "ms": -7355, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 234, "ms": -7344, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 236, "ms": -7343, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 238, "ms": -7342, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 265, "ms": -6956, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 267, "ms": -6955, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 269, "ms": -6954, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 301, "ms": -4009, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 303, "ms": -4008, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 305, "ms": -4008, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 327, "ms": -3979, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 345, "ms": -3055, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 353, "ms": -1603, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 388, "ms": 76, "host": "zh.wikipedia.org", "path": "/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6", "method": "GET"}
+{"id": 407, "ms": 599, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 418, "ms": 3699, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 428, "ms": 7778, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 448, "ms": 15058, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 462, "ms": 15745, "host": "zh.wikipedia.org", "path": "/wiki/%E5%9B%BE%E8%AE%BA", "method": "GET"}
+{"id": 474, "ms": 25550, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}

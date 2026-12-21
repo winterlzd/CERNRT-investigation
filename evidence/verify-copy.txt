@@ -1,0 +1,28 @@
+Test copy only, excluded khtn.dat
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/.
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/liburlproc.dylib
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/liburlproc.dylib
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/web_app_shortcut_copier
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/web_app_shortcut_copier
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (Plugin).app
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (Alerts).app
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (Plugin).app
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (Alerts).app
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (GPU).app
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (GPU).app
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper.app
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper.app
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/libsesafe.dylib
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/libsesafe.dylib
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (Renderer).app
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/Open Browser Helper (Renderer).app
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/app_mode_loader
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/app_mode_loader
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/chrome_crashpad_handler
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/Helpers/chrome_crashpad_handler
+--prepared:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/ffmpeg
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/ffmpeg
+--validated:/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/.
+/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app: valid on disk
+/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/Open Browser.app: satisfies its Designated Requirement
+exit=0

@@ -1,0 +1,28 @@
+$ ['date', '+%FT%T%z'] exit 0 2026-12-20T17:25:57-0800
+ 
+$ ['security', 'dump-trust-settings'] exit 0 Number of trusted certs = 1
+Cert 0: *.qiye.163.com
+   Number of trust settings : 2
+   Trust Setting 0:
+      Policy OID            : SSL
+      Policy String         : mail.student.cumtb.edu.cn
+      Allowed Error         : CSSMERR_TP_CERT_EXPIRED
+      Result Type           : kSecTrustSettingsResultTrustAsRoot
+   Trust Setting 1:
+      Policy OID            : SSL
+      Policy String         : mail.student.cumtb.edu.cn
+      Allowed Error         : Host name mismatch
+      Result Type           : kSecTrustSettingsResultTrustAsRoot
+ 
+$ ['security', 'dump-trust-settings', '-d'] exit 1  SecTrustSettingsCopyCertificates: No Trust Settings were found.
+
+$ ['security', 'find-certificate', '-a', '-c', 'Scholar'] exit 0  
+$ ['security', 'find-certificate', '-a', '-c', 'Scholar', '/Library/Keychains/System.keychain'] exit 0  
+$ ['lsof', '-nP', '-iTCP:62129', '-sTCP:LISTEN'] exit 1  
+$ ['lsof', '-nP', '-a', '-c', 'Open Brow', '-iTCP', '-sTCP:LISTEN'] exit 1  
+$ ['stat', '-f', '%N %SB %Sm %z', '/Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/khtn.dat'] exit 0 /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/khtn.dat Dec 20 16:52:48 2026 Dec 20 16:56:53 2026 984
+ 
+$ ['shasum', '-a', '256', '/Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/khtn.dat'] exit 0 04617d10e83b87022894df3a799a33b5608a61fa0c54cd1b6d37994aef087b6f  /Applications/Open Browser.app/Contents/Frameworks/Open Browser Framework.framework/Versions/Current/khtn.dat
+ 
+test profile normal proxy None
+test profile selected proxy {'mode': 'direct'}

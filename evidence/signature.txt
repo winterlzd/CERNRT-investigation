@@ -1,0 +1,25 @@
+Executable=/Applications/Open Browser.app/Contents/MacOS/Open Browser
+Identifier=net.open.browser
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1948 flags=0x10000(runtime) hashes=50+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=25d40baa3a9198d2775d20e612a3488f66d4e68f
+CandidateCDHashFull sha256=25d40baa3a9198d2775d20e612a3488f66d4e68f735e2752a8b24d1a7940ada3
+Hash choices=sha256
+CMSDigest=25d40baa3a9198d2775d20e612a3488f66d4e68f735e2752a8b24d1a7940ada3
+CMSDigestType=2
+CDHash=25d40baa3a9198d2775d20e612a3488f66d4e68f
+Signature size=9033
+Authority=Developer ID Application: Beijing Qihoo Technology Co Ltd (WS299J65H4)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=Oct 22, 2025 at 20:48:27
+Info.plist entries=31
+TeamIdentifier=WS299J65H4
+Runtime Version=15.4.0
+Sealed Resources version=2 rules=13 files=61
+Internal requirements count=1 size=176
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+Total signatures=1
+Chosen signature=1
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>com.apple.security.cs.allow-dyld-environment-variables</key><true/><key>com.apple.security.cs.allow-jit</key><true/><key>com.apple.security.cs.allow-unsigned-executable-memory</key><true/><key>com.apple.security.cs.disable-executable-page-protection</key><true/><key>com.apple.security.cs.disable-library-validation</key><true/><key>com.apple.security.device.audio-input</key><true/><key>com.apple.security.device.bluetooth</key><true/><key>com.apple.security.device.camera</key><true/><key>com.apple.security.device.print</key><true/><key>com.apple.security.device.touchbar</key><true/><key>com.apple.security.device.usb</key><true/><key>com.apple.security.files.downloads.read-write</key><true/><key>com.apple.security.files.user-selected.read-write</key><true/><key>com.apple.security.location</key><true/><key>com.apple.security.network.client</key><true/><key>com.apple.security.network.server</key><true/></dict></plist>

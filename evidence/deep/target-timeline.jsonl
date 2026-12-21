@@ -1,0 +1,5 @@
+{"event": "request", "t": "2026-12-20T17:41:22.336687-08:00", "argv": ["/usr/bin/timeout", "-s", "INT", "-k", "5", "140", "/usr/sbin/tcpdump", "-p", "-n", "-U", "-i", "pktap,all", "-Z", "zhendong", "-s", "0", "-Q", "pid = 29878 or epid = 29878 or pid = 29897 or epid = 29897 or pid = 25615 or epid = 25615", "-w", "/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-wire.ko5Uxf/target.pcapng", "(tcp or udp) and (not (host 127.0.0.1 or host ::1) or port 7890 or port 53)"], "pids": [29878, 29897, 25615]}
+{"event": "gate", "t": "2026-12-20T17:41:54.732118-08:00", "capture": true}
+{"event": "capture exit", "t": "2026-12-20T17:44:20.208151-08:00", "status": 1}
+{"event": "saved", "t": "2026-12-20T17:44:20.246587-08:00", "size": 7369240}
+{"event": "test exit", "t": "2026-12-20T17:44:20.247102-08:00", "code": 0}

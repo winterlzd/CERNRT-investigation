@@ -1,0 +1,13 @@
+Number of trusted certs = 1
+Cert 0: *.qiye.163.com
+   Number of trust settings : 2
+   Trust Setting 0:
+      Policy OID            : SSL
+      Policy String         : mail.student.cumtb.edu.cn
+      Allowed Error         : CSSMERR_TP_CERT_EXPIRED
+      Result Type           : kSecTrustSettingsResultTrustAsRoot
+   Trust Setting 1:
+      Policy OID            : SSL
+      Policy String         : mail.student.cumtb.edu.cn
+      Allowed Error         : Host name mismatch
+      Result Type           : kSecTrustSettingsResultTrustAsRoot

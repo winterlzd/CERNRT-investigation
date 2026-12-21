@@ -1,0 +1,23 @@
+{
+  "source": "normal",
+  "raw_sha256": "d5185c46fcf0b9c38a344f8713ae0b2dc42857d5aeab7c40a84882acb7a7b1d4",
+  "start_ms": 1797815249450,
+  "events": 753,
+  "jobs": 7,
+  "domains": [
+    [
+      "dd.browser.360.cn",
+      4
+    ],
+    [
+      "seupdate.360safe.com",
+      2
+    ],
+    [
+      "uapi.mp.360.cn",
+      1
+    ]
+  ],
+  "tls_sockets": {},
+  "capture": "Everything"
+}

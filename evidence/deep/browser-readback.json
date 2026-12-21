@@ -1,0 +1,14 @@
+[
+  {
+    "file": "browser.pcapng",
+    "bytes": 6596,
+    "packets": 35,
+    "sha256": "ae49c9a9d6b07d90a20b35cd2d02f242391ef3e6ddbc086e08fb91172aa8a382"
+  },
+  {
+    "file": "browser-en0.pcap",
+    "bytes": 3550,
+    "packets": 32,
+    "sha256": "78395d16a1a00b9872dd61496aec1fe48ca98b76f865690187ea67dc7348cc37"
+  }
+]

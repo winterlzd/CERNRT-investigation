@@ -1,0 +1,6 @@
+run,request_id,url,response_ms,socket_id,peer,attempt_ms,delay_to_attempt_ms,connected_ms,delay_to_connect_ms
+selected,336,http://twd.f.360.cn/qconf.php,15067,-2147483631,123.6.49.140:80,15070,3,15084,17
+native,326,http://tconf2.f.360.cn/qconf.php,19196,-2147483622,123.6.49.137:80,19202,6,19216,20
+repeat,210,http://twd.f.360.cn/qconf.php,14380,-2147483624,123.6.49.138:80,14382,2,14397,17
+deep/selected,190,http://twd.f.360.cn/qconf.php,36238,-2147483630,123.6.49.138:80,36241,3,36255,17
+deep/wire,159,http://twd.f.360.cn/qconf.php,17710,-2147483629,1.192.137.3:80,17713,3,17733,23

@@ -1,0 +1,7 @@
+[
+  [
+    "errorpage.zip",
+    "neterror.js",
+    "erySelector('input[name=\"src\"]').value = '360chrome_errorpage_' + errorcode;\n      iframe.src = 'https://www.so.com/brw?src=360chrome_' + errorcode + '&u=' + encodeURIComponent(lasterrorurl);\n      iframe.onload = "
+  ]
+]

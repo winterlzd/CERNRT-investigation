@@ -1,0 +1,15 @@
+OK PKG SHA-256 375e48b021cbc8635031fbd0f86a8b6661b32a97aceb069715e6d1755f02a887
+OK only added file khtn.dat
+OK download 984-byte suffix == installed khtn.dat
+OK leaf fingerprint a58f2305bd8fe878b8b33990ec44b6c53992fa4a19da3e758aac2c0b50936e17
+OK ca fingerprint 4da1578b889da6f04cba86f90a347e8fd1569c6469fe2d64c0ef0496310b060a
+OK root not found in enumerated macOS stores
+OK installed framework matches PKG
+OK embedded root base64 offsets [230009064, 452397916]
+OK native verified Scholar chain for content-autofill.googleapis.com, scholar.google.com, scholar.google.com.hk, translate.googleapis.com, www.google.com, www.google.com.hk, www.gstatic.com
+OK native both certificate DERs in TLS handshakes [324, 1319, 1338, 1379, 1422, 1665, 1780, 2277]
+OK repeat verified Scholar chain for content-autofill.googleapis.com, en.wikipedia.org, scholar.google.com, scholar.google.com.hk, www.google.com, www.wikimedia.org
+OK repeat both certificate DERs in TLS handshakes [155, 652, 725, 723, 765, 763, 767, 813, 815, 876, 914]
+OK same upstream IP shown by Google and Wikimedia
+OK error page sent complete marker including fragment
+OK 34 navigation beacons, 1 pseudonym, all 200, no query

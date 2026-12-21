@@ -1,0 +1,195 @@
+{"id": 19, "ms": -4682, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 21, "ms": -4680, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 23, "ms": -4680, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 41, "ms": -3417, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 43, "ms": -3417, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 45, "ms": -3416, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 73, "ms": -3319, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 75, "ms": -3317, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 77, "ms": -3317, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 107, "ms": -3101, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 109, "ms": -3101, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 111, "ms": -3099, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 143, "ms": -859, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 145, "ms": -859, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 147, "ms": -858, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 172, "ms": -823, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 174, "ms": -822, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 176, "ms": -821, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 207, "ms": 68, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 209, "ms": 68, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 211, "ms": 69, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 230, "ms": 85, "host": "scholar.edu.cn", "path": "/", "method": "GET", "sent": 133, "status": "HTTP/1.1 200", "response_ms": 146}
+{"id": 246, "ms": 103, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 248, "ms": 104, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 250, "ms": 104, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 274, "ms": 111, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 276, "ms": 112, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 278, "ms": 112, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 308, "ms": 160, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 166, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 192}
+{"id": 315, "ms": 161, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 317, "ms": 163, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 332, "ms": 164, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 172, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 201}
+{"id": 319, "ms": 164, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 340, "ms": 165, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 172, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 199}
+{"id": 342, "ms": 167, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 172, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 200}
+{"id": 351, "ms": 169, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 353, "ms": 170, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 355, "ms": 171, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST"}
+{"id": 388, "ms": 203, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 205, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 219}
+{"id": 394, "ms": 205, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 401, "ms": 206, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 208, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 219}
+{"id": 408, "ms": 211, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 211, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 223}
+{"id": 415, "ms": 220, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 220, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 229}
+{"id": 423, "ms": 224, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 226, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 238}
+{"id": 425, "ms": 225, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 226, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 239}
+{"id": 437, "ms": 230, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 230, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 240}
+{"id": 444, "ms": 241, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 242, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 252}
+{"id": 446, "ms": 241, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 242, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 253}
+{"id": 448, "ms": 241, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 243, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 253}
+{"id": 465, "ms": 254, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 255, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 268}
+{"id": 472, "ms": 255, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 256, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 271}
+{"id": 479, "ms": 257, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 258, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 270}
+{"id": 486, "ms": 270, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 272, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 285}
+{"id": 493, "ms": 272, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 273, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 291}
+{"id": 495, "ms": 273, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 274, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 298}
+{"id": 507, "ms": 287, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 287, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 299}
+{"id": 514, "ms": 300, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 301, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 316}
+{"id": 516, "ms": 301, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 302, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 313}
+{"id": 528, "ms": 305, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 305, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 320}
+{"id": 535, "ms": 314, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 315, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 323}
+{"id": 542, "ms": 319, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 319, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 329}
+{"id": 549, "ms": 321, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 322, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 332}
+{"id": 556, "ms": 325, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 325, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 339}
+{"id": 563, "ms": 330, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 330, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 339}
+{"id": 570, "ms": 333, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 334, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 343}
+{"id": 577, "ms": 340, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 341, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 349}
+{"id": 579, "ms": 340, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 341, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 361}
+{"id": 591, "ms": 344, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 344, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 362}
+{"id": 598, "ms": 350, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 351, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 362}
+{"id": 605, "ms": 363, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 364, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 380}
+{"id": 607, "ms": 363, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 364, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 381}
+{"id": 609, "ms": 363, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 364, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 381}
+{"id": 626, "ms": 382, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 383, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 408}
+{"id": 628, "ms": 382, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 383, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 410}
+{"id": 630, "ms": 382, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 384, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 409}
+{"id": 647, "ms": 411, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 411, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 421}
+{"id": 654, "ms": 411, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 413, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 429}
+{"id": 656, "ms": 412, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 413, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 430}
+{"id": 668, "ms": 422, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 422, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 432}
+{"id": 675, "ms": 431, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 431, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 459}
+{"id": 682, "ms": 571, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 571, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 596}
+{"id": 687, "ms": 596, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 598, "status": "HTTP/1.1 200", "response_ms": 608}
+{"id": 689, "ms": 596, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 597, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 609}
+{"id": 701, "ms": 600, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 601, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 611}
+{"id": 708, "ms": 762, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 763, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 786}
+{"id": 715, "ms": 768, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 768, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 781}
+{"id": 717, "ms": 768, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 769, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 782}
+{"id": 729, "ms": 770, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 771, "status": "HTTP/1.1 200", "response_ms": 789}
+{"id": 736, "ms": 830, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 831, "status": "HTTP/1.1 200", "response_ms": 840}
+{"id": 738, "ms": 831, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 832, "status": "HTTP/1.1 200", "response_ms": 841}
+{"id": 750, "ms": 853, "host": "scholar.edu.cn", "path": "[other]", "method": "POST", "sent": 854, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 872}
+{"id": 755, "ms": 854, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 855, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 869}
+{"id": 757, "ms": 854, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 855, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 868}
+{"id": 770, "ms": 1087, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 780, "ms": 1738, "host": "scholar.edu.cn", "path": "[other]", "method": "POST", "sent": 1739, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1766}
+{"id": 786, "ms": 1771, "host": "scholar.edu.cn", "path": "[other]", "method": "POST", "sent": 1773, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1792}
+{"id": 791, "ms": 1772, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1774, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1798}
+{"id": 799, "ms": 1833, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 1833, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1857}
+{"id": 804, "ms": 1858, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1859, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1870}
+{"id": 811, "ms": 1864, "host": "scholar.edu.cn", "path": "[other]", "method": "POST", "sent": 1865, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1917}
+{"id": 816, "ms": 1865, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1866, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1883}
+{"id": 823, "ms": 1866, "host": "scholar.edu.cn", "path": "[other]", "method": "POST", "sent": 1867, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1884}
+{"id": 828, "ms": 1866, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1867, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1884}
+{"id": 843, "ms": 1908, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1911, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1933}
+{"id": 845, "ms": 1908, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1912, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1935}
+{"id": 847, "ms": 1909, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1912, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1944}
+{"id": 854, "ms": 1909, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1914, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1949}
+{"id": 856, "ms": 1910, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1914, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1943}
+{"id": 858, "ms": 1910, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1914, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1934}
+{"id": 860, "ms": 1911, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1914, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1939}
+{"id": 862, "ms": 1911, "host": "scholar.edu.cn", "path": "[other]", "method": "GET", "sent": 1914, "referer_host": "scholar.edu.cn", "status": "HTTP/1.1 200", "response_ms": 1948}
+{"id": 907, "ms": 2319, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 916, "ms": 4152, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 926, "ms": 7525, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 948, "ms": 8039, "host": "scholar.google.com", "path": "/", "method": "GET"}
+{"id": 976, "ms": 9028, "host": "arxiv.org", "path": "/abs/1706.03762", "method": "GET", "sent": 9492, "status": "HTTP/1.1 200", "response_ms": 9715}
+{"id": 1000, "ms": 9726, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 9727, "referer_host": "arxiv.org", "status": "HTTP/1.1 200", "response_ms": 9750}
+{"id": 1032, "ms": 9835, "host": "github.com", "path": "/", "method": "GET", "sent": 10196, "status": "HTTP/1.1 200", "response_ms": 10416}
+{"id": 1064, "ms": 10424, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 10430, "referer_host": "github.com", "status": "HTTP/1.1 200", "response_ms": 10457}
+{"id": 1362, "ms": 12132, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 1877, "ms": 13370, "host": "www.google.com", "path": "/", "method": "GET", "error": "ERR_CONNECTION_RESET"}
+{"id": 1986, "ms": 16276, "host": "en.wikipedia.org", "path": "/wiki/Graph_theory", "method": "GET"}
+{"id": 2018, "ms": 17325, "host": "pubmed.ncbi.nlm.nih.gov", "path": "/", "method": "GET", "sent": 17433, "status": "HTTP/1.1 200", "response_ms": 17751}
+{"id": 2047, "ms": 17766, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 17767, "referer_host": "pubmed.ncbi.nlm.nih.gov", "status": "HTTP/1.1 200", "response_ms": 17792}
+{"id": 2189, "ms": 18512, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 2400, "ms": 21033, "host": "www.biorxiv.org", "path": "/", "method": "GET", "sent": 21586, "status": "HTTP/1.1 200", "response_ms": 22055}
+{"id": 2427, "ms": 22065, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 22066, "referer_host": "www.biorxiv.org", "status": "HTTP/1.1 200", "response_ms": 22091}
+{"id": 2511, "ms": 22571, "host": "www.nature.com", "path": "/", "method": "GET", "sent": 23039, "status": "HTTP/1.1 303", "response_ms": 23542}
+{"id": 2511, "ms": 25287, "host": "www.nature.com", "path": "/", "method": "GET", "sent": 25288, "status": "HTTP/1.1 200", "response_ms": 25883}
+{"id": 2824, "ms": 25736, "host": "www.youtube.com", "path": "/", "method": "GET", "error": "ERR_CONNECTION_RESET"}
+{"id": 2839, "ms": 25889, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 25889, "referer_host": "www.nature.com", "status": "HTTP/1.1 200", "response_ms": 25915}
+{"id": 3059, "ms": 27966, "host": "mail.google.com", "path": "/", "method": "GET"}
+{"id": 3076, "ms": 28773, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 3096, "ms": 29294, "host": "translate.google.com", "path": "/", "method": "GET"}
+{"id": 3324, "ms": 30921, "host": "zh.wikipedia.org", "path": "/wiki/Graph_theory", "method": "GET"}
+{"id": 3358, "ms": 42792, "host": "www.wikidata.org", "path": "/", "method": "GET", "sent": 43005, "status": "HTTP/1.1 301", "response_ms": 43085}
+{"id": 3402, "ms": 43296, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 43297, "referer_host": "www.wikidata.org", "status": "HTTP/1.1 200", "response_ms": 43321}
+{"id": 3524, "ms": 44282, "host": "huggingface.co", "path": "/", "method": "GET"}
+{"id": 3681, "ms": 45202, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 3709, "ms": 45639, "host": "openai.com", "path": "/", "method": "GET", "sent": 46100, "status": "HTTP/1.1 200", "response_ms": 46596}
+{"id": 3735, "ms": 46603, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 46604, "referer_host": "openai.com", "status": "HTTP/1.1 200", "response_ms": 46635}
+{"id": 3842, "ms": 47800, "host": "chatgpt.com", "path": "/", "method": "GET"}
+{"id": 3954, "ms": 50444, "host": "claude.ai", "path": "/", "method": "GET", "sent": 50613, "status": "HTTP/1.1 302", "response_ms": 50666}
+{"id": 3999, "ms": 51469, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 51470, "referer_host": "claude.com", "status": "HTTP/1.1 200", "response_ms": 51497}
+{"id": 4385, "ms": 56092, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 56093, "referer_host": "claude.com", "status": "HTTP/1.1 200", "response_ms": 56117}
+{"id": 4433, "ms": 60950, "host": "gemini.google.com", "path": "/", "method": "GET"}
+{"id": 4469, "ms": 65215, "host": "notebooklm.google", "path": "/", "method": "GET", "error": "ERR_ABORTED"}
+{"id": 4482, "ms": 65287, "host": "www.perplexity.ai", "path": "/", "method": "GET"}
+{"id": 4506, "ms": 65411, "host": "notebooklm.google", "path": "/", "method": "GET", "sent": 65412, "status": "HTTP/1.1 301", "response_ms": 65535}
+{"id": 4506, "ms": 65540, "host": "notebook.google", "path": "/", "method": "GET", "error": "ERR_ABORTED"}
+{"id": 4528, "ms": 65741, "host": "notebook.google", "path": "/", "method": "GET", "sent": 65742, "status": "HTTP/1.1 200", "response_ms": 65997}
+{"id": 4536, "ms": 66603, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 66661, "referer_host": "notebook.google", "status": "HTTP/1.1 200", "response_ms": 66691}
+{"id": 4655, "ms": 68545, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_RESET"}
+{"id": 4676, "ms": 69578, "host": "hub.docker.com", "path": "/", "method": "GET"}
+{"id": 4735, "ms": 75823, "host": "stackoverflow.com", "path": "/", "method": "GET", "sent": 76259, "status": "HTTP/1.1 403", "response_ms": 76471}
+{"id": 4754, "ms": 76476, "host": "stackoverflow.com", "path": "/", "method": "GET", "sent": 76477, "status": "HTTP/1.1 403", "response_ms": 76687}
+{"id": 4761, "ms": 76819, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 76878, "referer_host": "stackoverflow.com", "status": "HTTP/1.1 200", "response_ms": 76910}
+{"id": 4768, "ms": 76832, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 76878, "referer_host": "stackoverflow.com", "status": "HTTP/1.1 200", "response_ms": 76910}
+{"id": 4781, "ms": 77719, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 77720, "referer_host": "stackoverflow.com", "status": "HTTP/1.1 200", "response_ms": 77751}
+{"id": 4873, "ms": 80398, "host": "pypi.org", "path": "/", "method": "GET", "sent": 80740, "status": "HTTP/1.1 200", "response_ms": 80840}
+{"id": 4894, "ms": 80733, "host": "api.crossref.org", "path": "/works/10.1038/nature12373", "method": "GET", "sent": 81188, "status": "HTTP/1.1 200", "response_ms": 81431}
+{"id": 4923, "ms": 80847, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 80849, "referer_host": "pypi.org", "status": "HTTP/1.1 200", "response_ms": 80877}
+{"id": 4986, "ms": 81439, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 81491, "referer_host": "api.crossref.org", "status": "HTTP/1.1 200", "response_ms": 81516}
+{"id": 5077, "ms": 84687, "host": "ieeexplore.ieee.org", "path": "/", "method": "GET", "sent": 85004, "status": "HTTP/1.1 301", "response_ms": 85319}
+{"id": 5090, "ms": 84761, "host": "www.sciencedirect.com", "path": "/", "method": "GET", "sent": 85282, "status": "HTTP/1.1 403", "response_ms": 85517}
+{"id": 5131, "ms": 85112, "host": "link.springer.com", "path": "/", "method": "GET", "sent": 85506, "status": "HTTP/1.1 303", "response_ms": 86025}
+{"id": 5161, "ms": 85520, "host": "www.sciencedirect.com", "path": "/", "method": "GET", "sent": 85521, "status": "HTTP/1.1 403", "response_ms": 85808}
+{"id": 5178, "ms": 86196, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 86256, "referer_host": "ieeexplore.ieee.org", "status": "HTTP/1.1 200", "response_ms": 86286}
+{"id": 5185, "ms": 86201, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 86257, "referer_host": "www.sciencedirect.com", "status": "HTTP/1.1 200", "response_ms": 86287}
+{"id": 5233, "ms": 86288, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 86290, "referer_host": "www.sciencedirect.com", "status": "HTTP/1.1 200", "response_ms": 86319}
+{"id": 5131, "ms": 86635, "host": "link.springer.com", "path": "/", "method": "GET", "sent": 86646, "status": "HTTP/1.1 200", "response_ms": 87247}
+{"id": 5318, "ms": 86742, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 86742, "referer_host": "www.sciencedirect.com", "status": "HTTP/1.1 200", "response_ms": 86769}
+{"id": 5433, "ms": 87255, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 87256, "referer_host": "link.springer.com", "status": "HTTP/1.1 200", "response_ms": 87283}
+{"id": 5981, "ms": 89784, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 89785, "referer_host": "ieeexplore.ieee.org", "status": "HTTP/1.1 200", "response_ms": 89812}
+{"id": 6073, "ms": 94302, "host": "www.semanticscholar.org", "path": "/", "method": "GET", "sent": 94682, "status": "HTTP/1.1 200 OK", "response_ms": 95014}
+{"id": 6084, "ms": 94400, "host": "drive.google.com", "path": "/", "method": "GET"}
+{"id": 6099, "ms": 94500, "host": "www.researchgate.net", "path": "/", "method": "GET", "sent": 94768, "status": "HTTP/1.1 403", "response_ms": 94875}
+{"id": 6135, "ms": 94878, "host": "www.researchgate.net", "path": "/", "method": "GET", "sent": 94881, "status": "HTTP/1.1 403", "response_ms": 95013}
+{"id": 6169, "ms": 95029, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 95030, "referer_host": "www.semanticscholar.org", "status": "HTTP/1.1 200", "response_ms": 95057}
+{"id": 6252, "ms": 95426, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 95427, "referer_host": "www.researchgate.net", "status": "HTTP/1.1 200", "response_ms": 95572}
+{"id": 6259, "ms": 95431, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 95432, "referer_host": "www.researchgate.net", "status": "HTTP/1.1 200", "response_ms": 95572}
+{"id": 6295, "ms": 96216, "host": "dd.browser.360.cn", "path": "/static/a/861.9455.gif", "method": "GET", "sent": 96269, "referer_host": "www.researchgate.net", "status": "HTTP/1.1 200", "response_ms": 96295}
+{"id": 6469, "ms": 99742, "host": "maps.google.com", "path": "/", "method": "GET"}
+{"id": 6562, "ms": 101861, "host": "news.google.com", "path": "/", "method": "GET"}
+{"id": 6579, "ms": 103324, "host": "doh.scholar.work", "path": "/dns-query", "method": "POST", "error": "ERR_CONNECTION_CLOSED"}
+{"id": 6631, "ms": 111369, "host": "www.bbc.com", "path": "/", "method": "GET"}
+{"id": 6678, "ms": 115260, "host": "www.reuters.com", "path": "/", "method": "GET"}
+{"id": 6713, "ms": 117694, "host": "x.com", "path": "/", "method": "GET"}
+{"id": 6751, "ms": 128348, "host": "www.facebook.com", "path": "/", "method": "GET", "error": "ERR_CONNECTION_RESET"}
+{"id": 6792, "ms": 130633, "host": "www.reddit.com", "path": "/", "method": "GET", "error": "ERR_CONNECTION_RESET"}
+{"id": 6832, "ms": 131663, "host": "www.bing.com", "path": "/", "method": "GET", "sent": 132104, "status": "HTTP/1.1 302", "response_ms": 132155}
+{"id": 6832, "ms": 132160, "host": "cn.bing.com", "path": "/", "method": "GET", "sent": 132189, "status": "HTTP/1.1 200", "response_ms": 132257}
+{"id": 6962, "ms": 132992, "host": "www.so.com", "path": "/brw", "method": "GET"}
+{"id": 6976, "ms": 133227, "host": "www.baidu.com", "path": "/", "method": "GET", "sent": 133357, "status": "HTTP/1.1 200 OK", "response_ms": 133461}
+{"id": 7065, "ms": 134553, "host": "scholar.google.com", "path": "/scholar", "method": "GET"}

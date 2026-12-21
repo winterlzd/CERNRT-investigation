@@ -1,0 +1,8 @@
+[1177, "www.so.com", "GET", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1185, "ss1.360tres.com", "referer:", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1192, "ss1.360tres.com", "referer:", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1212, "www.so.com", "Referer:", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1225, "s.360.cn", ":path:", [["q", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1225, "s.360.cn", "referer:", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1218, "query.rec.360.cn", "referer:", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]
+[1258, "so1.360tres.com", "referer:", [["u", "https://ob-audit-404.invalid/paper/demo?scope=ob-audit-u57#onlylocal"]]]

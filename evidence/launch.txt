@@ -1,0 +1,26 @@
+/Library/LaunchAgents:
+total 32
+-rw-r--r--  1 root  wheel   938 Sep 14 07:20 com.displaylink.loginscreen.plist
+-rw-r--r--  1 root  wheel   181 Nov 15 17:01 com.google.keystone.agent.plist
+-rw-r--r--  1 root  wheel   181 Nov 15 17:01 com.google.keystone.xpcservice.plist
+-rw-r--r--  1 root  wheel  1098 Nov 23 02:34 com.netease.uuremote.agent.plist
+
+/Library/LaunchDaemons:
+total 40
+-rw-r--r--  1 root  wheel  719 Nov 26  2025 com.autodesk.AdskLicensingService.plist
+-rw-r--r--@ 1 root  wheel  572 Sep  7 07:06 com.autodesk.adskaccessservicehost.plist
+-rw-r--r--  1 root  wheel  664 Sep  7 07:07 com.autodesk.cer.plist
+-rw-r--r--  1 root  wheel  873 Nov 23 02:34 com.netease.uuremote.daemon.plist
+-rw-r--r--  1 root  wheel  686 Aug 18 19:40 dev.orbstack.OrbStack.privhelper.plist
+
+/Library/PrivilegedHelperTools:
+total 2672
+-r-xr--r--  1 root  wheel  1363984 Aug 18 19:40 dev.orbstack.OrbStack.privhelper
+
+/Users/zhendong/Library/LaunchAgents:
+total 40
+-rw-r--r--@ 1 zhendong  staff   875 Sep 24 05:08 com.google.GoogleUpdater.wake.plist
+-rw-r--r--@ 1 zhendong  staff   181 Sep 25 05:54 com.google.keystone.agent.plist
+-rw-r--r--@ 1 zhendong  staff   181 Sep 25 05:54 com.google.keystone.xpcservice.plist
+-rw-r--r--@ 1 zhendong  staff   637 Dec 18 19:26 com.yetone.magpie.plist
+-rw-r--r--@ 1 zhendong  staff  1194 Dec  5 02:41 io.github.rmvdesi.obsidian-prism.plist

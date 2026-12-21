@@ -1,0 +1,3 @@
+(process == "sandboxd" OR process == "kernel" OR process == "tccd") AND (eventMessage CONTAINS[c] "net.open.browser" OR eventMessage CONTAINS[c] "Open Browser" OR eventMessage CONTAINS[c] "25362")
+2026-12-20 16:52:16.807 Df kernel[0:112b3b3] udp connect: [<IPv6-redacted>:56246<-><IPv6-redacted>:443] interface: utun4 (skipped: 140007)
+2026-12-20 16:52:16.807 Df kernel[0:112b3b3] udp_connection_summary [<IPv6-redacted>:56246<-><IPv6-redacted>:443] interface: utun4 (skipped: 140007)

@@ -1,0 +1,36 @@
+{
+  "source": "wiretest/Default/Top Sites",
+  "sha256": "d7da7a70cf70ddcb0c099f6789280d4689e93f17c41dbadcf9b7ab5ad66a0ea2",
+  "thumbnails": [
+    [
+      0,
+      "https://scholar.google.com/"
+    ],
+    [
+      1,
+      "https://en.wikipedia.org/wiki/Graph_theory"
+    ],
+    [
+      2,
+      "https://arxiv.org/abs/1706.03762"
+    ],
+    [
+      3,
+      "https://ipinfo.io/json"
+    ],
+    [
+      4,
+      "https://www.cloudflare.com/cdn-cgi/trace"
+    ],
+    [
+      5,
+      "https://example.com/?study=ob-audit-u43"
+    ]
+  ],
+  "sitelogos": {
+    "url": "https://scholar.google.com/",
+    "bytes": 20075,
+    "sha256": "460b6c6a7e70ad406e3691d3e97f500e8001dc34b92b1442fd1e00aad08896f5",
+    "updated": "2026-12-20T17:42:37.832451-08:00"
+  }
+}

@@ -1,0 +1,7 @@
+{"t":1797815545464,"phase":"startup","kind":"start","data":{"pid":26885,"args":["--user-data-dir=/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/profiles/normal","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--log-net-log=/private/var/folders/22/c4j0h0n904gbvx1yt7092s7h0000gn/T/opencode/ob-audit.BVyujo/direct.json","--net-log-capture-mode=Everything","--no-first-run","--no-default-browser-check","--no-proxy-server","about:blank"]}}
+{"t":1797815545709,"phase":"startup","kind":"fatal","data":""}
+{"t":1797815546415,"phase":"close","kind":"sockets","data":["25615 TCP 10.26.90.254:58879->1.192.137.10:80 (ESTABLISHED)","25625 TCP 10.26.90.254:61832->42.247.111.130:443 (ESTABLISHED)"]}
+{"t":1797815548322,"phase":"close","kind":"sockets","data":["25615 TCP 10.26.90.254:58879->1.192.137.10:80 (ESTABLISHED)","25625 TCP 10.26.90.254:61832->42.247.111.130:443 (ESTABLISHED)","26885 TCP 127.0.0.1:61836 (LISTEN)"]}
+{"t":1797815549171,"phase":"close","kind":"sockets","data":["25615 TCP 10.26.90.254:58879->1.192.137.10:80 (ESTABLISHED)","25625 TCP 10.26.90.254:61832->42.247.111.130:443 (ESTABLISHED)","26885 TCP 127.0.0.1:61836 (LISTEN)"]}
+{"t":1797815551137,"phase":"close","kind":"sockets","data":["25615 TCP 10.26.90.254:58879->1.192.137.10:80 (ESTABLISHED)","25625 TCP 10.26.90.254:61832->42.247.111.130:443 (ESTABLISHED)","26885 TCP 127.0.0.1:61836 (LISTEN)"]}
+{"t":1797815551257,"phase":"close","kind":"exit","data":0}

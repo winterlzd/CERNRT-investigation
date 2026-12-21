@@ -1,0 +1,181 @@
+{"ms": -10066, "id": 19, "event": "DNS_TRANSACTION", "host": "www.google.com", "q": 28}
+{"ms": -10066, "id": 21, "event": "DNS_TRANSACTION", "host": "www.google.com", "q": 1}
+{"ms": -10066, "id": 23, "event": "DNS_TRANSACTION", "host": "www.google.com", "q": 65}
+{"ms": -10060, "id": 35, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -10059, "id": 46, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -10059, "id": 51, "event": "DNS_TRANSACTION", "host": "dd.browser.360.cn", "q": 28}
+{"ms": -10059, "id": 53, "event": "DNS_TRANSACTION", "host": "dd.browser.360.cn", "q": 1}
+{"ms": -10059, "id": 55, "event": "DNS_TRANSACTION", "host": "dd.browser.360.cn", "q": 65}
+{"ms": -10059, "id": 57, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -10059, "id": 60, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -10058, "id": 63, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -10057, "id": 73, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -10044, "id": 107, "event": "TCP_CONNECT_ATTEMPT", "address": "101.42.45.144:443"}
+{"ms": -10043, "id": 109, "event": "TCP_CONNECT_ATTEMPT", "address": "101.42.45.144:443"}
+{"ms": -10042, "id": 111, "event": "TCP_CONNECT_ATTEMPT", "address": "101.42.45.144:443"}
+{"ms": -10042, "id": 113, "event": "TCP_CONNECT_ATTEMPT", "address": "101.42.45.144:443"}
+{"ms": -10042, "id": 115, "event": "TCP_CONNECT_ATTEMPT", "address": "101.42.45.144:443"}
+{"ms": -10041, "id": 117, "event": "TCP_CONNECT_ATTEMPT", "address": "101.42.45.144:443"}
+{"ms": -10032, "id": 113, "event": "TCP_CONNECT", "remote_address": "101.42.45.144:443"}
+{"ms": -10025, "id": 107, "event": "TCP_CONNECT", "remote_address": "101.42.45.144:443"}
+{"ms": -10024, "id": 115, "event": "TCP_CONNECT", "remote_address": "101.42.45.144:443"}
+{"ms": -10023, "id": 111, "event": "TCP_CONNECT", "remote_address": "101.42.45.144:443"}
+{"ms": -10022, "id": 117, "event": "TCP_CONNECT", "remote_address": "101.42.45.144:443"}
+{"ms": -10022, "id": 109, "event": "TCP_CONNECT", "remote_address": "101.42.45.144:443"}
+{"ms": -10002, "id": 118, "event": "CERT_VERIFIER_JOB", "host": "doh.scholar.work"}
+{"ms": -9987, "id": 118, "event": "CERT_VERIFIER_JOB", "status": 0, "additional": true, "known": true, "chain": ["5f8bc7c342db50e883d1eb2d45e981442fac347e19eab56897053fe96a4db603", "a4b61180ab9684bbc0548c6e276faf65f1bfd13984310d8be81de56182b52916", "cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f"]}
+{"ms": -9987, "id": 113, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -9987, "id": 107, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -9987, "id": 115, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -9987, "id": 111, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -9987, "id": 117, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -9986, "id": 109, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -9974, "id": 18, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "www.google.com", "q": "HTTPS", "ips": [], "error": -105}
+{"ms": -9973, "id": 18, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "www.google.com", "q": "AAAA", "ips": [], "error": -105}
+{"ms": -9973, "id": 18, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "www.google.com", "q": "A", "ips": ["205.164.50.206", "205.164.50.200", "205.164.50.209"], "error": null}
+{"ms": -9963, "id": 50, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "dd.browser.360.cn", "q": "A", "ips": ["101.91.111.170", "101.198.2.228"], "error": null}
+{"ms": -9963, "id": 50, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "dd.browser.360.cn", "q": "AAAA", "ips": [], "error": -105}
+{"ms": -9957, "id": 119, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -9957, "id": 124, "event": "TCP_CONNECT_ATTEMPT", "address": "205.164.50.206:443"}
+{"ms": -9955, "id": 50, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "dd.browser.360.cn", "q": "HTTPS", "ips": [], "error": -105}
+{"ms": -9955, "id": 126, "event": "TCP_CONNECT_ATTEMPT", "address": "101.91.111.170:443"}
+{"ms": -9954, "id": 128, "event": "TCP_CONNECT_ATTEMPT", "address": "101.91.111.170:443"}
+{"ms": -9954, "id": 129, "event": "TCP_CONNECT_ATTEMPT", "address": "112.65.208.109:80"}
+{"ms": -9953, "id": 131, "event": "TCP_CONNECT_ATTEMPT", "address": "101.91.111.170:443"}
+{"ms": -9953, "id": 133, "event": "TCP_CONNECT_ATTEMPT", "address": "101.91.111.170:443"}
+{"ms": -9952, "id": 124, "event": "TCP_CONNECT", "remote_address": "205.164.50.206:443"}
+{"ms": -9937, "id": 134, "event": "CERT_VERIFIER_JOB", "host": "www.google.com"}
+{"ms": -9930, "id": 134, "event": "CERT_VERIFIER_JOB", "status": 0, "additional": true, "known": false, "chain": ["a58f2305bd8fe878b8b33990ec44b6c53992fa4a19da3e758aac2c0b50936e17", "4da1578b889da6f04cba86f90a347e8fd1569c6469fe2d64c0ef0496310b060a"]}
+{"ms": -9929, "id": 124, "event": "SSL_CONNECT", "version": "TLS 1.2"}
+{"ms": -9929, "id": 126, "event": "TCP_CONNECT", "remote_address": "101.91.111.170:443"}
+{"ms": -9928, "id": 128, "event": "TCP_CONNECT", "remote_address": "101.91.111.170:443"}
+{"ms": -9927, "id": 129, "event": "TCP_CONNECT", "remote_address": "112.65.208.109:80"}
+{"ms": -9927, "id": 131, "event": "TCP_CONNECT", "remote_address": "101.91.111.170:443"}
+{"ms": -9927, "id": 133, "event": "TCP_CONNECT", "remote_address": "101.91.111.170:443"}
+{"ms": -9896, "id": 135, "event": "CERT_VERIFIER_JOB", "host": "dd.browser.360.cn"}
+{"ms": -9891, "id": 135, "event": "CERT_VERIFIER_JOB", "status": 0, "additional": true, "known": true, "chain": ["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0", "db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af", "7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06"]}
+{"ms": -9891, "id": 131, "event": "SSL_CONNECT", "version": "TLS 1.2"}
+{"ms": -9890, "id": 128, "event": "SSL_CONNECT", "version": "TLS 1.2"}
+{"ms": -9890, "id": 126, "event": "SSL_CONNECT", "version": "TLS 1.2"}
+{"ms": -9890, "id": 133, "event": "SSL_CONNECT", "version": "TLS 1.2"}
+{"ms": -9562, "id": 138, "event": "TCP_CONNECT_ATTEMPT", "address": "39.156.85.231:443"}
+{"ms": -9553, "id": 138, "event": "TCP_CONNECT", "remote_address": "39.156.85.231:443"}
+{"ms": -9519, "id": 138, "event": "SSL_CONNECT", "version": "TLS 1.2"}
+{"ms": -7995, "id": 143, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "PROXY 127.0.0.1:7890"}
+{"ms": -7994, "id": 149, "event": "TCP_CONNECT_ATTEMPT", "address": "127.0.0.1:7890"}
+{"ms": -7994, "id": 149, "event": "TCP_CONNECT", "remote_address": "127.0.0.1:7890"}
+{"ms": -7480, "id": 149, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": -6397, "id": 155, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -3265, "id": 162, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -2956, "id": 184, "event": "TCP_CONNECT_ATTEMPT", "address": "180.153.233.6:80"}
+{"ms": -2930, "id": 184, "event": "TCP_CONNECT", "remote_address": "180.153.233.6:80"}
+{"ms": -2900, "id": 186, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -2899, "id": 190, "event": "DNS_TRANSACTION", "host": "dd.browser.360.cn", "q": 28}
+{"ms": -2899, "id": 192, "event": "DNS_TRANSACTION", "host": "dd.browser.360.cn", "q": 1}
+{"ms": -2899, "id": 194, "event": "DNS_TRANSACTION", "host": "dd.browser.360.cn", "q": 65}
+{"ms": -2900, "id": -2147483635, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -2898, "id": -2147483629, "event": "TCP_CONNECT_ATTEMPT", "address": "1.192.137.13:80"}
+{"ms": -2890, "id": 189, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "dd.browser.360.cn", "q": "AAAA", "ips": [], "error": -105}
+{"ms": -2889, "id": 189, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "dd.browser.360.cn", "q": "HTTPS", "ips": [], "error": -105}
+{"ms": -2889, "id": 189, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "dd.browser.360.cn", "q": "A", "ips": ["101.198.2.228", "101.91.111.170"], "error": null}
+{"ms": -2889, "id": 208, "event": "TCP_CONNECT_ATTEMPT", "address": "101.198.2.228:80"}
+{"ms": -2881, "id": 208, "event": "TCP_CONNECT", "remote_address": "101.198.2.228:80"}
+{"ms": -2877, "id": -2147483629, "event": "TCP_CONNECT", "remote_address": "1.192.137.13:80"}
+{"ms": -2804, "id": 210, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": -176, "id": 215, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 61, "id": 219, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 61, "id": 224, "event": "DNS_TRANSACTION", "host": "scholar.edu.cn", "q": 28}
+{"ms": 61, "id": 226, "event": "DNS_TRANSACTION", "host": "scholar.edu.cn", "q": 1}
+{"ms": 61, "id": 228, "event": "DNS_TRANSACTION", "host": "scholar.edu.cn", "q": 65}
+{"ms": 70, "id": 223, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "scholar.edu.cn", "q": "AAAA", "ips": [], "error": -105}
+{"ms": 70, "id": 223, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "scholar.edu.cn", "q": "HTTPS", "ips": [], "error": -105}
+{"ms": 71, "id": 223, "event": "HOST_RESOLVER_DNS_TASK_EXTRACTION_RESULTS", "host": "scholar.edu.cn", "q": "A", "ips": ["42.247.111.130"], "error": null}
+{"ms": 71, "id": 246, "event": "TCP_CONNECT_ATTEMPT", "address": "42.247.111.130:443"}
+{"ms": 71, "id": 247, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 71, "id": 252, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 72, "id": 257, "event": "TCP_CONNECT_ATTEMPT", "address": "42.247.111.130:443"}
+{"ms": 75, "id": 246, "event": "TCP_CONNECT", "remote_address": "42.247.111.130:443"}
+{"ms": 76, "id": 257, "event": "TCP_CONNECT", "remote_address": "42.247.111.130:443"}
+{"ms": 83, "id": 258, "event": "CERT_VERIFIER_JOB", "host": "scholar.edu.cn"}
+{"ms": 86, "id": 258, "event": "CERT_VERIFIER_JOB", "status": 0, "additional": true, "known": true, "chain": ["6acbb0946d3992f06c06174463ce85dd3794929f42da69b93706d0d4383f5410", "a4b61180ab9684bbc0548c6e276faf65f1bfd13984310d8be81de56182b52916", "cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f"]}
+{"ms": 87, "id": 246, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": 87, "id": 257, "event": "SSL_CONNECT", "version": "TLS 1.3"}
+{"ms": 115, "id": 261, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 118, "id": 272, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 118, "id": 277, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 118, "id": 282, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 132, "id": 289, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 143, "id": 296, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 145, "id": 303, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 148, "id": 310, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 156, "id": 319, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 156, "id": 324, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 158, "id": 331, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 166, "id": 338, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 170, "id": 347, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 170, "id": 352, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 176, "id": 359, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 179, "id": 366, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 184, "id": 373, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 189, "id": 380, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 191, "id": 387, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 195, "id": 394, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 202, "id": 401, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 219, "id": 408, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 224, "id": 415, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 225, "id": 422, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 238, "id": 433, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 238, "id": 438, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 238, "id": 443, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 251, "id": 454, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 251, "id": 459, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 252, "id": 464, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 261, "id": 471, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 266, "id": 480, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 267, "id": 485, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 273, "id": 492, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 279, "id": 499, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 280, "id": 506, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 281, "id": 513, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 288, "id": 520, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 289, "id": 527, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 291, "id": 534, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 302, "id": 543, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 302, "id": 548, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 305, "id": 555, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 312, "id": 562, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 313, "id": 569, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 431, "id": 574, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 434, "id": 583, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 434, "id": 588, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 439, "id": 595, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 560, "id": 602, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 565, "id": 611, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 566, "id": 616, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 568, "id": 623, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 645, "id": 630, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 646, "id": 635, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 648, "id": 646, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 648, "id": 651, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 648, "id": 656, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 748, "id": 662, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 788, "id": 668, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 791, "id": 675, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 839, "id": 683, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 871, "id": 690, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 875, "id": 695, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 876, "id": 702, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 877, "id": 709, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 877, "id": 714, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 932, "id": 722, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 937, "id": 752, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 939, "id": 767, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 939, "id": 772, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 940, "id": 777, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 940, "id": 782, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 940, "id": 787, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 940, "id": 792, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 942, "id": 797, "event": "PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST", "proxy_info": "DIRECT"}
+{"ms": 944, "id": 802, "event": "TCP_CONNECT_ATTEMPT", "address": "205.164.50.207:443"}
+{"ms": 949, "id": 802, "event": "TCP_CONNECT", "remote_address": "205.164.50.207:443"}
+{"ms": 977, "id": 802, "event": "SSL_CONNECT", "version": "TLS 1.2"}

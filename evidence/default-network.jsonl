@@ -1,0 +1,1536 @@
+{"ms":7327,"id":14,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":18,"type":29}}
+{"ms":7327,"id":18,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":14,"type":1}}
+{"ms":7327,"id":18,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7328,"id":20,"event":"HTTP_STREAM_JOB","source_dependency":{"id":18,"type":29}}
+{"ms":7329,"id":24,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7329,"id":24,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7329,"id":10,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":25,"type":29}}
+{"ms":7329,"id":25,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":10,"type":1}}
+{"ms":7329,"id":25,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7329,"id":26,"event":"HTTP_STREAM_JOB","source_dependency":{"id":25,"type":29}}
+{"ms":7329,"id":30,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7329,"id":30,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7330,"id":24,"event":"TCP_CONNECT","local_address":"127.0.0.1:60567","remote_address":"127.0.0.1:7890"}
+{"ms":7330,"id":30,"event":"TCP_CONNECT","local_address":"127.0.0.1:60568","remote_address":"127.0.0.1:7890"}
+{"ms":7330,"id":11,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":31,"type":29}}
+{"ms":7330,"id":31,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":11,"type":1}}
+{"ms":7330,"id":31,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7330,"id":32,"event":"HTTP_STREAM_JOB","source_dependency":{"id":31,"type":29}}
+{"ms":7330,"id":36,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7330,"id":36,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7330,"id":12,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":37,"type":29}}
+{"ms":7330,"id":37,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":12,"type":1}}
+{"ms":7330,"id":37,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7330,"id":38,"event":"HTTP_STREAM_JOB","source_dependency":{"id":37,"type":29}}
+{"ms":7331,"id":42,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7331,"id":42,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7331,"id":36,"event":"TCP_CONNECT","local_address":"127.0.0.1:60569","remote_address":"127.0.0.1:7890"}
+{"ms":7331,"id":13,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":43,"type":29}}
+{"ms":7331,"id":43,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":13,"type":1}}
+{"ms":7331,"id":43,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7331,"id":44,"event":"HTTP_STREAM_JOB","source_dependency":{"id":43,"type":29}}
+{"ms":7331,"id":48,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7331,"id":48,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7331,"id":42,"event":"TCP_CONNECT","local_address":"127.0.0.1:60570","remote_address":"127.0.0.1:7890"}
+{"ms":7331,"id":15,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":49,"type":29}}
+{"ms":7331,"id":49,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":15,"type":1}}
+{"ms":7331,"id":49,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7331,"id":50,"event":"HTTP_STREAM_JOB","source_dependency":{"id":49,"type":29}}
+{"ms":7331,"id":54,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7331,"id":54,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7331,"id":48,"event":"TCP_CONNECT","local_address":"127.0.0.1:60571","remote_address":"127.0.0.1:7890"}
+{"ms":7331,"id":44,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":48,"type":9}}
+{"ms":7331,"id":54,"event":"TCP_CONNECT","local_address":"127.0.0.1:60572","remote_address":"127.0.0.1:7890"}
+{"ms":7332,"id":13,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":44,"type":16}}
+{"ms":7332,"id":48,"event":"SOCKET_BYTES_SENT","host":"uapi.mp.360.cn","url":"http://uapi.mp.360.cn/mp/push","params":{"m":"32 chars sha256:0d9bd928056c","m2":"44 chars sha256:bab1297325b5"},"length":388,"sha256":"79249933083781dfb9579ae3b1b5d3f022c36b7700d233f7e12f411d051a554c","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":7361,"id":55,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":7361,"id":60,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":7361,"id":60,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":7361,"id":60,"event":"TCP_CONNECT","local_address":"127.0.0.1:60573","remote_address":"127.0.0.1:7890"}
+{"ms":7712,"id":36,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":7712,"id":61,"event":"CERT_VERIFIER_JOB","host":"dd.browser.360.cn"}
+{"ms":7713,"id":30,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":7713,"id":54,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":7714,"id":42,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":7718,"id":61,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06"]}
+{"ms":7718,"id":36,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":7718,"id":26,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":36,"type":9}}
+{"ms":7719,"id":30,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":7719,"id":32,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":30,"type":9}}
+{"ms":7719,"id":54,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":7719,"id":38,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":54,"type":9}}
+{"ms":7719,"id":42,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":7720,"id":50,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":42,"type":9}}
+{"ms":7720,"id":62,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":36,"type":9}}
+{"ms":7722,"id":10,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":26,"type":16}}
+{"ms":7722,"id":11,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":32,"type":16}}
+{"ms":7722,"id":12,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":38,"type":16}}
+{"ms":7722,"id":15,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":50,"type":16}}
+{"ms":7834,"id":24,"event":"SSL_CERTIFICATES_RECEIVED","chain":["afcc5ab23ed8d0651ec9eec030724a35176b524fd166b5d7a025ccc2f56eebeb","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":7834,"id":63,"event":"CERT_VERIFIER_JOB","host":"seupdate.360safe.com"}
+{"ms":7838,"id":63,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["afcc5ab23ed8d0651ec9eec030724a35176b524fd166b5d7a025ccc2f56eebeb","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06"]}
+{"ms":7880,"id":24,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49199,"next_proto":"unknown"}
+{"ms":7880,"id":20,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":24,"type":9}}
+{"ms":7880,"id":14,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":20,"type":16}}
+{"ms":8056,"id":60,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4eb2ea5c51456c1a45f28d17e06f61ae9575e3531077ffdcff7df8c2e50fa922","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":8056,"id":64,"event":"CERT_VERIFIER_JOB","host":"www.google.com"}
+{"ms":8060,"id":64,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["4eb2ea5c51456c1a45f28d17e06f61ae9575e3531077ffdcff7df8c2e50fa922","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":8060,"id":60,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":9420,"id":65,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":68,"type":29}}
+{"ms":9420,"id":68,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":65,"type":1}}
+{"ms":9420,"id":68,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":9420,"id":70,"event":"HTTP_STREAM_JOB","source_dependency":{"id":68,"type":29}}
+{"ms":9421,"id":74,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":9421,"id":74,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":9421,"id":74,"event":"TCP_CONNECT","local_address":"127.0.0.1:60628","remote_address":"127.0.0.1:7890"}
+{"ms":9945,"id":74,"event":"SSL_CERTIFICATES_RECEIVED","chain":["da545a031d3836285a6ba9809675ac9dc76c25ef985a5aa07ea8bc33132bea47","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":9945,"id":75,"event":"CERT_VERIFIER_JOB","host":"www.gstatic.com"}
+{"ms":9950,"id":75,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["da545a031d3836285a6ba9809675ac9dc76c25ef985a5aa07ea8bc33132bea47","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":9950,"id":74,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":9950,"id":70,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":74,"type":9}}
+{"ms":9950,"id":76,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":74,"type":9}}
+{"ms":9951,"id":65,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":70,"type":16}}
+{"ms":12042,"id":77,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":80,"type":29}}
+{"ms":12042,"id":80,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":77,"type":1}}
+{"ms":12042,"id":80,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":12042,"id":81,"event":"HTTP_STREAM_JOB","source_dependency":{"id":80,"type":29}}
+{"ms":12042,"id":77,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":81,"type":16}}
+{"ms":13987,"id":82,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":85,"type":29}}
+{"ms":13987,"id":85,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":82,"type":1}}
+{"ms":13987,"id":85,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":13987,"id":86,"event":"HTTP_STREAM_JOB","source_dependency":{"id":85,"type":29}}
+{"ms":13988,"id":90,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":13988,"id":90,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":13988,"id":90,"event":"TCP_CONNECT","local_address":"127.0.0.1:60653","remote_address":"127.0.0.1:7890"}
+{"ms":13988,"id":86,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":90,"type":9}}
+{"ms":13988,"id":82,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":86,"type":16}}
+{"ms":13988,"id":90,"event":"SOCKET_BYTES_SENT","host":"twd.f.360.cn","url":"http://twd.f.360.cn/qconf.php","params":{},"length":571,"sha256":"8052efb90500a625f7f3f475fce2754bcf621c359ff7bcb23e2c761455ab1b57","body_length":206,"body_hash":"833e0069887ff144bc64ac67c0144d5ad637587a19e0c85bdae5002759aa28f3"}
+{"ms":17050,"id":91,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":17051,"id":98,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":17051,"id":98,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":17051,"id":98,"event":"TCP_CONNECT","local_address":"127.0.0.1:60673","remote_address":"127.0.0.1:7890"}
+{"ms":17085,"id":99,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":101,"type":29}}
+{"ms":17085,"id":101,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":99,"type":1}}
+{"ms":17085,"id":101,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":17085,"id":102,"event":"HTTP_STREAM_JOB","source_dependency":{"id":101,"type":29}}
+{"ms":17085,"id":103,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":17086,"id":108,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":17086,"id":108,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":17086,"id":109,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":110,"type":29}}
+{"ms":17086,"id":110,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":109,"type":1}}
+{"ms":17086,"id":110,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":17086,"id":111,"event":"HTTP_STREAM_JOB","source_dependency":{"id":110,"type":29}}
+{"ms":17087,"id":115,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":17087,"id":115,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":17087,"id":108,"event":"TCP_CONNECT","local_address":"127.0.0.1:60686","remote_address":"127.0.0.1:7890"}
+{"ms":17088,"id":116,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":117,"type":29}}
+{"ms":17088,"id":117,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":116,"type":1}}
+{"ms":17088,"id":117,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":17088,"id":118,"event":"HTTP_STREAM_JOB","source_dependency":{"id":117,"type":29}}
+{"ms":17088,"id":122,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":17088,"id":122,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":17088,"id":115,"event":"TCP_CONNECT","local_address":"127.0.0.1:60687","remote_address":"127.0.0.1:7890"}
+{"ms":17089,"id":122,"event":"TCP_CONNECT","local_address":"127.0.0.1:60688","remote_address":"127.0.0.1:7890"}
+{"ms":17339,"id":122,"event":"SSL_CERTIFICATES_RECEIVED","chain":["f981464e16d08d24990abc770096b263b622ff9cff78960980452df5fbaa3414","f8e3bf1efe08ef700c4edbfdc4ff319d58ecb780dfb0dda7d51047b39b28718e","68b9c761219a5b1f0131784474665db61bbdb109e00f05ca9f74244ee5f5f52b"]}
+{"ms":17339,"id":123,"event":"CERT_VERIFIER_JOB","host":"skin.chrome.360.cn"}
+{"ms":17343,"id":123,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["f981464e16d08d24990abc770096b263b622ff9cff78960980452df5fbaa3414","f8e3bf1efe08ef700c4edbfdc4ff319d58ecb780dfb0dda7d51047b39b28718e","e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2"]}
+{"ms":17343,"id":122,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"http/1.1"}
+{"ms":17343,"id":118,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":122,"type":9}}
+{"ms":17343,"id":116,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":118,"type":16}}
+{"ms":17349,"id":115,"event":"SSL_CERTIFICATES_RECEIVED","chain":["f981464e16d08d24990abc770096b263b622ff9cff78960980452df5fbaa3414","f8e3bf1efe08ef700c4edbfdc4ff319d58ecb780dfb0dda7d51047b39b28718e","68b9c761219a5b1f0131784474665db61bbdb109e00f05ca9f74244ee5f5f52b"]}
+{"ms":17350,"id":115,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"http/1.1"}
+{"ms":21053,"id":124,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":127,"type":29}}
+{"ms":21053,"id":127,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":124,"type":1}}
+{"ms":21053,"id":127,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":21053,"id":128,"event":"HTTP_STREAM_JOB","source_dependency":{"id":127,"type":29}}
+{"ms":21053,"id":132,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":21053,"id":132,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":21053,"id":132,"event":"TCP_CONNECT","local_address":"127.0.0.1:60710","remote_address":"127.0.0.1:7890"}
+{"ms":21053,"id":128,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":132,"type":9}}
+{"ms":21053,"id":124,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":128,"type":16}}
+{"ms":21053,"id":132,"event":"SOCKET_BYTES_SENT","host":"tconf2.f.360.cn","url":"http://tconf2.f.360.cn/qconf.php","params":{},"length":577,"sha256":"36fa4484602aa2ed4f0953e60128eaf02519f0e317fc419bd75297a79e68e413","body_length":206,"body_hash":"388a652ab69e6b929d3bdb83c7a3f2ceb16b70ebca42cc8689bb33e5e676db5b"}
+{"ms":21237,"id":133,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":134,"type":29}}
+{"ms":21237,"id":134,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":133,"type":1}}
+{"ms":21237,"id":134,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":21237,"id":135,"event":"HTTP_STREAM_JOB","source_dependency":{"id":134,"type":29}}
+{"ms":21237,"id":139,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":21237,"id":139,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":21238,"id":139,"event":"TCP_CONNECT","local_address":"127.0.0.1:60725","remote_address":"127.0.0.1:7890"}
+{"ms":21238,"id":135,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":139,"type":9}}
+{"ms":21238,"id":133,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":135,"type":16}}
+{"ms":21238,"id":139,"event":"SOCKET_BYTES_SENT","host":"dd.browser.360.cn","url":"http://dd.browser.360.cn/static/a/653.2486.gif","params":{"t":"2589515181","m":"32 chars sha256:0d9bd928056c"},"length":373,"sha256":"36c3702330653d7a28c3096aa1f91bc4188d87604a7e624c17cdeb01c9ebf2b0","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":21238,"id":-2147483635,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":21239,"id":-2147483629,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":21239,"id":-2147483629,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":21239,"id":-2147483629,"event":"TCP_CONNECT","local_address":"127.0.0.1:60726","remote_address":"127.0.0.1:7890"}
+{"ms":21327,"id":140,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":141,"type":29}}
+{"ms":21327,"id":141,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":140,"type":1}}
+{"ms":21327,"id":141,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":21327,"id":142,"event":"HTTP_STREAM_JOB","source_dependency":{"id":141,"type":29}}
+{"ms":21328,"id":146,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":21328,"id":146,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":21328,"id":146,"event":"TCP_CONNECT","local_address":"127.0.0.1:60734","remote_address":"127.0.0.1:7890"}
+{"ms":21328,"id":142,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":146,"type":9}}
+{"ms":21328,"id":140,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":142,"type":16}}
+{"ms":21328,"id":146,"event":"SOCKET_BYTES_SENT","host":"dd.browser.360.cn","url":"http://dd.browser.360.cn/static/a/653.1477.gif","params":{"t":"3436216838","m":"32 chars sha256:0d9bd928056c"},"length":373,"sha256":"dc8b6455ea9f85cf03415aba3f623677556c993e020fff0f392a3c861fe21940","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":22549,"id":98,"event":"SSL_CERTIFICATES_RECEIVED","chain":["56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220","f15f29abef73aa4dd9ab754baeae3685bdd3874b46b525071177628685718026","5d1bc399274e649e1c72697de91a54ad725088c5221cb61e17ee9c290bc42a92","ba06d3d3e348fce7478cc84b422d0e638e9e221ef1a0b53adc14cc70e04b8ab8"]}
+{"ms":22549,"id":147,"event":"CERT_VERIFIER_JOB","host":"example.com"}
+{"ms":22558,"id":147,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220","f15f29abef73aa4dd9ab754baeae3685bdd3874b46b525071177628685718026","5d1bc399274e649e1c72697de91a54ad725088c5221cb61e17ee9c290bc42a92","c32ffd9f46f936d16c3673990959434b9ad60aafbb9e7cf33654f144cc1ba143"]}
+{"ms":22558,"id":98,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":22558,"id":102,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":98,"type":9}}
+{"ms":22559,"id":148,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":98,"type":9}}
+{"ms":22559,"id":99,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":102,"type":16}}
+{"ms":22600,"id":108,"event":"SSL_CERTIFICATES_RECEIVED","chain":["56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220","f15f29abef73aa4dd9ab754baeae3685bdd3874b46b525071177628685718026","5d1bc399274e649e1c72697de91a54ad725088c5221cb61e17ee9c290bc42a92","ba06d3d3e348fce7478cc84b422d0e638e9e221ef1a0b53adc14cc70e04b8ab8"]}
+{"ms":22602,"id":108,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":23200,"id":151,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":153,"type":29}}
+{"ms":23200,"id":153,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":151,"type":1}}
+{"ms":23200,"id":153,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":23201,"id":155,"event":"HTTP_STREAM_JOB","source_dependency":{"id":153,"type":29}}
+{"ms":23201,"id":154,"event":"HTTP_STREAM_JOB","source_dependency":{"id":153,"type":29}}
+{"ms":23201,"id":151,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":154,"type":16}}
+{"ms":23242,"id":156,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":157,"type":29}}
+{"ms":23242,"id":157,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":156,"type":1}}
+{"ms":23242,"id":157,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":23242,"id":158,"event":"HTTP_STREAM_JOB","source_dependency":{"id":157,"type":29}}
+{"ms":23242,"id":156,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":158,"type":16}}
+{"ms":23481,"id":159,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":160,"type":29}}
+{"ms":23481,"id":160,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":159,"type":1}}
+{"ms":23481,"id":160,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":23481,"id":161,"event":"HTTP_STREAM_JOB","source_dependency":{"id":160,"type":29}}
+{"ms":23481,"id":165,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":23481,"id":165,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":23482,"id":165,"event":"TCP_CONNECT","local_address":"127.0.0.1:60778","remote_address":"127.0.0.1:7890"}
+{"ms":24035,"id":165,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":24036,"id":166,"event":"CERT_VERIFIER_JOB","host":"translate.googleapis.com"}
+{"ms":24040,"id":166,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":24040,"id":165,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":24040,"id":161,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":165,"type":9}}
+{"ms":24040,"id":167,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":165,"type":9}}
+{"ms":24040,"id":159,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":161,"type":16}}
+{"ms":26682,"id":170,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":26683,"id":177,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":26683,"id":177,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":26683,"id":177,"event":"TCP_CONNECT","local_address":"127.0.0.1:60792","remote_address":"127.0.0.1:7890"}
+{"ms":26695,"id":178,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":180,"type":29}}
+{"ms":26695,"id":180,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":178,"type":1}}
+{"ms":26695,"id":180,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":26695,"id":181,"event":"HTTP_STREAM_JOB","source_dependency":{"id":180,"type":29}}
+{"ms":26698,"id":182,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":26698,"id":187,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":26698,"id":187,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":26698,"id":187,"event":"TCP_CONNECT","local_address":"127.0.0.1:60805","remote_address":"127.0.0.1:7890"}
+{"ms":32197,"id":177,"event":"SSL_CERTIFICATES_RECEIVED","chain":["f5821bbc360aa0ff34b207d874db6f13e0f42fc8136df8ddd39ca99baf58e38e","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7"]}
+{"ms":32198,"id":188,"event":"CERT_VERIFIER_JOB","host":"api.ipify.org"}
+{"ms":32211,"id":187,"event":"SSL_CERTIFICATES_RECEIVED","chain":["f5821bbc360aa0ff34b207d874db6f13e0f42fc8136df8ddd39ca99baf58e38e","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7"]}
+{"ms":32214,"id":188,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["f5821bbc360aa0ff34b207d874db6f13e0f42fc8136df8ddd39ca99baf58e38e","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd"]}
+{"ms":32214,"id":177,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":32214,"id":181,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":177,"type":9}}
+{"ms":32214,"id":187,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":32215,"id":189,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":177,"type":9}}
+{"ms":32215,"id":178,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":181,"type":16}}
+{"ms":32464,"id":192,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":193,"type":29}}
+{"ms":32464,"id":193,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":192,"type":1}}
+{"ms":32464,"id":193,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":32464,"id":194,"event":"HTTP_STREAM_JOB","source_dependency":{"id":193,"type":29}}
+{"ms":32464,"id":198,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":32464,"id":198,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":32465,"id":198,"event":"TCP_CONNECT","local_address":"127.0.0.1:60826","remote_address":"127.0.0.1:7890"}
+{"ms":32490,"id":199,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":201,"type":29}}
+{"ms":32490,"id":201,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":199,"type":1}}
+{"ms":32490,"id":201,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":32490,"id":202,"event":"HTTP_STREAM_JOB","source_dependency":{"id":201,"type":29}}
+{"ms":32490,"id":199,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":202,"type":16}}
+{"ms":32643,"id":198,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":32643,"id":198,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":32644,"id":194,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":198,"type":9}}
+{"ms":32644,"id":203,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":198,"type":9}}
+{"ms":32644,"id":192,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":194,"type":16}}
+{"ms":36319,"id":204,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":36320,"id":211,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":36320,"id":211,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":36320,"id":211,"event":"TCP_CONNECT","local_address":"127.0.0.1:60837","remote_address":"127.0.0.1:7890"}
+{"ms":36325,"id":212,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":214,"type":29}}
+{"ms":36325,"id":214,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":212,"type":1}}
+{"ms":36325,"id":214,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":36325,"id":215,"event":"HTTP_STREAM_JOB","source_dependency":{"id":214,"type":29}}
+{"ms":36325,"id":216,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":36326,"id":221,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":36326,"id":221,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":36326,"id":221,"event":"TCP_CONNECT","local_address":"127.0.0.1:60848","remote_address":"127.0.0.1:7890"}
+{"ms":36365,"id":221,"event":"SSL_CERTIFICATES_RECEIVED","chain":["3a95b29def220ceba875770523ca74d0bc754066da6b8a413ef52f9d01d033fb","73e9be7d57bd5c72a06304463d32f8f85eca12e2f2d284e48ae83f653fdb4eb6","fbe52f7d83e613d166f592a9227b08a9235e3daa875fba2acd10a8c0d220da2f"]}
+{"ms":36365,"id":222,"event":"CERT_VERIFIER_JOB","host":"myip.ipip.net"}
+{"ms":36366,"id":211,"event":"SSL_CERTIFICATES_RECEIVED","chain":["3a95b29def220ceba875770523ca74d0bc754066da6b8a413ef52f9d01d033fb","73e9be7d57bd5c72a06304463d32f8f85eca12e2f2d284e48ae83f653fdb4eb6","fbe52f7d83e613d166f592a9227b08a9235e3daa875fba2acd10a8c0d220da2f"]}
+{"ms":36372,"id":222,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["3a95b29def220ceba875770523ca74d0bc754066da6b8a413ef52f9d01d033fb","73e9be7d57bd5c72a06304463d32f8f85eca12e2f2d284e48ae83f653fdb4eb6","fbe52f7d83e613d166f592a9227b08a9235e3daa875fba2acd10a8c0d220da2f","5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e"]}
+{"ms":36372,"id":221,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"http/1.1"}
+{"ms":36372,"id":215,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":221,"type":9}}
+{"ms":36372,"id":211,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"http/1.1"}
+{"ms":36373,"id":212,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":215,"type":16}}
+{"ms":36405,"id":223,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":224,"type":29}}
+{"ms":36405,"id":224,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":223,"type":1}}
+{"ms":36405,"id":224,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":36405,"id":225,"event":"HTTP_STREAM_JOB","source_dependency":{"id":224,"type":29}}
+{"ms":36406,"id":229,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":36406,"id":229,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":36406,"id":229,"event":"TCP_CONNECT","local_address":"127.0.0.1:60859","remote_address":"127.0.0.1:7890"}
+{"ms":36447,"id":230,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":232,"type":29}}
+{"ms":36447,"id":232,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":230,"type":1}}
+{"ms":36447,"id":232,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":36447,"id":233,"event":"HTTP_STREAM_JOB","source_dependency":{"id":232,"type":29}}
+{"ms":36447,"id":233,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":221,"type":9}}
+{"ms":36447,"id":230,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":233,"type":16}}
+{"ms":36559,"id":229,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":36559,"id":229,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":36559,"id":225,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":229,"type":9}}
+{"ms":36559,"id":234,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":229,"type":9}}
+{"ms":36559,"id":223,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":225,"type":16}}
+{"ms":40338,"id":235,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":40339,"id":242,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":40339,"id":242,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":40339,"id":242,"event":"TCP_CONNECT","local_address":"127.0.0.1:60869","remote_address":"127.0.0.1:7890"}
+{"ms":40342,"id":243,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":245,"type":29}}
+{"ms":40342,"id":245,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":243,"type":1}}
+{"ms":40342,"id":245,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":40342,"id":246,"event":"HTTP_STREAM_JOB","source_dependency":{"id":245,"type":29}}
+{"ms":40343,"id":247,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":40343,"id":252,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":40343,"id":252,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":40343,"id":252,"event":"TCP_CONNECT","local_address":"127.0.0.1:60870","remote_address":"127.0.0.1:7890"}
+{"ms":43977,"id":253,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":256,"type":29}}
+{"ms":43977,"id":256,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":253,"type":1}}
+{"ms":43977,"id":256,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":43977,"id":257,"event":"HTTP_STREAM_JOB","source_dependency":{"id":256,"type":29}}
+{"ms":43977,"id":261,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":43977,"id":261,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":43977,"id":262,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":263,"type":29}}
+{"ms":43977,"id":263,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":262,"type":1}}
+{"ms":43977,"id":263,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":43977,"id":264,"event":"HTTP_STREAM_JOB","source_dependency":{"id":263,"type":29}}
+{"ms":43978,"id":268,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":43978,"id":268,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":43978,"id":261,"event":"TCP_CONNECT","local_address":"127.0.0.1:60884","remote_address":"127.0.0.1:7890"}
+{"ms":43978,"id":268,"event":"TCP_CONNECT","local_address":"127.0.0.1:60885","remote_address":"127.0.0.1:7890"}
+{"ms":44125,"id":268,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5","e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2"]}
+{"ms":44125,"id":269,"event":"CERT_VERIFIER_JOB","host":"browser.360.cn"}
+{"ms":44129,"id":269,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06"]}
+{"ms":44130,"id":268,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":44130,"id":264,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":268,"type":9}}
+{"ms":44130,"id":270,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":268,"type":9}}
+{"ms":44130,"id":262,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":264,"type":16}}
+{"ms":45880,"id":252,"event":"SSL_CERTIFICATES_RECEIVED","chain":["223448d2c259c62a3746599fc7dea6eef5bb8002d9775de0876049d37b5f9bda","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7"]}
+{"ms":45880,"id":271,"event":"CERT_VERIFIER_JOB","host":"www.cloudflare.com"}
+{"ms":45888,"id":271,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["223448d2c259c62a3746599fc7dea6eef5bb8002d9775de0876049d37b5f9bda","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd"]}
+{"ms":45888,"id":252,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":45888,"id":246,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":252,"type":9}}
+{"ms":45888,"id":272,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":252,"type":9}}
+{"ms":45888,"id":243,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":246,"type":16}}
+{"ms":45899,"id":242,"event":"SSL_CERTIFICATES_RECEIVED","chain":["223448d2c259c62a3746599fc7dea6eef5bb8002d9775de0876049d37b5f9bda","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7"]}
+{"ms":45899,"id":242,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":46080,"id":275,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":276,"type":29}}
+{"ms":46080,"id":276,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":275,"type":1}}
+{"ms":46080,"id":276,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":46080,"id":277,"event":"HTTP_STREAM_JOB","source_dependency":{"id":276,"type":29}}
+{"ms":46080,"id":281,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":46080,"id":281,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":46080,"id":281,"event":"TCP_CONNECT","local_address":"127.0.0.1:60933","remote_address":"127.0.0.1:7890"}
+{"ms":46097,"id":282,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":284,"type":29}}
+{"ms":46097,"id":284,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":282,"type":1}}
+{"ms":46097,"id":284,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":46097,"id":285,"event":"HTTP_STREAM_JOB","source_dependency":{"id":284,"type":29}}
+{"ms":46098,"id":282,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":285,"type":16}}
+{"ms":46295,"id":281,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":46296,"id":281,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":46296,"id":277,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":281,"type":9}}
+{"ms":46296,"id":286,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":281,"type":9}}
+{"ms":46296,"id":275,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":277,"type":16}}
+{"ms":48984,"id":261,"event":"SSL_CONNECT","net_error":-100}
+{"ms":48984,"id":291,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":48984,"id":291,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":48984,"id":291,"event":"TCP_CONNECT","local_address":"127.0.0.1:60957","remote_address":"127.0.0.1:7890"}
+{"ms":50160,"id":292,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":50161,"id":299,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":50161,"id":299,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":50161,"id":299,"event":"TCP_CONNECT","local_address":"127.0.0.1:60961","remote_address":"127.0.0.1:7890"}
+{"ms":50168,"id":300,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":302,"type":29}}
+{"ms":50168,"id":302,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":300,"type":1}}
+{"ms":50168,"id":302,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":50168,"id":303,"event":"HTTP_STREAM_JOB","source_dependency":{"id":302,"type":29}}
+{"ms":50168,"id":304,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":50169,"id":309,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":50169,"id":309,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":50169,"id":309,"event":"TCP_CONNECT","local_address":"127.0.0.1:60974","remote_address":"127.0.0.1:7890"}
+{"ms":53989,"id":291,"event":"SSL_CONNECT","net_error":-100}
+{"ms":53989,"id":253,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":257,"type":16}}
+{"ms":55663,"id":299,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":55663,"id":310,"event":"CERT_VERIFIER_JOB","host":"arxiv.org"}
+{"ms":55668,"id":310,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2","2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5"]}
+{"ms":55668,"id":299,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":55668,"id":303,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":299,"type":9}}
+{"ms":55668,"id":311,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":299,"type":9}}
+{"ms":55668,"id":300,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":303,"type":16}}
+{"ms":55692,"id":309,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":55693,"id":309,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":55840,"id":314,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":316,"type":29}}
+{"ms":55840,"id":316,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":314,"type":1}}
+{"ms":55840,"id":316,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55840,"id":317,"event":"HTTP_STREAM_JOB","source_dependency":{"id":316,"type":29}}
+{"ms":55840,"id":318,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":320,"type":29}}
+{"ms":55840,"id":320,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":318,"type":1}}
+{"ms":55840,"id":320,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55840,"id":321,"event":"HTTP_STREAM_JOB","source_dependency":{"id":320,"type":29}}
+{"ms":55840,"id":314,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":317,"type":16}}
+{"ms":55841,"id":322,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":324,"type":29}}
+{"ms":55841,"id":324,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":322,"type":1}}
+{"ms":55841,"id":324,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55841,"id":325,"event":"HTTP_STREAM_JOB","source_dependency":{"id":324,"type":29}}
+{"ms":55841,"id":329,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55841,"id":329,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55842,"id":330,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":332,"type":29}}
+{"ms":55842,"id":332,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":330,"type":1}}
+{"ms":55842,"id":332,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55842,"id":333,"event":"HTTP_STREAM_JOB","source_dependency":{"id":332,"type":29}}
+{"ms":55842,"id":337,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55842,"id":337,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55843,"id":338,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":340,"type":29}}
+{"ms":55843,"id":340,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":338,"type":1}}
+{"ms":55843,"id":340,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55843,"id":341,"event":"HTTP_STREAM_JOB","source_dependency":{"id":340,"type":29}}
+{"ms":55843,"id":329,"event":"TCP_CONNECT","local_address":"127.0.0.1:60996","remote_address":"127.0.0.1:7890"}
+{"ms":55843,"id":318,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":321,"type":16}}
+{"ms":55844,"id":342,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":344,"type":29}}
+{"ms":55844,"id":344,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":342,"type":1}}
+{"ms":55844,"id":344,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55844,"id":345,"event":"HTTP_STREAM_JOB","source_dependency":{"id":344,"type":29}}
+{"ms":55844,"id":337,"event":"TCP_CONNECT","local_address":"127.0.0.1:60997","remote_address":"127.0.0.1:7890"}
+{"ms":55845,"id":346,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":347,"type":29}}
+{"ms":55845,"id":347,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":346,"type":1}}
+{"ms":55845,"id":347,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55845,"id":348,"event":"HTTP_STREAM_JOB","source_dependency":{"id":347,"type":29}}
+{"ms":55845,"id":352,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55845,"id":352,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55847,"id":352,"event":"TCP_CONNECT","local_address":"127.0.0.1:60998","remote_address":"127.0.0.1:7890"}
+{"ms":55847,"id":338,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":341,"type":16}}
+{"ms":55847,"id":342,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":345,"type":16}}
+{"ms":55851,"id":353,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":355,"type":29}}
+{"ms":55851,"id":355,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":353,"type":1}}
+{"ms":55851,"id":355,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55851,"id":356,"event":"HTTP_STREAM_JOB","source_dependency":{"id":355,"type":29}}
+{"ms":55851,"id":357,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":359,"type":29}}
+{"ms":55851,"id":359,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":357,"type":1}}
+{"ms":55851,"id":359,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55851,"id":360,"event":"HTTP_STREAM_JOB","source_dependency":{"id":359,"type":29}}
+{"ms":55851,"id":364,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55852,"id":364,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55852,"id":365,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":367,"type":29}}
+{"ms":55852,"id":367,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":365,"type":1}}
+{"ms":55852,"id":367,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55852,"id":368,"event":"HTTP_STREAM_JOB","source_dependency":{"id":367,"type":29}}
+{"ms":55852,"id":353,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":356,"type":16}}
+{"ms":55852,"id":364,"event":"TCP_CONNECT","local_address":"127.0.0.1:60999","remote_address":"127.0.0.1:7890"}
+{"ms":55853,"id":369,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":371,"type":29}}
+{"ms":55853,"id":371,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":369,"type":1}}
+{"ms":55853,"id":371,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55853,"id":372,"event":"HTTP_STREAM_JOB","source_dependency":{"id":371,"type":29}}
+{"ms":55854,"id":376,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55855,"id":376,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55855,"id":377,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":379,"type":29}}
+{"ms":55855,"id":379,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":377,"type":1}}
+{"ms":55855,"id":379,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55855,"id":380,"event":"HTTP_STREAM_JOB","source_dependency":{"id":379,"type":29}}
+{"ms":55856,"id":384,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55856,"id":384,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55856,"id":376,"event":"TCP_CONNECT","local_address":"127.0.0.1:61007","remote_address":"127.0.0.1:7890"}
+{"ms":55856,"id":385,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":387,"type":29}}
+{"ms":55856,"id":387,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":385,"type":1}}
+{"ms":55856,"id":387,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55856,"id":388,"event":"HTTP_STREAM_JOB","source_dependency":{"id":387,"type":29}}
+{"ms":55857,"id":392,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55857,"id":392,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55860,"id":384,"event":"TCP_CONNECT","local_address":"127.0.0.1:61010","remote_address":"127.0.0.1:7890"}
+{"ms":55860,"id":393,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":395,"type":29}}
+{"ms":55860,"id":395,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":393,"type":1}}
+{"ms":55860,"id":395,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55860,"id":396,"event":"HTTP_STREAM_JOB","source_dependency":{"id":395,"type":29}}
+{"ms":55861,"id":392,"event":"TCP_CONNECT","local_address":"127.0.0.1:61013","remote_address":"127.0.0.1:7890"}
+{"ms":55861,"id":365,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":368,"type":16}}
+{"ms":55862,"id":397,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":399,"type":29}}
+{"ms":55862,"id":399,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":397,"type":1}}
+{"ms":55862,"id":399,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55863,"id":400,"event":"HTTP_STREAM_JOB","source_dependency":{"id":399,"type":29}}
+{"ms":55864,"id":393,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":396,"type":16}}
+{"ms":55864,"id":397,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":400,"type":16}}
+{"ms":55865,"id":401,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":403,"type":29}}
+{"ms":55865,"id":403,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":401,"type":1}}
+{"ms":55865,"id":403,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55865,"id":404,"event":"HTTP_STREAM_JOB","source_dependency":{"id":403,"type":29}}
+{"ms":55866,"id":408,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":55866,"id":408,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":55866,"id":408,"event":"TCP_CONNECT","local_address":"127.0.0.1:61027","remote_address":"127.0.0.1:7890"}
+{"ms":55884,"id":409,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":411,"type":29}}
+{"ms":55884,"id":411,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":409,"type":1}}
+{"ms":55884,"id":411,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":55884,"id":412,"event":"HTTP_STREAM_JOB","source_dependency":{"id":411,"type":29}}
+{"ms":55884,"id":409,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":412,"type":16}}
+{"ms":56019,"id":352,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":56020,"id":352,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":56020,"id":348,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":352,"type":9}}
+{"ms":56020,"id":413,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":352,"type":9}}
+{"ms":56020,"id":346,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":348,"type":16}}
+{"ms":56321,"id":414,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":416,"type":29}}
+{"ms":56321,"id":416,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":414,"type":1}}
+{"ms":56321,"id":416,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":56321,"id":417,"event":"HTTP_STREAM_JOB","source_dependency":{"id":416,"type":29}}
+{"ms":56321,"id":414,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":417,"type":16}}
+{"ms":56485,"id":418,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":420,"type":29}}
+{"ms":56485,"id":420,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":418,"type":1}}
+{"ms":56485,"id":420,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":56485,"id":421,"event":"HTTP_STREAM_JOB","source_dependency":{"id":420,"type":29}}
+{"ms":56485,"id":418,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":421,"type":16}}
+{"ms":61339,"id":364,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":61339,"id":422,"event":"CERT_VERIFIER_JOB","host":"static.arxiv.org"}
+{"ms":61346,"id":422,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2","2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5"]}
+{"ms":61346,"id":364,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":61346,"id":325,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":364,"type":9}}
+{"ms":61346,"id":423,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":364,"type":9}}
+{"ms":61347,"id":322,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":325,"type":16}}
+{"ms":61347,"id":330,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":333,"type":16}}
+{"ms":61347,"id":357,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":360,"type":16}}
+{"ms":61347,"id":401,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":404,"type":16}}
+{"ms":61400,"id":384,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4191f8642ace9fd8a005e3ad1644ed5b40c3437e25fea1a9c9a6d9a5ef596ba4","8c54c334b66ba4e426772af4a3f9136c19a1aec729fdb28c535c07a5a4ef22e0","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":61400,"id":424,"event":"CERT_VERIFIER_JOB","host":"cdn.jsdelivr.net"}
+{"ms":61401,"id":376,"event":"SSL_CERTIFICATES_RECEIVED","chain":["57c50b84ad8e895861c39e1ca32528ccca1b82b93387f6ab93df15b4d58ac81e","873f0ba80e3ac222656dfd04158cc15c2927d42d5d05f01dee4a47eb43a916df","6802701f0fd0960ff2b51f39aaeb20a778d83261a959ad0d7ff0be54240f673d"]}
+{"ms":61401,"id":425,"event":"CERT_VERIFIER_JOB","host":"code.jquery.com"}
+{"ms":61405,"id":392,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4191f8642ace9fd8a005e3ad1644ed5b40c3437e25fea1a9c9a6d9a5ef596ba4","8c54c334b66ba4e426772af4a3f9136c19a1aec729fdb28c535c07a5a4ef22e0","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":61410,"id":424,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["4191f8642ace9fd8a005e3ad1644ed5b40c3437e25fea1a9c9a6d9a5ef596ba4","8c54c334b66ba4e426772af4a3f9136c19a1aec729fdb28c535c07a5a4ef22e0","7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06"]}
+{"ms":61410,"id":384,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":61410,"id":380,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":384,"type":9}}
+{"ms":61411,"id":392,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":61411,"id":388,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":392,"type":9}}
+{"ms":61411,"id":426,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":384,"type":9}}
+{"ms":61411,"id":425,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["57c50b84ad8e895861c39e1ca32528ccca1b82b93387f6ab93df15b4d58ac81e","873f0ba80e3ac222656dfd04158cc15c2927d42d5d05f01dee4a47eb43a916df","c90f26f0fb1b4018b22227519b5ca2b53e2ca5b3be5cf18efe1bef47380c5383"]}
+{"ms":61412,"id":376,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":61412,"id":372,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":376,"type":9}}
+{"ms":61412,"id":377,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":380,"type":16}}
+{"ms":61412,"id":385,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":388,"type":16}}
+{"ms":61412,"id":427,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":376,"type":9}}
+{"ms":61413,"id":369,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":372,"type":16}}
+{"ms":61800,"id":430,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":432,"type":29}}
+{"ms":61800,"id":432,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":430,"type":1}}
+{"ms":61800,"id":432,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61800,"id":433,"event":"HTTP_STREAM_JOB","source_dependency":{"id":432,"type":29}}
+{"ms":61800,"id":430,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":433,"type":16}}
+{"ms":61831,"id":434,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":435,"type":29}}
+{"ms":61831,"id":435,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":434,"type":1}}
+{"ms":61831,"id":435,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61831,"id":436,"event":"HTTP_STREAM_JOB","source_dependency":{"id":435,"type":29}}
+{"ms":61831,"id":440,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":61831,"id":440,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":61831,"id":440,"event":"TCP_CONNECT","local_address":"127.0.0.1:61095","remote_address":"127.0.0.1:7890"}
+{"ms":61831,"id":436,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":61832,"id":434,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":436,"type":16}}
+{"ms":61832,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/cvers.dat","params":{},"length":300,"sha256":"ef4f740853d787c1f28399b3d0214be89130d8bc27be3f00163fb4a7e6a36f1f","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61892,"id":441,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":442,"type":29}}
+{"ms":61892,"id":442,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":441,"type":1}}
+{"ms":61892,"id":442,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61892,"id":443,"event":"HTTP_STREAM_JOB","source_dependency":{"id":442,"type":29}}
+{"ms":61893,"id":443,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":61893,"id":444,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":445,"type":29}}
+{"ms":61893,"id":445,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":444,"type":1}}
+{"ms":61893,"id":445,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61893,"id":446,"event":"HTTP_STREAM_JOB","source_dependency":{"id":445,"type":29}}
+{"ms":61893,"id":450,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":61893,"id":450,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":61893,"id":441,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":443,"type":16}}
+{"ms":61893,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/co_141.dat","params":{},"length":301,"sha256":"462133039ff6eee3e811d38857e21b2fbd3fce8e8dfb9f0a188bb7c1022d1b88","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61894,"id":451,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":452,"type":29}}
+{"ms":61894,"id":452,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":451,"type":1}}
+{"ms":61894,"id":452,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61894,"id":453,"event":"HTTP_STREAM_JOB","source_dependency":{"id":452,"type":29}}
+{"ms":61894,"id":457,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":61894,"id":457,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":61894,"id":450,"event":"TCP_CONNECT","local_address":"127.0.0.1:61113","remote_address":"127.0.0.1:7890"}
+{"ms":61894,"id":446,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":61894,"id":458,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":459,"type":29}}
+{"ms":61894,"id":459,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":458,"type":1}}
+{"ms":61894,"id":459,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61894,"id":460,"event":"HTTP_STREAM_JOB","source_dependency":{"id":459,"type":29}}
+{"ms":61895,"id":464,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":61895,"id":464,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":61895,"id":457,"event":"TCP_CONNECT","local_address":"127.0.0.1:61114","remote_address":"127.0.0.1:7890"}
+{"ms":61895,"id":453,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":457,"type":9}}
+{"ms":61895,"id":444,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":446,"type":16}}
+{"ms":61895,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/ext_108.dat","params":{},"length":302,"sha256":"eabae8931b0f5b3eca5f4756b7534fe6547d2f284b6dc98683275c47c58f915b","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61895,"id":465,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":466,"type":29}}
+{"ms":61895,"id":466,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":465,"type":1}}
+{"ms":61895,"id":466,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61895,"id":467,"event":"HTTP_STREAM_JOB","source_dependency":{"id":466,"type":29}}
+{"ms":61895,"id":471,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":61896,"id":471,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":61896,"id":464,"event":"TCP_CONNECT","local_address":"127.0.0.1:61115","remote_address":"127.0.0.1:7890"}
+{"ms":61896,"id":460,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":464,"type":9}}
+{"ms":61897,"id":472,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":473,"type":29}}
+{"ms":61897,"id":473,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":472,"type":1}}
+{"ms":61897,"id":473,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61897,"id":474,"event":"HTTP_STREAM_JOB","source_dependency":{"id":473,"type":29}}
+{"ms":61897,"id":478,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":61897,"id":478,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":61897,"id":471,"event":"TCP_CONNECT","local_address":"127.0.0.1:61116","remote_address":"127.0.0.1:7890"}
+{"ms":61897,"id":467,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":471,"type":9}}
+{"ms":61897,"id":479,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":480,"type":29}}
+{"ms":61897,"id":480,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":479,"type":1}}
+{"ms":61897,"id":480,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61897,"id":481,"event":"HTTP_STREAM_JOB","source_dependency":{"id":480,"type":29}}
+{"ms":61897,"id":478,"event":"TCP_CONNECT","local_address":"127.0.0.1:61123","remote_address":"127.0.0.1:7890"}
+{"ms":61897,"id":474,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":61897,"id":451,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":453,"type":16}}
+{"ms":61898,"id":457,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/gw_82.dat","params":{},"length":300,"sha256":"5252b94d2402c143af0cd71bf8d13df82d2475810063622ad0c27671704dbdd5","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61898,"id":482,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":483,"type":29}}
+{"ms":61898,"id":483,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":482,"type":1}}
+{"ms":61898,"id":483,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61898,"id":484,"event":"HTTP_STREAM_JOB","source_dependency":{"id":483,"type":29}}
+{"ms":61898,"id":485,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":486,"type":29}}
+{"ms":61898,"id":486,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":485,"type":1}}
+{"ms":61898,"id":486,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61898,"id":487,"event":"HTTP_STREAM_JOB","source_dependency":{"id":486,"type":29}}
+{"ms":61898,"id":458,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":460,"type":16}}
+{"ms":61898,"id":464,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/ua_42.dat","params":{},"length":300,"sha256":"fd042a083eb5802d2e73f59231bc7f25ed06b60d3724c697e4c5d3cd79593602","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61898,"id":488,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":489,"type":29}}
+{"ms":61898,"id":489,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":488,"type":1}}
+{"ms":61898,"id":489,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61898,"id":490,"event":"HTTP_STREAM_JOB","source_dependency":{"id":489,"type":29}}
+{"ms":61898,"id":491,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":492,"type":29}}
+{"ms":61898,"id":492,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":491,"type":1}}
+{"ms":61898,"id":492,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61898,"id":493,"event":"HTTP_STREAM_JOB","source_dependency":{"id":492,"type":29}}
+{"ms":61898,"id":465,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":467,"type":16}}
+{"ms":61898,"id":471,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/asup_29.dat","params":{},"length":302,"sha256":"6ed5006f46884378911d1018548faacc031067ef125d59378dda1de4cb2b77c1","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61898,"id":494,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":495,"type":29}}
+{"ms":61899,"id":495,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":494,"type":1}}
+{"ms":61899,"id":495,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61899,"id":496,"event":"HTTP_STREAM_JOB","source_dependency":{"id":495,"type":29}}
+{"ms":61899,"id":472,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":474,"type":16}}
+{"ms":61899,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/ect_25.dat","params":{},"length":301,"sha256":"b6ba8ba1eaa0cae522dc3957b0bb50ce5e80d1c03524553f758ba2cf828e9a0b","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61899,"id":497,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":498,"type":29}}
+{"ms":61899,"id":498,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":497,"type":1}}
+{"ms":61899,"id":498,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61899,"id":499,"event":"HTTP_STREAM_JOB","source_dependency":{"id":498,"type":29}}
+{"ms":61899,"id":500,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":501,"type":29}}
+{"ms":61899,"id":501,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":500,"type":1}}
+{"ms":61899,"id":501,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61899,"id":502,"event":"HTTP_STREAM_JOB","source_dependency":{"id":501,"type":29}}
+{"ms":61899,"id":503,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":504,"type":29}}
+{"ms":61899,"id":504,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":503,"type":1}}
+{"ms":61899,"id":504,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61899,"id":505,"event":"HTTP_STREAM_JOB","source_dependency":{"id":504,"type":29}}
+{"ms":61899,"id":506,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":507,"type":29}}
+{"ms":61899,"id":507,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":506,"type":1}}
+{"ms":61899,"id":507,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61899,"id":508,"event":"HTTP_STREAM_JOB","source_dependency":{"id":507,"type":29}}
+{"ms":61899,"id":509,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":510,"type":29}}
+{"ms":61899,"id":510,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":509,"type":1}}
+{"ms":61899,"id":510,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61900,"id":511,"event":"HTTP_STREAM_JOB","source_dependency":{"id":510,"type":29}}
+{"ms":61900,"id":512,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":513,"type":29}}
+{"ms":61900,"id":513,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":512,"type":1}}
+{"ms":61900,"id":513,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61900,"id":514,"event":"HTTP_STREAM_JOB","source_dependency":{"id":513,"type":29}}
+{"ms":61900,"id":515,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":516,"type":29}}
+{"ms":61900,"id":516,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":515,"type":1}}
+{"ms":61900,"id":516,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61900,"id":517,"event":"HTTP_STREAM_JOB","source_dependency":{"id":516,"type":29}}
+{"ms":61900,"id":518,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":519,"type":29}}
+{"ms":61900,"id":519,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":518,"type":1}}
+{"ms":61900,"id":519,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61900,"id":520,"event":"HTTP_STREAM_JOB","source_dependency":{"id":519,"type":29}}
+{"ms":61901,"id":521,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":522,"type":29}}
+{"ms":61901,"id":522,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":521,"type":1}}
+{"ms":61901,"id":522,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61901,"id":523,"event":"HTTP_STREAM_JOB","source_dependency":{"id":522,"type":29}}
+{"ms":61901,"id":524,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":525,"type":29}}
+{"ms":61901,"id":525,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":524,"type":1}}
+{"ms":61901,"id":525,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61901,"id":526,"event":"HTTP_STREAM_JOB","source_dependency":{"id":525,"type":29}}
+{"ms":61901,"id":527,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":528,"type":29}}
+{"ms":61901,"id":528,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":527,"type":1}}
+{"ms":61901,"id":528,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61901,"id":529,"event":"HTTP_STREAM_JOB","source_dependency":{"id":528,"type":29}}
+{"ms":61902,"id":530,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":531,"type":29}}
+{"ms":61902,"id":531,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":530,"type":1}}
+{"ms":61902,"id":531,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61902,"id":532,"event":"HTTP_STREAM_JOB","source_dependency":{"id":531,"type":29}}
+{"ms":61902,"id":533,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":534,"type":29}}
+{"ms":61902,"id":534,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":533,"type":1}}
+{"ms":61902,"id":534,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61902,"id":535,"event":"HTTP_STREAM_JOB","source_dependency":{"id":534,"type":29}}
+{"ms":61903,"id":536,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":537,"type":29}}
+{"ms":61903,"id":537,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":536,"type":1}}
+{"ms":61903,"id":537,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61903,"id":538,"event":"HTTP_STREAM_JOB","source_dependency":{"id":537,"type":29}}
+{"ms":61903,"id":539,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":540,"type":29}}
+{"ms":61903,"id":540,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":539,"type":1}}
+{"ms":61903,"id":540,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61903,"id":541,"event":"HTTP_STREAM_JOB","source_dependency":{"id":540,"type":29}}
+{"ms":61903,"id":542,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":543,"type":29}}
+{"ms":61903,"id":543,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":542,"type":1}}
+{"ms":61903,"id":543,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61903,"id":544,"event":"HTTP_STREAM_JOB","source_dependency":{"id":543,"type":29}}
+{"ms":61903,"id":545,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":546,"type":29}}
+{"ms":61903,"id":546,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":545,"type":1}}
+{"ms":61903,"id":546,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61903,"id":547,"event":"HTTP_STREAM_JOB","source_dependency":{"id":546,"type":29}}
+{"ms":61903,"id":548,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":549,"type":29}}
+{"ms":61903,"id":549,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":548,"type":1}}
+{"ms":61903,"id":549,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61903,"id":550,"event":"HTTP_STREAM_JOB","source_dependency":{"id":549,"type":29}}
+{"ms":61904,"id":551,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":552,"type":29}}
+{"ms":61904,"id":552,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":551,"type":1}}
+{"ms":61904,"id":552,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61904,"id":553,"event":"HTTP_STREAM_JOB","source_dependency":{"id":552,"type":29}}
+{"ms":61904,"id":554,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":555,"type":29}}
+{"ms":61904,"id":555,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":554,"type":1}}
+{"ms":61904,"id":555,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61904,"id":556,"event":"HTTP_STREAM_JOB","source_dependency":{"id":555,"type":29}}
+{"ms":61905,"id":557,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":558,"type":29}}
+{"ms":61905,"id":558,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":557,"type":1}}
+{"ms":61905,"id":558,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61905,"id":559,"event":"HTTP_STREAM_JOB","source_dependency":{"id":558,"type":29}}
+{"ms":61905,"id":560,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":561,"type":29}}
+{"ms":61905,"id":561,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":560,"type":1}}
+{"ms":61905,"id":561,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61905,"id":562,"event":"HTTP_STREAM_JOB","source_dependency":{"id":561,"type":29}}
+{"ms":61905,"id":563,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":564,"type":29}}
+{"ms":61905,"id":564,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":563,"type":1}}
+{"ms":61905,"id":564,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61905,"id":565,"event":"HTTP_STREAM_JOB","source_dependency":{"id":564,"type":29}}
+{"ms":61905,"id":566,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":567,"type":29}}
+{"ms":61905,"id":567,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":566,"type":1}}
+{"ms":61905,"id":567,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61905,"id":568,"event":"HTTP_STREAM_JOB","source_dependency":{"id":567,"type":29}}
+{"ms":61906,"id":569,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":570,"type":29}}
+{"ms":61906,"id":570,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":569,"type":1}}
+{"ms":61906,"id":570,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61906,"id":571,"event":"HTTP_STREAM_JOB","source_dependency":{"id":570,"type":29}}
+{"ms":61906,"id":572,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":573,"type":29}}
+{"ms":61906,"id":573,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":572,"type":1}}
+{"ms":61906,"id":573,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61906,"id":574,"event":"HTTP_STREAM_JOB","source_dependency":{"id":573,"type":29}}
+{"ms":61906,"id":575,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":576,"type":29}}
+{"ms":61906,"id":576,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":575,"type":1}}
+{"ms":61906,"id":576,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61906,"id":577,"event":"HTTP_STREAM_JOB","source_dependency":{"id":576,"type":29}}
+{"ms":61906,"id":578,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":579,"type":29}}
+{"ms":61906,"id":579,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":578,"type":1}}
+{"ms":61906,"id":579,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61906,"id":580,"event":"HTTP_STREAM_JOB","source_dependency":{"id":579,"type":29}}
+{"ms":61906,"id":581,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":582,"type":29}}
+{"ms":61906,"id":582,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":581,"type":1}}
+{"ms":61906,"id":582,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61906,"id":583,"event":"HTTP_STREAM_JOB","source_dependency":{"id":582,"type":29}}
+{"ms":61907,"id":584,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":585,"type":29}}
+{"ms":61907,"id":585,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":584,"type":1}}
+{"ms":61907,"id":585,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61907,"id":586,"event":"HTTP_STREAM_JOB","source_dependency":{"id":585,"type":29}}
+{"ms":61907,"id":587,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":588,"type":29}}
+{"ms":61907,"id":588,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":587,"type":1}}
+{"ms":61907,"id":588,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61907,"id":589,"event":"HTTP_STREAM_JOB","source_dependency":{"id":588,"type":29}}
+{"ms":61907,"id":590,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":591,"type":29}}
+{"ms":61907,"id":591,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":590,"type":1}}
+{"ms":61907,"id":591,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61907,"id":592,"event":"HTTP_STREAM_JOB","source_dependency":{"id":591,"type":29}}
+{"ms":61908,"id":593,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":594,"type":29}}
+{"ms":61908,"id":594,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":593,"type":1}}
+{"ms":61908,"id":594,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61908,"id":595,"event":"HTTP_STREAM_JOB","source_dependency":{"id":594,"type":29}}
+{"ms":61908,"id":596,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":597,"type":29}}
+{"ms":61908,"id":597,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":596,"type":1}}
+{"ms":61908,"id":597,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61908,"id":598,"event":"HTTP_STREAM_JOB","source_dependency":{"id":597,"type":29}}
+{"ms":61908,"id":599,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":600,"type":29}}
+{"ms":61908,"id":600,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":599,"type":1}}
+{"ms":61908,"id":600,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61908,"id":601,"event":"HTTP_STREAM_JOB","source_dependency":{"id":600,"type":29}}
+{"ms":61909,"id":602,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":603,"type":29}}
+{"ms":61909,"id":603,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":602,"type":1}}
+{"ms":61909,"id":603,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61909,"id":604,"event":"HTTP_STREAM_JOB","source_dependency":{"id":603,"type":29}}
+{"ms":61909,"id":605,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":606,"type":29}}
+{"ms":61909,"id":606,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":605,"type":1}}
+{"ms":61909,"id":606,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61909,"id":607,"event":"HTTP_STREAM_JOB","source_dependency":{"id":606,"type":29}}
+{"ms":61909,"id":608,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":609,"type":29}}
+{"ms":61909,"id":609,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":608,"type":1}}
+{"ms":61909,"id":609,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61909,"id":610,"event":"HTTP_STREAM_JOB","source_dependency":{"id":609,"type":29}}
+{"ms":61909,"id":611,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":612,"type":29}}
+{"ms":61909,"id":612,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":611,"type":1}}
+{"ms":61909,"id":612,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61909,"id":613,"event":"HTTP_STREAM_JOB","source_dependency":{"id":612,"type":29}}
+{"ms":61909,"id":614,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":615,"type":29}}
+{"ms":61909,"id":615,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":614,"type":1}}
+{"ms":61909,"id":615,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61909,"id":616,"event":"HTTP_STREAM_JOB","source_dependency":{"id":615,"type":29}}
+{"ms":61910,"id":617,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":618,"type":29}}
+{"ms":61910,"id":618,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":617,"type":1}}
+{"ms":61910,"id":618,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61910,"id":619,"event":"HTTP_STREAM_JOB","source_dependency":{"id":618,"type":29}}
+{"ms":61910,"id":620,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":621,"type":29}}
+{"ms":61910,"id":621,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":620,"type":1}}
+{"ms":61910,"id":621,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61910,"id":622,"event":"HTTP_STREAM_JOB","source_dependency":{"id":621,"type":29}}
+{"ms":61913,"id":481,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":61914,"id":479,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":481,"type":16}}
+{"ms":61914,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/p2p_23.dat","params":{},"length":301,"sha256":"b23e17987785b4b07c42fa94a0cdd3f5d80c14cc26b7be75ffa0cb58cf22baa1","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61915,"id":623,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":624,"type":29}}
+{"ms":61915,"id":624,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":623,"type":1}}
+{"ms":61915,"id":624,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61915,"id":625,"event":"HTTP_STREAM_JOB","source_dependency":{"id":624,"type":29}}
+{"ms":61915,"id":626,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":627,"type":29}}
+{"ms":61915,"id":627,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":626,"type":1}}
+{"ms":61915,"id":627,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61915,"id":628,"event":"HTTP_STREAM_JOB","source_dependency":{"id":627,"type":29}}
+{"ms":61915,"id":629,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":630,"type":29}}
+{"ms":61915,"id":630,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":629,"type":1}}
+{"ms":61915,"id":630,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61915,"id":631,"event":"HTTP_STREAM_JOB","source_dependency":{"id":630,"type":29}}
+{"ms":61915,"id":632,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":633,"type":29}}
+{"ms":61915,"id":633,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":632,"type":1}}
+{"ms":61915,"id":633,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61915,"id":634,"event":"HTTP_STREAM_JOB","source_dependency":{"id":633,"type":29}}
+{"ms":61915,"id":635,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":636,"type":29}}
+{"ms":61915,"id":636,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":635,"type":1}}
+{"ms":61915,"id":636,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61915,"id":637,"event":"HTTP_STREAM_JOB","source_dependency":{"id":636,"type":29}}
+{"ms":61915,"id":638,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":639,"type":29}}
+{"ms":61915,"id":639,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":638,"type":1}}
+{"ms":61915,"id":639,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":61915,"id":640,"event":"HTTP_STREAM_JOB","source_dependency":{"id":639,"type":29}}
+{"ms":61923,"id":484,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":61923,"id":482,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":484,"type":16}}
+{"ms":61923,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/khtn_23.dat","params":{},"length":302,"sha256":"768b0aab11fa471904dd1d7de4e2ea2beb57056808df2bda9cad360b28280e61","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61945,"id":487,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":61945,"id":485,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":487,"type":16}}
+{"ms":61945,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/sesafe_19.dat","params":{},"length":304,"sha256":"d9e17ecfbf9081cb7193d413314ce06979f60a9e674fc0f8f4515703f4421904","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61952,"id":490,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":61952,"id":488,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":490,"type":16}}
+{"ms":61952,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/gamebox_17.dat","params":{},"length":305,"sha256":"c166d0be88faf5232308b83bf0ea1b2f8abcc7878c0da42fd55caac0ea975592","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61961,"id":493,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":61961,"id":491,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":493,"type":16}}
+{"ms":61962,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/kttex_15.dat","params":{},"length":303,"sha256":"e99b2e7a3ee06e6d7a776150355fa2b9a8b23d4b7f7361c25761b379f28444ac","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61968,"id":496,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":464,"type":9}}
+{"ms":61969,"id":499,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":471,"type":9}}
+{"ms":61969,"id":494,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":496,"type":16}}
+{"ms":61969,"id":464,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/fwl_15.dat","params":{},"length":301,"sha256":"044f17403c90462c3cfce2c7ee3fbb91bd285300af67473601fdbc4928532f96","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61969,"id":497,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":499,"type":16}}
+{"ms":61970,"id":471,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/meta_9.dat","params":{},"length":301,"sha256":"dce839184c047587a23535987f175dc97626f0cfa03648405a7dd3ff52c58131","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61975,"id":502,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":61975,"id":500,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":502,"type":16}}
+{"ms":61976,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/eal_8.dat","params":{},"length":300,"sha256":"dcb6efe85e92061dd0fbff09ea8e585518709df54c45504ba14be23524a573a1","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61981,"id":505,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":61981,"id":503,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":505,"type":16}}
+{"ms":61981,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/extm_7.dat","params":{},"length":301,"sha256":"46106bc4df3c2b35dbd863288012c98fd9442a9cb1677623a18576a4f0220149","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61991,"id":508,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":471,"type":9}}
+{"ms":61992,"id":511,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":61992,"id":506,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":508,"type":16}}
+{"ms":61992,"id":471,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/crl_6.dat","params":{},"length":300,"sha256":"9050b11e6345b9b3b5f1fc4e0e06bbbabf0ba9e95988b187a82f0ea0d146407f","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61992,"id":509,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":511,"type":16}}
+{"ms":61992,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/plugs_5.dat","params":{},"length":302,"sha256":"8169c81fcb2ff34b679546d72eae289f3b6ec46cb588201f5fc8f99bf8f40359","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61994,"id":514,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":457,"type":9}}
+{"ms":61995,"id":512,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":514,"type":16}}
+{"ms":61995,"id":457,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/thunder_5.dat","params":{},"length":304,"sha256":"ab7cf5fb7f6f9ca053dca5a7792ddae697c47df08b2812f4baae428ec295cc35","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":61998,"id":517,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":61999,"id":520,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":61999,"id":515,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":517,"type":16}}
+{"ms":62000,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/itse_4.dat","params":{},"length":301,"sha256":"7cf86086529165551cda998046bc5b09557f38be3bcc72a4b78f9ec2889f2b4a","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62000,"id":518,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":520,"type":16}}
+{"ms":62000,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/exttry_4.dat","params":{},"length":303,"sha256":"7b327a16b5dfcad3fd518274e28036c0ca84d2810fafca1f05457ad29146bf49","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62002,"id":523,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":464,"type":9}}
+{"ms":62002,"id":521,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":523,"type":16}}
+{"ms":62002,"id":464,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/tbcw_4.dat","params":{},"length":301,"sha256":"0329cfe3096918ab0795632461912eb6cc367230d22adb541f81d5fb12561d28","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62017,"id":526,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":62018,"id":529,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":457,"type":9}}
+{"ms":62018,"id":532,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":62019,"id":535,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":62019,"id":524,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":526,"type":16}}
+{"ms":62019,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/bbl_4.dat","params":{},"length":300,"sha256":"e01e261d9a10abbd5b7997dc1dc554be134e9d384c3c88bbf8380cb42cfebe58","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62019,"id":527,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":529,"type":16}}
+{"ms":62019,"id":457,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/crmd_3.dat","params":{},"length":301,"sha256":"2967a5f5f3e7d75aef06d4318097b7f175a0063f4208405dd00c41194f2336d2","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62019,"id":530,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":532,"type":16}}
+{"ms":62019,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/promo_3.dat","params":{},"length":302,"sha256":"54ddf301f90939ac3b4997acd5553fc9db446e35fff7cc80ab83cca328b6bd59","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62019,"id":533,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":535,"type":16}}
+{"ms":62019,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/extload_3.dat","params":{},"length":304,"sha256":"1a485400748e0971e161df88000c9ba00881ca525de4662613be54b970532965","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62024,"id":538,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":471,"type":9}}
+{"ms":62024,"id":536,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":538,"type":16}}
+{"ms":62024,"id":471,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/kdt_3.dat","params":{},"length":300,"sha256":"3c56465e64f5ebed477d7bab150c417094e91153707dba3f92eb8004a849ad79","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62033,"id":541,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":464,"type":9}}
+{"ms":62034,"id":544,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":62035,"id":547,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":457,"type":9}}
+{"ms":62036,"id":550,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":62036,"id":539,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":541,"type":16}}
+{"ms":62036,"id":464,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/text_3.dat","params":{},"length":301,"sha256":"0f8c70eb480aaf93f215bf7c6f4a924655296de8473b449c47cbd1e4cfb37a89","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62037,"id":542,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":544,"type":16}}
+{"ms":62037,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/ime_2.dat","params":{},"length":300,"sha256":"4ed29b169556b60eec4cf5b8c5f0b3482295ef3067944a0d452bfe428612294a","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62037,"id":545,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":547,"type":16}}
+{"ms":62037,"id":457,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/itsebl_2.dat","params":{},"length":303,"sha256":"f5a995e2dfbd39636c76d922285d1603c10972844f25474f2106e89543153e4f","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62037,"id":548,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":550,"type":16}}
+{"ms":62037,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/jpl_2.dat","params":{},"length":300,"sha256":"733e09f933f2f9dafaccefb82dbdf646740673ec7ec2f75e87a5d136ab63fbdd","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62039,"id":553,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":62040,"id":551,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":553,"type":16}}
+{"ms":62041,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/recall_2.dat","params":{},"length":303,"sha256":"572f1dbb7dcb6fa02181b1d7bb3b648f2b9de1e4f89cb386cc3e3a3d371b3378","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62046,"id":556,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":471,"type":9}}
+{"ms":62046,"id":554,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":556,"type":16}}
+{"ms":62046,"id":471,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/fdaibfi_2.dat","params":{},"length":304,"sha256":"9795076da0261c9338653bf97289c27ce91b1c7039ec20034e70c764a384d145","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62049,"id":641,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":643,"type":29}}
+{"ms":62049,"id":643,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":641,"type":1}}
+{"ms":62049,"id":643,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62049,"id":644,"event":"HTTP_STREAM_JOB","source_dependency":{"id":643,"type":29}}
+{"ms":62049,"id":641,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":644,"type":16}}
+{"ms":62050,"id":559,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":440,"type":9}}
+{"ms":62051,"id":557,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":559,"type":16}}
+{"ms":62051,"id":440,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/ktt_2.dat","params":{},"length":300,"sha256":"2bfe406ddc98c46a720a98add3254b5269671193386b2043204b8bc37ea5823b","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62052,"id":562,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":478,"type":9}}
+{"ms":62052,"id":565,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":457,"type":9}}
+{"ms":62053,"id":560,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":562,"type":16}}
+{"ms":62053,"id":478,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/mnr_1.dat","params":{},"length":300,"sha256":"0e453f8e2cc4b8bb62908d89bb94abb328f0b66abaa64ac58e905b43d0c3a528","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62053,"id":563,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":565,"type":16}}
+{"ms":62053,"id":457,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/ppe_1.dat","params":{},"length":300,"sha256":"1a865201d4431d4f2396a5f9650a75aeb31a0b333d8ab8e0c601c489fe2f54aa","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62056,"id":568,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":450,"type":9}}
+{"ms":62056,"id":566,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":568,"type":16}}
+{"ms":62056,"id":450,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/pph_1.dat","params":{},"length":300,"sha256":"085b9b0cb7ba2acd2038d347cdbd99c98990eb311bd3aa94d43f30c5e387baec","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62062,"id":571,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":471,"type":9}}
+{"ms":62062,"id":569,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":571,"type":16}}
+{"ms":62062,"id":471,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/wan360_as_1.dat","params":{},"length":306,"sha256":"177a3cac0c3a103c025db42146824028df64e75e8f0de981d1981a3c1bc6c48a","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62082,"id":648,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62082,"id":648,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62083,"id":648,"event":"TCP_CONNECT","local_address":"127.0.0.1:61148","remote_address":"127.0.0.1:7890"}
+{"ms":62084,"id":574,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":648,"type":9}}
+{"ms":62084,"id":652,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62084,"id":652,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62084,"id":652,"event":"TCP_CONNECT","local_address":"127.0.0.1:61149","remote_address":"127.0.0.1:7890"}
+{"ms":62084,"id":577,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":652,"type":9}}
+{"ms":62085,"id":656,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62085,"id":656,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62086,"id":656,"event":"TCP_CONNECT","local_address":"127.0.0.1:61150","remote_address":"127.0.0.1:7890"}
+{"ms":62086,"id":580,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":656,"type":9}}
+{"ms":62086,"id":572,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":574,"type":16}}
+{"ms":62086,"id":648,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/fst_1.dat","params":{},"length":300,"sha256":"ab084644fb79f3b360516d12500301107379076d4b1cffa2a322f46db0f026cf","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62086,"id":575,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":577,"type":16}}
+{"ms":62086,"id":652,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/gameschema_0.dat","params":{},"length":307,"sha256":"7f6b49c1c3d863b99d0a2a99dfe680a4abccaeff2ea1f9d787dff937c5d1e881","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62086,"id":578,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":580,"type":16}}
+{"ms":62086,"id":656,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/notrans_0.dat","params":{},"length":304,"sha256":"b675f205596236cb17f831e40215e3e5ac8573254b10753b6ef9dd9316da94af","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62092,"id":657,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":659,"type":29}}
+{"ms":62092,"id":659,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":657,"type":1}}
+{"ms":62092,"id":659,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62092,"id":660,"event":"HTTP_STREAM_JOB","source_dependency":{"id":659,"type":29}}
+{"ms":62092,"id":664,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62092,"id":664,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62093,"id":664,"event":"TCP_CONNECT","local_address":"127.0.0.1:61151","remote_address":"127.0.0.1:7890"}
+{"ms":62102,"id":668,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62102,"id":668,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62102,"id":668,"event":"TCP_CONNECT","local_address":"127.0.0.1:61167","remote_address":"127.0.0.1:7890"}
+{"ms":62102,"id":583,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":668,"type":9}}
+{"ms":62103,"id":581,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":583,"type":16}}
+{"ms":62103,"id":668,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/doh_0.dat","params":{},"length":300,"sha256":"cc50f09af7cf5c251fad02c540fb6964c1ad559dc52532aa1e5bb136472ce19c","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62126,"id":674,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62126,"id":674,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62127,"id":674,"event":"TCP_CONNECT","local_address":"127.0.0.1:61188","remote_address":"127.0.0.1:7890"}
+{"ms":62127,"id":586,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":674,"type":9}}
+{"ms":62127,"id":584,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":586,"type":16}}
+{"ms":62127,"id":674,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vk_0.dat","params":{},"length":299,"sha256":"c9da7295b2202a4ab7477654a9f5a361625c2db2554dc4731e4aad709de949e8","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62128,"id":675,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":677,"type":29}}
+{"ms":62128,"id":677,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":675,"type":1}}
+{"ms":62128,"id":677,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62128,"id":678,"event":"HTTP_STREAM_JOB","source_dependency":{"id":677,"type":29}}
+{"ms":62128,"id":682,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62128,"id":682,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62129,"id":682,"event":"TCP_CONNECT","local_address":"127.0.0.1:61189","remote_address":"127.0.0.1:7890"}
+{"ms":62129,"id":589,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":648,"type":9}}
+{"ms":62130,"id":587,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":589,"type":16}}
+{"ms":62130,"id":648,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/wlddynwl_0.dat","params":{},"length":305,"sha256":"d7add58caa24be4d4575ec2ce0bffd0fb67816992e6f1b4f2cbe933c883a7aeb","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62132,"id":592,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":668,"type":9}}
+{"ms":62132,"id":590,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":592,"type":16}}
+{"ms":62132,"id":668,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/youxipay_0.dat","params":{},"length":305,"sha256":"5bf7081fdfc110147318539b08547284d695d6315ee26a338bcc957dd75236d6","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62133,"id":595,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":656,"type":9}}
+{"ms":62134,"id":593,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":595,"type":16}}
+{"ms":62134,"id":656,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/sbn_0.dat","params":{},"length":300,"sha256":"429fa379db49decd61394006dbfed138a8ace663c5addf924727a205857a3e36","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62148,"id":598,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":648,"type":9}}
+{"ms":62148,"id":601,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":668,"type":9}}
+{"ms":62148,"id":604,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":652,"type":9}}
+{"ms":62148,"id":596,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":598,"type":16}}
+{"ms":62148,"id":648,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/fc_0.dat","params":{},"length":299,"sha256":"9e39321306a8a44006c27a520dce3df13bfdeff061cac93faa24c4c89304ca48","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62148,"id":599,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":601,"type":16}}
+{"ms":62148,"id":668,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/kta_0.dat","params":{},"length":300,"sha256":"cd2653fe0d5054d5e8df11fc9ed680f647d6404b2ec53be66b7c3ec343536399","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62148,"id":602,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":604,"type":16}}
+{"ms":62149,"id":652,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/kti_0.dat","params":{},"length":300,"sha256":"0107c72b8633812f30372eaf6a9aeeb71d0eef3d7a4215191231465d218ee11e","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62151,"id":607,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":656,"type":9}}
+{"ms":62151,"id":605,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":607,"type":16}}
+{"ms":62152,"id":656,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/flv_0.dat","params":{},"length":300,"sha256":"f3d53a8e30ea56d8ec40fb3ab6205c52162c70c06f2c3bdf219fba16d1ba1d18","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62166,"id":610,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":674,"type":9}}
+{"ms":62168,"id":687,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":689,"type":29}}
+{"ms":62168,"id":689,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":687,"type":1}}
+{"ms":62168,"id":689,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62168,"id":690,"event":"HTTP_STREAM_JOB","source_dependency":{"id":689,"type":29}}
+{"ms":62168,"id":613,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":648,"type":9}}
+{"ms":62168,"id":691,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":693,"type":29}}
+{"ms":62168,"id":693,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":691,"type":1}}
+{"ms":62168,"id":693,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62168,"id":694,"event":"HTTP_STREAM_JOB","source_dependency":{"id":693,"type":29}}
+{"ms":62168,"id":616,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":668,"type":9}}
+{"ms":62169,"id":619,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":652,"type":9}}
+{"ms":62169,"id":622,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":656,"type":9}}
+{"ms":62169,"id":608,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":610,"type":16}}
+{"ms":62169,"id":674,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/asup_ee_0.dat","params":{},"length":304,"sha256":"4ca46b558fa3588d46703e1b6f5b20aa7382738777057cee56bfc88a33abb676","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62169,"id":611,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":613,"type":16}}
+{"ms":62169,"id":648,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/cdn_0.dat","params":{},"length":300,"sha256":"d9b97ee1ffca4167c925a48779f1d2eaa61e2728d5e425422ee94ade3b74d8b3","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62169,"id":614,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":616,"type":16}}
+{"ms":62169,"id":668,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/gameapis_0.dat","params":{},"length":305,"sha256":"9e72a67acb18a9d7abef8783e6efa8e32627750dd0a3cbe33041b17d64d2a32c","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62170,"id":617,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":619,"type":16}}
+{"ms":62170,"id":652,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/miniz_0.dat","params":{},"length":302,"sha256":"21ee36a0d7de3da87d97cb68a453224d0515ebadc2c400522c2e9aa8f80993a0","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62170,"id":620,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":622,"type":16}}
+{"ms":62170,"id":656,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vcu_125.dat","params":{},"length":302,"sha256":"ab8668b77e984e99853818ca12d4af979c90161b0b84c8a7b8d4d9a2a97aa6fe","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62173,"id":695,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":697,"type":29}}
+{"ms":62173,"id":697,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":695,"type":1}}
+{"ms":62173,"id":697,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62173,"id":698,"event":"HTTP_STREAM_JOB","source_dependency":{"id":697,"type":29}}
+{"ms":62173,"id":702,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62173,"id":702,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62173,"id":702,"event":"TCP_CONNECT","local_address":"127.0.0.1:61196","remote_address":"127.0.0.1:7890"}
+{"ms":62186,"id":706,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62186,"id":706,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62188,"id":706,"event":"TCP_CONNECT","local_address":"127.0.0.1:61197","remote_address":"127.0.0.1:7890"}
+{"ms":62188,"id":625,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":706,"type":9}}
+{"ms":62188,"id":628,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":668,"type":9}}
+{"ms":62188,"id":631,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":652,"type":9}}
+{"ms":62188,"id":634,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":674,"type":9}}
+{"ms":62189,"id":637,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":656,"type":9}}
+{"ms":62189,"id":623,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":625,"type":16}}
+{"ms":62189,"id":706,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/gmwl_75.dat","params":{},"length":302,"sha256":"821e10d1d701224093ba1b78feb1c8a983283ccbae55cd8bdb6c26e93fd52270","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62189,"id":626,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":628,"type":16}}
+{"ms":62189,"id":668,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vblu_69.dat","params":{},"length":302,"sha256":"a8825a2bb5633b88cceb3cc79bb7705a8d5f35a6ebe28cb840bc54ade49bf3f8","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62189,"id":629,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":631,"type":16}}
+{"ms":62189,"id":652,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vcss_66.dat","params":{},"length":302,"sha256":"cc236f59fcc1e1f0fd9e569f2f99e1bcbec3bd34b793faf13cde2421f1ef6c21","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62189,"id":632,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":634,"type":16}}
+{"ms":62189,"id":674,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vdjs_7.dat","params":{},"length":301,"sha256":"1be51c647976a56a376ca7548fd0915c68b50fd85e8d5dc464fd05961de76039","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62189,"id":635,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":637,"type":16}}
+{"ms":62189,"id":656,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vcwu_1.dat","params":{},"length":301,"sha256":"887e1853bce20f3c0e97bf87cd7ea39eb84e20ae74755215056f1a548f0824ef","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62202,"id":707,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":709,"type":29}}
+{"ms":62202,"id":709,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":707,"type":1}}
+{"ms":62202,"id":709,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62202,"id":710,"event":"HTTP_STREAM_JOB","source_dependency":{"id":709,"type":29}}
+{"ms":62207,"id":640,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":656,"type":9}}
+{"ms":62208,"id":638,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":640,"type":16}}
+{"ms":62208,"id":656,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/vwlu_0.dat","params":{},"length":301,"sha256":"4d3cc3503151619a7cb6c0534931ebfaa9ad4553c63b59136fbe5a2004e20fcb","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":62223,"id":711,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":713,"type":29}}
+{"ms":62223,"id":713,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":711,"type":1}}
+{"ms":62223,"id":713,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62223,"id":714,"event":"HTTP_STREAM_JOB","source_dependency":{"id":713,"type":29}}
+{"ms":62251,"id":715,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":717,"type":29}}
+{"ms":62251,"id":717,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":715,"type":1}}
+{"ms":62251,"id":717,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":62251,"id":718,"event":"HTTP_STREAM_JOB","source_dependency":{"id":717,"type":29}}
+{"ms":62251,"id":722,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62251,"id":722,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62252,"id":722,"event":"TCP_CONNECT","local_address":"127.0.0.1:61204","remote_address":"127.0.0.1:7890"}
+{"ms":62472,"id":726,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62472,"id":726,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62472,"id":730,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62472,"id":730,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62473,"id":726,"event":"TCP_CONNECT","local_address":"127.0.0.1:61206","remote_address":"127.0.0.1:7890"}
+{"ms":62473,"id":730,"event":"TCP_CONNECT","local_address":"127.0.0.1:61207","remote_address":"127.0.0.1:7890"}
+{"ms":62505,"id":734,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62505,"id":734,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62505,"id":734,"event":"TCP_CONNECT","local_address":"127.0.0.1:61208","remote_address":"127.0.0.1:7890"}
+{"ms":62525,"id":740,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":62525,"id":740,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":62525,"id":740,"event":"TCP_CONNECT","local_address":"127.0.0.1:61209","remote_address":"127.0.0.1:7890"}
+{"ms":62731,"id":722,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":62731,"id":741,"event":"CERT_VERIFIER_JOB","host":"content-autofill.googleapis.com"}
+{"ms":62735,"id":741,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":62735,"id":722,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":62735,"id":718,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":722,"type":9}}
+{"ms":62736,"id":742,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":722,"type":9}}
+{"ms":62736,"id":715,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":718,"type":16}}
+{"ms":63958,"id":743,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":63959,"id":750,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":63959,"id":750,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":63959,"id":750,"event":"TCP_CONNECT","local_address":"127.0.0.1:61222","remote_address":"127.0.0.1:7890"}
+{"ms":63994,"id":751,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":753,"type":29}}
+{"ms":63994,"id":753,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":751,"type":1}}
+{"ms":63994,"id":753,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":63994,"id":754,"event":"HTTP_STREAM_JOB","source_dependency":{"id":753,"type":29}}
+{"ms":63995,"id":755,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":63995,"id":760,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":63995,"id":760,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":63995,"id":760,"event":"TCP_CONNECT","local_address":"127.0.0.1:61224","remote_address":"127.0.0.1:7890"}
+{"ms":64485,"id":760,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":64485,"id":761,"event":"CERT_VERIFIER_JOB","host":"scholar.google.com"}
+{"ms":64490,"id":761,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":64490,"id":760,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":64490,"id":754,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":760,"type":9}}
+{"ms":64490,"id":762,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":760,"type":9}}
+{"ms":64490,"id":751,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":754,"type":16}}
+{"ms":64492,"id":763,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":765,"type":29}}
+{"ms":64492,"id":765,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":763,"type":1}}
+{"ms":64492,"id":765,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":64492,"id":766,"event":"HTTP_STREAM_JOB","source_dependency":{"id":765,"type":29}}
+{"ms":64492,"id":763,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":766,"type":16}}
+{"ms":64503,"id":750,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":64503,"id":750,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":64995,"id":767,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":770,"type":29}}
+{"ms":64995,"id":770,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":767,"type":1}}
+{"ms":64995,"id":770,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":64995,"id":771,"event":"HTTP_STREAM_JOB","source_dependency":{"id":770,"type":29}}
+{"ms":64995,"id":775,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":64995,"id":775,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":64995,"id":775,"event":"TCP_CONNECT","local_address":"127.0.0.1:61226","remote_address":"127.0.0.1:7890"}
+{"ms":65145,"id":776,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":778,"type":29}}
+{"ms":65145,"id":778,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":776,"type":1}}
+{"ms":65145,"id":778,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":65145,"id":779,"event":"HTTP_STREAM_JOB","source_dependency":{"id":778,"type":29}}
+{"ms":65145,"id":783,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":65145,"id":783,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":65146,"id":783,"event":"TCP_CONNECT","local_address":"127.0.0.1:61234","remote_address":"127.0.0.1:7890"}
+{"ms":65149,"id":784,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":786,"type":29}}
+{"ms":65149,"id":786,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":784,"type":1}}
+{"ms":65149,"id":786,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":65149,"id":788,"event":"HTTP_STREAM_JOB","source_dependency":{"id":786,"type":29}}
+{"ms":65149,"id":787,"event":"HTTP_STREAM_JOB","source_dependency":{"id":786,"type":29}}
+{"ms":65150,"id":789,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":791,"type":29}}
+{"ms":65150,"id":791,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":789,"type":1}}
+{"ms":65150,"id":791,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":65150,"id":793,"event":"HTTP_STREAM_JOB","source_dependency":{"id":791,"type":29}}
+{"ms":65150,"id":792,"event":"HTTP_STREAM_JOB","source_dependency":{"id":791,"type":29}}
+{"ms":65150,"id":784,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":787,"type":16}}
+{"ms":65151,"id":789,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":792,"type":16}}
+{"ms":65160,"id":794,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":796,"type":29}}
+{"ms":65160,"id":796,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":794,"type":1}}
+{"ms":65160,"id":796,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":65160,"id":797,"event":"HTTP_STREAM_JOB","source_dependency":{"id":796,"type":29}}
+{"ms":65160,"id":794,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":797,"type":16}}
+{"ms":65182,"id":775,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":65182,"id":798,"event":"CERT_VERIFIER_JOB","host":"dd.browser.360.cn"}
+{"ms":65190,"id":798,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06"]}
+{"ms":65190,"id":775,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":65190,"id":771,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":775,"type":9}}
+{"ms":65190,"id":799,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":775,"type":9}}
+{"ms":65190,"id":767,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":771,"type":16}}
+{"ms":65276,"id":800,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":802,"type":29}}
+{"ms":65276,"id":802,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":800,"type":1}}
+{"ms":65276,"id":802,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":65276,"id":803,"event":"HTTP_STREAM_JOB","source_dependency":{"id":802,"type":29}}
+{"ms":65277,"id":807,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":65277,"id":807,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":65277,"id":807,"event":"TCP_CONNECT","local_address":"127.0.0.1:61236","remote_address":"127.0.0.1:7890"}
+{"ms":65796,"id":783,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4eb2ea5c51456c1a45f28d17e06f61ae9575e3531077ffdcff7df8c2e50fa922","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":65796,"id":808,"event":"CERT_VERIFIER_JOB","host":"www.google.com"}
+{"ms":65800,"id":808,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["4eb2ea5c51456c1a45f28d17e06f61ae9575e3531077ffdcff7df8c2e50fa922","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":65801,"id":783,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":65801,"id":779,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":783,"type":9}}
+{"ms":65801,"id":809,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":783,"type":9}}
+{"ms":65801,"id":776,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":779,"type":16}}
+{"ms":65958,"id":810,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":811,"type":29}}
+{"ms":65958,"id":811,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":810,"type":1}}
+{"ms":65958,"id":811,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":65958,"id":812,"event":"HTTP_STREAM_JOB","source_dependency":{"id":811,"type":29}}
+{"ms":65959,"id":816,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":65959,"id":816,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":65959,"id":816,"event":"TCP_CONNECT","local_address":"127.0.0.1:61243","remote_address":"127.0.0.1:7890"}
+{"ms":66011,"id":807,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":66011,"id":807,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":66011,"id":803,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":807,"type":9}}
+{"ms":66011,"id":817,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":807,"type":9}}
+{"ms":66014,"id":800,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":803,"type":16}}
+{"ms":66208,"id":820,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":822,"type":29}}
+{"ms":66208,"id":822,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":820,"type":1}}
+{"ms":66208,"id":822,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":66208,"id":823,"event":"HTTP_STREAM_JOB","source_dependency":{"id":822,"type":29}}
+{"ms":66208,"id":820,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":823,"type":16}}
+{"ms":66550,"id":702,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":66550,"id":824,"event":"CERT_VERIFIER_JOB","host":"static.arxiv.org"}
+{"ms":66551,"id":726,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":66551,"id":682,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":66552,"id":734,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":66552,"id":730,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":66556,"id":824,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2","2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5"]}
+{"ms":66557,"id":702,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":66557,"id":698,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":702,"type":9}}
+{"ms":66557,"id":726,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":66557,"id":678,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":726,"type":9}}
+{"ms":66557,"id":682,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":66557,"id":690,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":682,"type":9}}
+{"ms":66557,"id":734,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":66557,"id":694,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":734,"type":9}}
+{"ms":66557,"id":730,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":66557,"id":710,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":730,"type":9}}
+{"ms":66557,"id":825,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":702,"type":9}}
+{"ms":66557,"id":826,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":726,"type":9}}
+{"ms":66558,"id":695,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":698,"type":16}}
+{"ms":66558,"id":675,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":678,"type":16}}
+{"ms":66558,"id":687,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":690,"type":16}}
+{"ms":66558,"id":691,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":694,"type":16}}
+{"ms":66558,"id":707,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":710,"type":16}}
+{"ms":66564,"id":816,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":66564,"id":827,"event":"CERT_VERIFIER_JOB","host":"update.googleapis.com"}
+{"ms":66568,"id":827,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":66568,"id":816,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":66568,"id":812,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":816,"type":9}}
+{"ms":66569,"id":828,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":816,"type":9}}
+{"ms":66569,"id":810,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":812,"type":16}}
+{"ms":66795,"id":829,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":830,"type":29}}
+{"ms":66795,"id":830,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":829,"type":1}}
+{"ms":66795,"id":830,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":66795,"id":831,"event":"HTTP_STREAM_JOB","source_dependency":{"id":830,"type":29}}
+{"ms":66795,"id":835,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":66795,"id":835,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":66795,"id":835,"event":"TCP_CONNECT","local_address":"127.0.0.1:61245","remote_address":"127.0.0.1:7890"}
+{"ms":66795,"id":831,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":835,"type":9}}
+{"ms":66795,"id":829,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":831,"type":16}}
+{"ms":67392,"id":838,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":67608,"id":740,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":67609,"id":841,"event":"CERT_VERIFIER_JOB","host":"arxiv.org"}
+{"ms":67612,"id":664,"event":"SSL_CERTIFICATES_RECEIVED","chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2"]}
+{"ms":67614,"id":841,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["1a00df7cb714e62d6bfd54d6e79a0178b2221fd74a4e9af88c45d07baa6fa4fa","fec41e32ca75c295a6240fa639d3abe3bfb5cb131d6690e2331a176bed2e5bd2","2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5"]}
+{"ms":67614,"id":740,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":67614,"id":714,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":740,"type":9}}
+{"ms":67614,"id":664,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":67614,"id":660,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":664,"type":9}}
+{"ms":67614,"id":842,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":740,"type":9}}
+{"ms":67614,"id":711,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":714,"type":16}}
+{"ms":67614,"id":657,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":660,"type":16}}
+{"ms":67707,"id":843,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":844,"type":29}}
+{"ms":67707,"id":844,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":843,"type":1}}
+{"ms":67707,"id":844,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":67707,"id":845,"event":"HTTP_STREAM_JOB","source_dependency":{"id":844,"type":29}}
+{"ms":67707,"id":843,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":845,"type":16}}
+{"ms":68222,"id":846,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":850,"type":29}}
+{"ms":68222,"id":850,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":846,"type":1}}
+{"ms":68222,"id":850,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":68222,"id":851,"event":"HTTP_STREAM_JOB","source_dependency":{"id":850,"type":29}}
+{"ms":68222,"id":846,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":851,"type":16}}
+{"ms":68256,"id":852,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":853,"type":29}}
+{"ms":68256,"id":853,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":852,"type":1}}
+{"ms":68256,"id":853,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":68256,"id":854,"event":"HTTP_STREAM_JOB","source_dependency":{"id":853,"type":29}}
+{"ms":68257,"id":858,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":68257,"id":858,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":68257,"id":858,"event":"TCP_CONNECT","local_address":"127.0.0.1:61277","remote_address":"127.0.0.1:7890"}
+{"ms":68803,"id":858,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":68803,"id":859,"event":"CERT_VERIFIER_JOB","host":"play.google.com"}
+{"ms":68809,"id":859,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":68810,"id":858,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":68810,"id":854,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":858,"type":9}}
+{"ms":68810,"id":860,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":858,"type":9}}
+{"ms":68810,"id":852,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":854,"type":16}}
+{"ms":69490,"id":862,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":69495,"id":865,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":869,"type":29}}
+{"ms":69495,"id":869,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":865,"type":1}}
+{"ms":69495,"id":869,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":69495,"id":871,"event":"HTTP_STREAM_JOB","source_dependency":{"id":869,"type":29}}
+{"ms":69495,"id":870,"event":"HTTP_STREAM_JOB","source_dependency":{"id":869,"type":29}}
+{"ms":69495,"id":872,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":69495,"id":865,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":870,"type":16}}
+{"ms":69496,"id":875,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":877,"type":29}}
+{"ms":69496,"id":877,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":875,"type":1}}
+{"ms":69496,"id":877,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":69496,"id":878,"event":"HTTP_STREAM_JOB","source_dependency":{"id":877,"type":29}}
+{"ms":69496,"id":875,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":878,"type":16}}
+{"ms":73532,"id":881,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":73532,"id":888,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":73532,"id":888,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":73533,"id":888,"event":"TCP_CONNECT","local_address":"127.0.0.1:61301","remote_address":"127.0.0.1:7890"}
+{"ms":73537,"id":889,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":891,"type":29}}
+{"ms":73537,"id":891,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":889,"type":1}}
+{"ms":73537,"id":891,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":73537,"id":892,"event":"HTTP_STREAM_JOB","source_dependency":{"id":891,"type":29}}
+{"ms":73537,"id":893,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":73537,"id":898,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":73537,"id":898,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":73538,"id":898,"event":"TCP_CONNECT","local_address":"127.0.0.1:61310","remote_address":"127.0.0.1:7890"}
+{"ms":73977,"id":899,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":901,"type":29}}
+{"ms":73977,"id":901,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":899,"type":1}}
+{"ms":73977,"id":901,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":73977,"id":902,"event":"HTTP_STREAM_JOB","source_dependency":{"id":901,"type":29}}
+{"ms":73977,"id":906,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":73977,"id":906,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":73977,"id":906,"event":"TCP_CONNECT","local_address":"127.0.0.1:61315","remote_address":"127.0.0.1:7890"}
+{"ms":74292,"id":906,"event":"SSL_CERTIFICATES_RECEIVED","chain":["5f8bc7c342db50e883d1eb2d45e981442fac347e19eab56897053fe96a4db603","a4b61180ab9684bbc0548c6e276faf65f1bfd13984310d8be81de56182b52916"]}
+{"ms":74292,"id":907,"event":"CERT_VERIFIER_JOB","host":"scholar.work"}
+{"ms":74298,"id":907,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["5f8bc7c342db50e883d1eb2d45e981442fac347e19eab56897053fe96a4db603","a4b61180ab9684bbc0548c6e276faf65f1bfd13984310d8be81de56182b52916","cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f"]}
+{"ms":74298,"id":906,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":74298,"id":902,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":906,"type":9}}
+{"ms":74298,"id":908,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":906,"type":9}}
+{"ms":74299,"id":899,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":902,"type":16}}
+{"ms":76955,"id":909,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":912,"type":29}}
+{"ms":76955,"id":912,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":909,"type":1}}
+{"ms":76955,"id":912,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":76955,"id":914,"event":"HTTP_STREAM_JOB","source_dependency":{"id":912,"type":29}}
+{"ms":76955,"id":913,"event":"HTTP_STREAM_JOB","source_dependency":{"id":912,"type":29}}
+{"ms":76955,"id":918,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":76955,"id":918,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":76955,"id":918,"event":"TCP_CONNECT","local_address":"127.0.0.1:61335","remote_address":"127.0.0.1:7890"}
+{"ms":77504,"id":918,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":77505,"id":918,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":77505,"id":913,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":918,"type":9}}
+{"ms":77505,"id":919,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":918,"type":9}}
+{"ms":77505,"id":909,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":913,"type":16}}
+{"ms":78250,"id":920,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":923,"type":29}}
+{"ms":78250,"id":923,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":920,"type":1}}
+{"ms":78250,"id":923,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":78250,"id":924,"event":"HTTP_STREAM_JOB","source_dependency":{"id":923,"type":29}}
+{"ms":78250,"id":928,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":78250,"id":928,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":78250,"id":928,"event":"TCP_CONNECT","local_address":"127.0.0.1:61338","remote_address":"127.0.0.1:7890"}
+{"ms":78251,"id":929,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":930,"type":29}}
+{"ms":78251,"id":930,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":929,"type":1}}
+{"ms":78251,"id":930,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":78251,"id":932,"event":"HTTP_STREAM_JOB","source_dependency":{"id":930,"type":29}}
+{"ms":78251,"id":931,"event":"HTTP_STREAM_JOB","source_dependency":{"id":930,"type":29}}
+{"ms":78252,"id":936,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":78252,"id":936,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":78252,"id":936,"event":"TCP_CONNECT","local_address":"127.0.0.1:61339","remote_address":"127.0.0.1:7890"}
+{"ms":78823,"id":928,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":78824,"id":928,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":78824,"id":924,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":928,"type":9}}
+{"ms":78824,"id":937,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":928,"type":9}}
+{"ms":78824,"id":920,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":924,"type":16}}
+{"ms":78825,"id":936,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":78825,"id":936,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":78825,"id":931,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":936,"type":9}}
+{"ms":78825,"id":938,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":936,"type":9}}
+{"ms":78825,"id":929,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":931,"type":16}}
+{"ms":79048,"id":888,"event":"SSL_CERTIFICATES_RECEIVED","chain":["59b27dfb6d587219e0453a60c82b8c780f2df9f60e390e4743d40474dfccd4be","238b85a0099c65b970477d5724f1a1d475ce5058cffe4efa8733899bdb863c47","072639d0b140d5bffae16ad9c3f6cc6086040621f51ee61a6d46a8915c07cf76"]}
+{"ms":79049,"id":940,"event":"CERT_VERIFIER_JOB","host":"ipinfo.io"}
+{"ms":79054,"id":940,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":true,"chain":["59b27dfb6d587219e0453a60c82b8c780f2df9f60e390e4743d40474dfccd4be","238b85a0099c65b970477d5724f1a1d475ce5058cffe4efa8733899bdb863c47","072639d0b140d5bffae16ad9c3f6cc6086040621f51ee61a6d46a8915c07cf76","96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6"]}
+{"ms":79055,"id":888,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":79055,"id":892,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":888,"type":9}}
+{"ms":79055,"id":941,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":888,"type":9}}
+{"ms":79055,"id":889,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":892,"type":16}}
+{"ms":79071,"id":898,"event":"SSL_CERTIFICATES_RECEIVED","chain":["59b27dfb6d587219e0453a60c82b8c780f2df9f60e390e4743d40474dfccd4be","238b85a0099c65b970477d5724f1a1d475ce5058cffe4efa8733899bdb863c47","072639d0b140d5bffae16ad9c3f6cc6086040621f51ee61a6d46a8915c07cf76"]}
+{"ms":79071,"id":898,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":79273,"id":944,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":945,"type":29}}
+{"ms":79273,"id":945,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":944,"type":1}}
+{"ms":79273,"id":945,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":79273,"id":946,"event":"HTTP_STREAM_JOB","source_dependency":{"id":945,"type":29}}
+{"ms":79273,"id":950,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":79273,"id":950,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":79273,"id":950,"event":"TCP_CONNECT","local_address":"127.0.0.1:61362","remote_address":"127.0.0.1:7890"}
+{"ms":79274,"id":951,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":952,"type":29}}
+{"ms":79274,"id":952,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":951,"type":1}}
+{"ms":79274,"id":952,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":79274,"id":953,"event":"HTTP_STREAM_JOB","source_dependency":{"id":952,"type":29}}
+{"ms":79275,"id":951,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":953,"type":16}}
+{"ms":79309,"id":954,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":956,"type":29}}
+{"ms":79309,"id":956,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":954,"type":1}}
+{"ms":79309,"id":956,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":79309,"id":958,"event":"HTTP_STREAM_JOB","source_dependency":{"id":956,"type":29}}
+{"ms":79309,"id":957,"event":"HTTP_STREAM_JOB","source_dependency":{"id":956,"type":29}}
+{"ms":79309,"id":954,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":957,"type":16}}
+{"ms":79427,"id":950,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":79427,"id":950,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":79427,"id":946,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":950,"type":9}}
+{"ms":79427,"id":959,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":950,"type":9}}
+{"ms":79427,"id":944,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":946,"type":16}}
+{"ms":83447,"id":961,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":83448,"id":968,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":83448,"id":968,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":83448,"id":968,"event":"TCP_CONNECT","local_address":"127.0.0.1:61372","remote_address":"127.0.0.1:7890"}
+{"ms":83452,"id":969,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":971,"type":29}}
+{"ms":83452,"id":971,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":969,"type":1}}
+{"ms":83452,"id":971,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":83452,"id":972,"event":"HTTP_STREAM_JOB","source_dependency":{"id":971,"type":29}}
+{"ms":83452,"id":973,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":83452,"id":978,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":83452,"id":978,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":83452,"id":978,"event":"TCP_CONNECT","local_address":"127.0.0.1:61373","remote_address":"127.0.0.1:7890"}
+{"ms":87947,"id":979,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":982,"type":29}}
+{"ms":87947,"id":982,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":979,"type":1}}
+{"ms":87947,"id":982,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":87947,"id":983,"event":"HTTP_STREAM_JOB","source_dependency":{"id":982,"type":29}}
+{"ms":87947,"id":987,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":87947,"id":987,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":87947,"id":987,"event":"TCP_CONNECT","local_address":"127.0.0.1:61395","remote_address":"127.0.0.1:7890"}
+{"ms":87947,"id":983,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":987,"type":9}}
+{"ms":87948,"id":979,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":983,"type":16}}
+{"ms":88944,"id":978,"event":"SSL_CERTIFICATES_RECEIVED","chain":["f5821bbc360aa0ff34b207d874db6f13e0f42fc8136df8ddd39ca99baf58e38e","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7"]}
+{"ms":88944,"id":988,"event":"CERT_VERIFIER_JOB","host":"api4.ipify.org"}
+{"ms":88949,"id":988,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["f5821bbc360aa0ff34b207d874db6f13e0f42fc8136df8ddd39ca99baf58e38e","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd"]}
+{"ms":88950,"id":978,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":88950,"id":972,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":978,"type":9}}
+{"ms":88950,"id":989,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":978,"type":9}}
+{"ms":88950,"id":969,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":972,"type":16}}
+{"ms":88953,"id":968,"event":"SSL_CERTIFICATES_RECEIVED","chain":["f5821bbc360aa0ff34b207d874db6f13e0f42fc8136df8ddd39ca99baf58e38e","1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96","76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7"]}
+{"ms":88953,"id":968,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":false,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":89186,"id":992,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":993,"type":29}}
+{"ms":89186,"id":993,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":992,"type":1}}
+{"ms":89186,"id":993,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":89186,"id":994,"event":"HTTP_STREAM_JOB","source_dependency":{"id":993,"type":29}}
+{"ms":89186,"id":998,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":89186,"id":998,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":89186,"id":998,"event":"TCP_CONNECT","local_address":"127.0.0.1:61422","remote_address":"127.0.0.1:7890"}
+{"ms":89200,"id":999,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1001,"type":29}}
+{"ms":89200,"id":1001,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":999,"type":1}}
+{"ms":89200,"id":1001,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":89200,"id":1002,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1001,"type":29}}
+{"ms":89201,"id":999,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1002,"type":16}}
+{"ms":89350,"id":998,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":89350,"id":998,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":89350,"id":994,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":998,"type":9}}
+{"ms":89350,"id":1003,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":998,"type":9}}
+{"ms":89351,"id":992,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":994,"type":16}}
+{"ms":92864,"id":1004,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":92865,"id":1011,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":92865,"id":1011,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":92865,"id":1011,"event":"TCP_CONNECT","local_address":"127.0.0.1:61424","remote_address":"127.0.0.1:7890"}
+{"ms":92869,"id":1012,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1014,"type":29}}
+{"ms":92869,"id":1014,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1012,"type":1}}
+{"ms":92869,"id":1014,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":92869,"id":1015,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1014,"type":29}}
+{"ms":92869,"id":1016,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":95637,"id":1018,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1021,"type":29}}
+{"ms":95637,"id":1021,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1018,"type":1}}
+{"ms":95637,"id":1021,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":95637,"id":1022,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1021,"type":29}}
+{"ms":95638,"id":1026,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":95638,"id":1026,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":95638,"id":1026,"event":"TCP_CONNECT","local_address":"127.0.0.1:61451","remote_address":"127.0.0.1:7890"}
+{"ms":96186,"id":1026,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":96186,"id":1026,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":96186,"id":1022,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1026,"type":9}}
+{"ms":96186,"id":1027,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1026,"type":9}}
+{"ms":96187,"id":1018,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1022,"type":16}}
+{"ms":98215,"id":1028,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1031,"type":29}}
+{"ms":98215,"id":1031,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1028,"type":1}}
+{"ms":98215,"id":1031,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":98215,"id":1032,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1031,"type":29}}
+{"ms":98215,"id":1036,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":98215,"id":1036,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":98215,"id":1036,"event":"TCP_CONNECT","local_address":"127.0.0.1:61466","remote_address":"127.0.0.1:7890"}
+{"ms":98215,"id":1032,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1036,"type":9}}
+{"ms":98215,"id":1028,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1032,"type":16}}
+{"ms":98215,"id":1036,"event":"SOCKET_BYTES_SENT","host":"se.360.cn","url":"http://se.360.cn/cc/cdn_0.dat","params":{},"length":300,"sha256":"d9b97ee1ffca4167c925a48779f1d2eaa61e2728d5e425422ee94ade3b74d8b3","body_length":0,"body_hash":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"ms":98412,"id":1011,"event":"SSL_CERTIFICATES_RECEIVED","chain":["56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220","f15f29abef73aa4dd9ab754baeae3685bdd3874b46b525071177628685718026","5d1bc399274e649e1c72697de91a54ad725088c5221cb61e17ee9c290bc42a92","ba06d3d3e348fce7478cc84b422d0e638e9e221ef1a0b53adc14cc70e04b8ab8"]}
+{"ms":98412,"id":1037,"event":"CERT_VERIFIER_JOB","host":"example.com"}
+{"ms":98417,"id":1037,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":null,"known":true,"chain":["56986996436e5efd8e9355479c92c97ac3a5c1d25699783239674cb44d0c5220","f15f29abef73aa4dd9ab754baeae3685bdd3874b46b525071177628685718026","5d1bc399274e649e1c72697de91a54ad725088c5221cb61e17ee9c290bc42a92","c32ffd9f46f936d16c3673990959434b9ad60aafbb9e7cf33654f144cc1ba143"]}
+{"ms":98417,"id":1011,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":98417,"id":1015,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1011,"type":9}}
+{"ms":98418,"id":1038,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1011,"type":9}}
+{"ms":98418,"id":1012,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1015,"type":16}}
+{"ms":98897,"id":1041,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1042,"type":29}}
+{"ms":98897,"id":1042,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1041,"type":1}}
+{"ms":98897,"id":1042,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":98897,"id":1043,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1042,"type":29}}
+{"ms":98897,"id":1047,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":98897,"id":1047,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":98898,"id":1047,"event":"TCP_CONNECT","local_address":"127.0.0.1:61485","remote_address":"127.0.0.1:7890"}
+{"ms":99095,"id":1047,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":99095,"id":1047,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":99095,"id":1043,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1047,"type":9}}
+{"ms":99096,"id":1048,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1047,"type":9}}
+{"ms":99096,"id":1041,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1043,"type":16}}
+{"ms":102535,"id":1049,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":102536,"id":1056,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":102537,"id":1056,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":102537,"id":1056,"event":"TCP_CONNECT","local_address":"127.0.0.1:61508","remote_address":"127.0.0.1:7890"}
+{"ms":102543,"id":1057,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1060,"type":29}}
+{"ms":102543,"id":1060,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1057,"type":1}}
+{"ms":102543,"id":1060,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":102543,"id":1061,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1060,"type":29}}
+{"ms":102543,"id":1062,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":103113,"id":1056,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":103114,"id":1056,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":103114,"id":1061,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1056,"type":9}}
+{"ms":103114,"id":1064,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1056,"type":9}}
+{"ms":103114,"id":1057,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1061,"type":16}}
+{"ms":103116,"id":1065,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1067,"type":29}}
+{"ms":103116,"id":1067,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1065,"type":1}}
+{"ms":103116,"id":1067,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":103116,"id":1068,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1067,"type":29}}
+{"ms":103117,"id":1065,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1068,"type":16}}
+{"ms":103596,"id":1071,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1072,"type":29}}
+{"ms":103596,"id":1072,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1071,"type":1}}
+{"ms":103596,"id":1072,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":103596,"id":1073,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1072,"type":29}}
+{"ms":103597,"id":1077,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":103597,"id":1077,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":103598,"id":1077,"event":"TCP_CONNECT","local_address":"127.0.0.1:61510","remote_address":"127.0.0.1:7890"}
+{"ms":103777,"id":1077,"event":"SSL_CERTIFICATES_RECEIVED","chain":["d69d7033cd4752d734f549f31c23afc87923661bd94b1be8d275cce15949f4d0","db10ca90087de9aa76afbaf8453bf4ef39d7156d4dd8ad436df8dc6ebd5ca9af","92f351bf3d54164dfa8dd8f9e1139d3150349786485d2b9eecd00e2971c1e6c5"]}
+{"ms":103777,"id":1077,"event":"SSL_CONNECT","version":"TLS 1.2","is_resumed":false,"cipher_suite":49200,"next_proto":"h2"}
+{"ms":103777,"id":1073,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1077,"type":9}}
+{"ms":103777,"id":1078,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1077,"type":9}}
+{"ms":103778,"id":1071,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1073,"type":16}}
+{"ms":103825,"id":1079,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1081,"type":29}}
+{"ms":103825,"id":1081,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1079,"type":1}}
+{"ms":103825,"id":1081,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":103825,"id":1082,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1081,"type":29}}
+{"ms":103826,"id":1086,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":103826,"id":1086,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":103826,"id":1086,"event":"TCP_CONNECT","local_address":"127.0.0.1:61512","remote_address":"127.0.0.1:7890"}
+{"ms":103829,"id":1089,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1091,"type":29}}
+{"ms":103829,"id":1091,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1089,"type":1}}
+{"ms":103829,"id":1091,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":103829,"id":1092,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1091,"type":29}}
+{"ms":103829,"id":1089,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1092,"type":16}}
+{"ms":104327,"id":1086,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4eb2ea5c51456c1a45f28d17e06f61ae9575e3531077ffdcff7df8c2e50fa922","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":104327,"id":1086,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":104327,"id":1082,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1086,"type":9}}
+{"ms":104327,"id":1097,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1086,"type":9}}
+{"ms":104328,"id":1079,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1082,"type":16}}
+{"ms":106083,"id":1098,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1101,"type":29}}
+{"ms":106083,"id":1101,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1098,"type":1}}
+{"ms":106083,"id":1101,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":106083,"id":1102,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1101,"type":29}}
+{"ms":106083,"id":1106,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":106083,"id":1106,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":106083,"id":1106,"event":"TCP_CONNECT","local_address":"127.0.0.1:61541","remote_address":"127.0.0.1:7890"}
+{"ms":106642,"id":1106,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":106642,"id":1106,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":106642,"id":1102,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1106,"type":9}}
+{"ms":106642,"id":1107,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1106,"type":9}}
+{"ms":106642,"id":1098,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1102,"type":16}}
+{"ms":107497,"id":1108,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1112,"type":29}}
+{"ms":107497,"id":1112,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1108,"type":1}}
+{"ms":107497,"id":1112,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":107497,"id":1113,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1112,"type":29}}
+{"ms":107497,"id":1108,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1113,"type":16}}
+{"ms":107541,"id":1114,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1115,"type":29}}
+{"ms":107541,"id":1115,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1114,"type":1}}
+{"ms":107541,"id":1115,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":107541,"id":1116,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1115,"type":29}}
+{"ms":107541,"id":1120,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":107541,"id":1120,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":107541,"id":1120,"event":"TCP_CONNECT","local_address":"127.0.0.1:61551","remote_address":"127.0.0.1:7890"}
+{"ms":107769,"id":1121,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1122,"type":29}}
+{"ms":107769,"id":1122,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1121,"type":1}}
+{"ms":107769,"id":1122,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":107769,"id":1123,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1122,"type":29}}
+{"ms":107770,"id":1121,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1123,"type":16}}
+{"ms":108081,"id":1120,"event":"SSL_CERTIFICATES_RECEIVED","chain":["c2d6d88312a0ed3f968ab2d63ce13ee05a3b5bceab9c8c29916ab3870d14ab5d","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":108081,"id":1120,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4865,"next_proto":"h2"}
+{"ms":108081,"id":1116,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1120,"type":9}}
+{"ms":108081,"id":1124,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1120,"type":9}}
+{"ms":108081,"id":1114,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1116,"type":16}}
+{"ms":114252,"id":1127,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1130,"type":29}}
+{"ms":114252,"id":1130,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1127,"type":1}}
+{"ms":114252,"id":1130,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":114252,"id":1131,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1130,"type":29}}
+{"ms":114252,"id":1135,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":114252,"id":1135,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":114252,"id":1135,"event":"TCP_CONNECT","local_address":"127.0.0.1:61555","remote_address":"127.0.0.1:7890"}
+{"ms":114252,"id":1131,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1135,"type":9}}
+{"ms":114252,"id":1127,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1131,"type":16}}
+{"ms":120241,"id":1138,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1139,"type":29}}
+{"ms":120241,"id":1139,"event":"HTTP_STREAM_JOB_CONTROLLER_BOUND","source_dependency":{"id":1138,"type":1}}
+{"ms":120241,"id":1139,"event":"PROXY_RESOLUTION_SERVICE_RESOLVED_PROXY_LIST","proxy_info":"PROXY 127.0.0.1:7890"}
+{"ms":120241,"id":1140,"event":"HTTP_STREAM_JOB","source_dependency":{"id":1139,"type":29}}
+{"ms":120242,"id":1144,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":120242,"id":1144,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":120242,"id":1144,"event":"TCP_CONNECT","local_address":"127.0.0.1:61583","remote_address":"127.0.0.1:7890"}
+{"ms":120255,"id":1148,"event":"TCP_CONNECT","address_list":["127.0.0.1:7890"]}
+{"ms":120255,"id":1148,"event":"TCP_CONNECT_ATTEMPT","address":"127.0.0.1:7890"}
+{"ms":120256,"id":1148,"event":"TCP_CONNECT","local_address":"127.0.0.1:61585","remote_address":"127.0.0.1:7890"}
+{"ms":120763,"id":1148,"event":"SSL_CERTIFICATES_RECEIVED","chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","3ee0278df71fa3c125c4cd487f01d774694e6fc57e0cd94c24efd769133918e5"]}
+{"ms":120763,"id":1149,"event":"CERT_VERIFIER_JOB","host":"update.googleapis.com"}
+{"ms":120769,"id":1149,"event":"CERT_VERIFIER_JOB","cert_status":0,"additional":true,"known":false,"chain":["4bbad7e897475f0842bd9ec3d382bc8e828154bfaf1fbcbad0c6a0479814c9a2","e6fe22bf45e4f0d3b85c59e02c0f495418e1eb8d3210f788d48cd5e1cb547cd4","2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472"]}
+{"ms":120769,"id":1148,"event":"SSL_CONNECT","version":"TLS 1.3","is_resumed":true,"cipher_suite":4866,"next_proto":"h2"}
+{"ms":120769,"id":1140,"event":"SOCKET_POOL_BOUND_TO_SOCKET","source_dependency":{"id":1148,"type":9}}
+{"ms":120770,"id":1150,"event":"HTTP2_SESSION_INITIALIZED","source_dependency":{"id":1148,"type":9}}
+{"ms":120770,"id":1138,"event":"HTTP_STREAM_REQUEST_BOUND_TO_JOB","source_dependency":{"id":1140,"type":16}}

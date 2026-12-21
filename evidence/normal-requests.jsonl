@@ -1,0 +1,7 @@
+{"id":10,"ms":17385,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/830.5103.gif","params":{"t":"0488058993","m":"32 chars sha256:0d9bd928056c"}}
+{"id":11,"ms":17447,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/963.1402.gif","params":{"t":"9868108867","m":"32 chars sha256:0d9bd928056c"}}
+{"id":13,"ms":17466,"phase":"startup","method":"GET","url":"https://seupdate.360safe.com/se6/macinstall.cab","params":{"type":"install","pro":"mac_open1","pid":"guanwang","ver":"1.1.1057.0","ov":"27.2.1","cmn":"Apple M2","hmn":"[7]","oem":"Open Browser","t":"0802054463","mid":"32 chars sha256:0d9bd928056c","sf":"0","ty":"0"}}
+{"id":14,"ms":17466,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/785.9905.gif","params":{"t":"0384014557","m":"32 chars sha256:0d9bd928056c"}}
+{"id":15,"ms":18769,"phase":"startup","method":"GET","url":"http://uapi.mp.360.cn/mp/push","params":{"m":"32 chars sha256:0d9bd928056c","m2":"44 chars sha256:bab1297325b5"},"send_ms":18787}
+{"id":54,"ms":18848,"phase":"startup","method":"GET","url":"https://seupdate.360safe.com/se6/mac.cab","params":{"pid":"guanwang","ver":"1.1.1057.0","ov":"27.2.1","cmn":"Apple M2","hmn":"[7]","ty":"0","oem":"Open Browser","pro":"mac_open1","t":"3209925493","m":"32 chars sha256:0d9bd928056c"}}
+{"id":61,"ms":18848,"phase":"startup","method":"GET","url":"https://dd.browser.360.cn/static/a/1620.5225.gif","params":{"t":"5250204674","m":"32 chars sha256:0d9bd928056c"}}

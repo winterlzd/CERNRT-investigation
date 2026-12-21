@@ -1,0 +1,17 @@
+<pkg-info format-version="2" identifier="net.open.browser" version="1.1" relocatable="false" overwrite-permissions="false" followSymLinks="false" install-location="/Applications" auth="root">
+<payload installKBytes="672650" numberOfFiles="346"/>
+<scripts>
+    <postinstall file="./postinstall"/>
+</scripts>
+<bundle-version>
+    <bundle path="./Open Browser.app" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser" CFBundleIdentifier="net.open.browser">
+        <bundle path="./Contents/Frameworks/Open Browser Framework.framework" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser.framework" CFBundleIdentifier="net.open.browser.framework">
+            <bundle path="./Versions/1.1.1057.0/Helpers/Open Browser Helper (Plugin).app" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser.helper.plugin" CFBundleIdentifier="net.open.browser.helper.plugin"/>
+            <bundle path="./Versions/1.1.1057.0/Helpers/Open Browser Helper (Alerts).app" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser.framework.AlertNotificationService" CFBundleIdentifier="net.open.browser.framework.AlertNotificationService"/>
+            <bundle path="./Versions/1.1.1057.0/Helpers/Open Browser Helper (GPU).app" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser.helper" CFBundleIdentifier="net.open.browser.helper"/>
+            <bundle path="./Versions/1.1.1057.0/Helpers/Open Browser Helper.app" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser.helper" CFBundleIdentifier="net.open.browser.helper"/>
+            <bundle path="./Versions/1.1.1057.0/Helpers/Open Browser Helper (Renderer).app" CFBundleShortVersionString="1.1.1057.0" CFBundleVersion="1057.0" id="net.open.browser.helper.renderer" CFBundleIdentifier="net.open.browser.helper.renderer"/>
+        </bundle>
+    </bundle>
+</bundle-version>
+</pkg-info>

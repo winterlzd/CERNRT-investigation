@@ -1,0 +1,28 @@
+[
+  {
+    "status": 200,
+    "success": true,
+    "event": "page_view",
+    "matchedSchool": true,
+    "nameEqualsSchool": true,
+    "orgLooksAcademic": true,
+    "ipMatchesIdentification": true,
+    "visitorPresent": true,
+    "sameVisitorAsFirst": true,
+    "returnedSameVisitor": true,
+    "returnedId": true
+  },
+  {
+    "status": 200,
+    "success": true,
+    "event": "page_view",
+    "matchedSchool": true,
+    "nameEqualsSchool": true,
+    "orgLooksAcademic": true,
+    "ipMatchesIdentification": true,
+    "visitorPresent": true,
+    "sameVisitorAsFirst": true,
+    "returnedSameVisitor": true,
+    "returnedId": true
+  }
+]

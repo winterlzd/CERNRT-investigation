@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Last-Modified: Fri, 24 Oct 2025 09:17:44 GMT
+Etag: "89167a59c98b8a66c2f1f225447f38e6-35"
+Content-Type: text/plain
+Date: Sun, 15 Nov 2026 01:05:10 GMT
+Server: tencent-cos
+x-cos-hash-crc64ecma: 17051513050896496190
+x-cos-request-id: NmFmOTA1NDZfNDZhNzI0MDlfOGUyMF8xM2Y3OTdlZQ==
+Content-Length: 288180968
+Accept-Ranges: bytes
+X-NWS-LOG-UUID: 2475656407708282974
+Connection: keep-alive
+X-Cache-Lookup: Cache Hit
+

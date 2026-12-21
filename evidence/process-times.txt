@@ -1,0 +1,3 @@
+  PID  PPID STARTED                      COMM
+24815 24812 Sun Dec 20 16:29:36 2026     /Applications/FlClash.app/Contents/MacOS/FlClashCore
+25615     1 Sun Dec 20 16:55:52 2026     /Applications/Open Browser.app/Contents/MacOS/Open Browser

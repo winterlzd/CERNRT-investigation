@@ -1,0 +1,7 @@
+subject=C=CN, ST= , O=Scholar Verify, CN=Scholar Root CA v1
+issuer=C=CN, ST= , O=Scholar Verify, CN=Scholar Root CA v1
+SHA256 Fingerprint=4D:A1:57:8B:88:9D:A6:F0:4C:BA:86:F9:0A:34:7E:8F:D1:56:9C:64:69:FE:2D:64:C0:EF:04:96:31:0B:06:0A
+notBefore=Jul 26 14:38:12 2024 GMT
+notAfter=Jul 24 14:38:12 2034 GMT
+X509v3 Basic Constraints: critical
+    CA:TRUE

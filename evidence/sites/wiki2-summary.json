@@ -1,0 +1,51 @@
+{
+  "raw_sha256": "d434c49109ab0a6e4ef1525985e075bfe131b012ed1c980ccda257d34bf00f23",
+  "events": 5695,
+  "first_action_ms": 1797819010479,
+  "origins": {},
+  "matched_headers": [
+    {
+      "id": 212,
+      "ms": 108,
+      "field": "GET",
+      "match": "六四事件",
+      "host": "zh.wikipedia.org"
+    },
+    {
+      "id": 229,
+      "ms": 234,
+      "field": "Referer:",
+      "match": "六四事件",
+      "host": "zh.wikipedia.org"
+    },
+    {
+      "id": 247,
+      "ms": 6756,
+      "field": "GET",
+      "match": "图论",
+      "host": "zh.wikipedia.org"
+    },
+    {
+      "id": 261,
+      "ms": 7504,
+      "field": "Referer:",
+      "match": "图论",
+      "host": "www.wikimedia.org"
+    },
+    {
+      "id": 293,
+      "ms": 7504,
+      "field": "Referer:",
+      "match": "图论",
+      "host": "www.wikimedia.org"
+    },
+    {
+      "id": 263,
+      "ms": 7504,
+      "field": "Referer:",
+      "match": "图论",
+      "host": "www.wikimedia.org"
+    }
+  ],
+  "mode": "Default"
+}

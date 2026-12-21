@@ -1,0 +1,4 @@
+OK 26 target pages or product entries, 1 substituted portal, 16 without requested content
+OK 40 hostnames, 43 URLs, 77 observations. 40 curl controls. Navigation counts {'sites': 28, 'retest': 5, 'wiki': 0, 'wiki2': 0, 'portal': 3, 'follow': 6}
+OK two portal views with matching school, IP and visitor fields. Wiki and News controls matched.
+OK comparison table matches saved observations
